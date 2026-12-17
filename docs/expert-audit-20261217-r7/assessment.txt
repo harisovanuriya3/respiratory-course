@@ -1,0 +1,2 @@
+PASS 1000 questions × RU/EN/KZ, exactly 4 distinct options and one key; 587 numerical problems independently recomputed; 20 restored discussion tasks.
+PASS independent exam bank: 515 four-option questions, at least 20 per module; 89 additional calculations verified.

@@ -300,6 +300,10 @@
     "passed": true
   },
   {
+    "file": "test-r7-checkpoint.mjs",
+    "passed": true
+  },
+  {
     "file": "test-reasoning-self-checks.mjs",
     "passed": true
   },

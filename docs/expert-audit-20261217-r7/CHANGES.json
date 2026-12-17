@@ -1,0 +1,316 @@
+[
+  {
+    "file": "public/module-twenty-one.js",
+    "old": "const pio2=(x.pb-47)*x.fio2/100;const pao2=pio2-x.co2/0.8;const ph=6.1+Math.log10(24/(.03*x.co2));",
+    "new": "const {pio2,pao2,ph}=altitudeValues(x.pb,x.fio2/100,x.co2);"
+  },
+  {
+    "file": "public/module-twenty-one.js",
+    "old": "Math.max(1,pio2*2.5)",
+    "new": "pio2*1.7"
+  },
+  {
+    "file": "public/module-twenty-one.js",
+    "old": "Math.max(1,pao2*2.5)",
+    "new": "Math.max(0,pao2)*1.7"
+  },
+  {
+    "file": "public/module-twenty-two.js",
+    "old": "const paco2=0.863*x.co2/x.va,ahi=x.events/x.sleep;",
+    "new": "const {paco2,ahi}=sleepValues(x.va,x.co2,x.events,x.sleep);"
+  },
+  {
+    "file": "public/module-twenty-two.js",
+    "old": "const px=v=>50+(v-2)/7*540,py=v=>204-(v-20)/90*170;",
+    "new": "const px=v=>sleepGraphPoint(v,0)[0],py=v=>sleepGraphPoint(2,v)[1];"
+  },
+  {
+    "file": "public/module-twenty-two.js",
+    "old": "x=\"52\" y=\"190\" fill=\"white\" font-size=\"12\">20",
+    "new": "x=\"52\" y=\"202\" fill=\"white\" font-size=\"12\">0"
+  },
+  {
+    "file": "public/module-twenty-two.js",
+    "old": "x=\"52\" y=\"62\" fill=\"white\" font-size=\"12\">100",
+    "new": "x=\"52\" y=\"40\" fill=\"white\" font-size=\"12\">160"
+  },
+  {
+    "file": "public/module-twenty-three.js",
+    "old": "const pressure=1+x.depth/10,ratio=1/pressure;",
+    "new": "const {pressure,ratio,po2,vdepth,vascent}=divingValues(x.depth,x.fio2,x.vol);"
+  },
+  {
+    "file": "public/module-twenty-three.js",
+    "old": "(pressure*x.fio2).toFixed(3)",
+    "new": "po2.toFixed(3)"
+  },
+  {
+    "file": "public/module-twenty-three.js",
+    "old": "(x.vol/pressure).toFixed(2)",
+    "new": "vdepth.toFixed(2)"
+  },
+  {
+    "file": "public/module-twenty-three.js",
+    "old": "(x.vol*pressure).toFixed(2)",
+    "new": "vascent.toFixed(2)"
+  },
+  {
+    "file": "public/module-twenty-three.js",
+    "old": "['Начальный объём газа (л)','Initial gas volume (L)','Бастапқы газ көлемі (л)']",
+    "new": "['Объём замкнутого газа на поверхности (л)','Closed-gas volume at the surface (L)','Беттегі тұйық газ көлемі (л)']"
+  },
+  {
+    "file": "public/module-twenty-four.js",
+    "old": "(x.fev/x.fvc).toFixed(3)",
+    "new": "spirometryValues(x.fev,x.fvc,x.tlc,x.rv).ratio.toFixed(3)"
+  },
+  {
+    "file": "public/module-twenty-four.js",
+    "old": "(x.rv/x.tlc).toFixed(3)",
+    "new": "spirometryValues(x.fev,x.fvc,x.tlc,x.rv).rvtlc.toFixed(3)"
+  },
+  {
+    "file": "public/module-twenty-four.js",
+    "old": "x.fev>x.fvc||x.rv>x.tlc",
+    "new": "!spirometryValues(x.fev,x.fvc,x.tlc,x.rv).valid"
+  },
+  {
+    "file": "public/module-twenty-four.js",
+    "old": "const k=Math.max(0.05,Math.min(0.95,x.fev/x.fvc));let d='';for(let i=0;i<=100;i++){const time=i/10;const volume=x.fvc*(1-Math.exp(-(-Math.log(1-k))*time));",
+    "new": "let d='';for(let i=0;spirometryValues(x.fev,x.fvc,x.tlc,x.rv).valid&&i<=100;i++){const time=i/10;const volume=expiratoryVolume(time,x.fev,x.fvc);"
+  },
+  {
+    "file": "public/module-twenty-five.js",
+    "old": "const cao=1.34*x.hb*x.sat/100+0.0031*x.pao;const dO=cao*x.co*10;const pao2=x.fio/100*(760-47)-x.paco/0.8;const aa=pao2-x.pao;",
+    "new": "const {cao,do2:dO,pao2,aa}=oxygenFailureValues(x.hb,x.sat,x.pao,x.co,x.paco,x.fio/100);"
+  },
+  {
+    "file": "public/module-twenty-five.js",
+    "old": "root.querySelector('[data-bar=\"cao\"]').setAttribute('width',Math.min(390,cao/20*390));root.querySelector('[data-bar=\"do\"]').setAttribute('width',Math.min(390,dO/1000*390));",
+    "new": "const scale=oxygenBarScale(cao,dO);root.querySelector('[data-bar=\"cao\"]').setAttribute('width',scale.contentWidth);root.querySelector('[data-bar=\"do\"]').setAttribute('width',scale.deliveryWidth);root.querySelector('[data-scale-cao]').textContent=scale.contentMax;root.querySelector('[data-scale-do]').textContent=scale.deliveryMax;"
+  },
+  {
+    "file": "public/module-twenty-five.js",
+    "old": "Reference bars: CaO₂ 20 mL/dL; DO₂ 1000 mL/min",
+    "new": "0–<tspan data-scale-cao>30</tspan> mL/dL; 0–<tspan data-scale-do>3000</tspan> mL/min"
+  },
+  {
+    "file": "public/module-twenty-five.js",
+    "old": "CaO₂ / DO₂ (normalized reference)",
+    "new": "CaO₂ / DO₂"
+  },
+  {
+    "file": "public/altitude-oxygen-station.js",
+    "old": "data-pao>99.7",
+    "new": "data-pao>101.8"
+  },
+  {
+    "file": "public/altitude-oxygen-station.js",
+    "old": "PAO₂ ≈ PIO₂ − PaCO₂/0.8.",
+    "new": "PAO₂ ≈ PIO₂ − PaCO₂ × [0.21 + 0.79/0.8]."
+  },
+  {
+    "file": "public/altitude-oxygen-station.js",
+    "old": "Это приближённая модель при FiO₂=0,21, температуре тела и R=0,8.",
+    "new": "Полная форма газового уравнения при FiO₂=0,21, 37 °C и R=0,8; принято PACO₂≈PaCO₂. Упрощённое выражение PIO₂−PaCO₂/R даёт немного иной результат."
+  },
+  {
+    "file": "public/altitude-oxygen-station.js",
+    "old": "Simplified teaching model with FiO₂=0.21, body temperature and R=0.8.",
+    "new": "Complete gas-equation form at FiO₂=0.21, 37 °C and R=0.8, assuming PACO₂≈PaCO₂. The simplified PIO₂−PaCO₂/R gives a slightly different result."
+  },
+  {
+    "file": "public/altitude-oxygen-station.js",
+    "old": "FiO₂=0,21, дене температурасы және R=0,8 болатын қарапайым оқу моделі.",
+    "new": "FiO₂=0,21, 37 °C, R=0,8 кезіндегі газ теңдеуінің толық түрі; PACO₂≈PaCO₂ деп алынады. Жуық PIO₂−PaCO₂/R өрнегі сәл өзгеше нәтиже береді."
+  },
+  {
+    "file": "public/module-twenty-one.js",
+    "old": "aria-label=\"Oxygen partial pressures\"",
+    "new": "aria-label=\"${tr(l,['Парциальные давления кислорода','Oxygen partial pressures','Оттегінің парциалдық қысымдары'])}\""
+  },
+  {
+    "file": "public/module-twenty-two.js",
+    "old": "aria-label=\"PaCO2 ventilation relationship\"",
+    "new": "aria-label=\"${tr(l,['Зависимость PaCO₂ от альвеолярной вентиляции','PaCO2 ventilation relationship','PaCO₂ мен альвеолалық желдету байланысы'])}\""
+  },
+  {
+    "file": "public/module-twenty-three.js",
+    "old": "aria-label=\"Pressure and gas volume versus depth\"",
+    "new": "aria-label=\"${tr(l,['Давление и объём газа при изменении глубины','Pressure and gas volume versus depth','Тереңдік өзгергендегі қысым мен газ көлемі'])}\""
+  },
+  {
+    "file": "public/module-twenty-four.js",
+    "old": "aria-label=\"Schematic expiratory volume time curve\"",
+    "new": "aria-label=\"${tr(l,['Учебная кривая объём–время выдоха','Schematic expiratory volume time curve','Дем шығарудың оқу көлем–уақыт қисығы'])}\""
+  },
+  {
+    "file": "public/module-twenty-five.js",
+    "old": "aria-label=\"Oxygen delivery bars\"",
+    "new": "aria-label=\"${T(l,['Диаграммы содержания и доставки кислорода','Oxygen delivery bars','Оттегі мөлшері мен жеткізілу диаграммалары'])}\""
+  },
+  {
+    "file": "public/module-twenty-one.js",
+    "old": "Использованы альвеолярное газовое уравнение (R=0,8)",
+    "new": "Использована полная форма альвеолярного газового уравнения с поправкой FiO₂ (R=0,8; PACO₂≈PaCO₂)"
+  },
+  {
+    "file": "public/module-twenty-one.js",
+    "old": "The simplified alveolar gas equation (R=0.8)",
+    "new": "The complete alveolar gas equation with the FiO₂ correction (R=0.8; PACO₂≈PaCO₂)"
+  },
+  {
+    "file": "public/module-twenty-one.js",
+    "old": "Жуық альвеолалық газ теңдеуі (R=0,8)",
+    "new": "FiO₂ түзетуі бар толық альвеолалық газ теңдеуі (R=0,8; PACO₂≈PaCO₂)"
+  },
+  {
+    "file": "public/module-twenty-one.js",
+    "old": "Inspired and alveolar oxygen (mmHg)",
+    "new": "${tr(l,['Вдыхаемый и альвеолярный O₂ (mmHg)','Inspired and alveolar O₂ (mmHg)','Деммен кіретін және альвеолалық O₂ (mmHg)'])}"
+  },
+  {
+    "file": "public/module-twenty-one.js",
+    "old": "Educational model · R=0.8 · PH₂O=47 mmHg",
+    "new": "${tr(l,['Учебная модель','Teaching model','Оқу моделі'])} · R=0.8 · PH₂O=47 mmHg"
+  },
+  {
+    "file": "public/module-twenty-one.js",
+    "old": "<p>PIO₂: <strong data-result=",
+    "new": "<p>PAO₂ = FiO₂(PB−47) − PaCO₂[FiO₂+(1−FiO₂)/0.8].</p><p>PIO₂: <strong data-result="
+  },
+  {
+    "file": "public/module-twenty-two.js",
+    "old": "x=\"52\" y=\"202\"",
+    "new": "x=\"25\" y=\"208\""
+  },
+  {
+    "file": "public/module-twenty-two.js",
+    "old": "x=\"52\" y=\"40\"",
+    "new": "x=\"10\" y=\"24\""
+  },
+  {
+    "file": "public/module-twenty-three.js",
+    "old": "Dry PO₂",
+    "new": "${tr(l,['PO₂ сухого газа','Dry-gas PO₂','Құрғақ газ PO₂'])}"
+  },
+  {
+    "file": "public/module-twenty-three.js",
+    "old": "V (from surface to depth)",
+    "new": "${tr(l,['V на глубине','V at depth','Тереңдіктегі V'])}"
+  },
+  {
+    "file": "public/module-twenty-three.js",
+    "old": "V (same trapped gas on ascent to surface)",
+    "new": "${tr(l,['V того же газа после возврата на поверхность','V of the same gas after return to surface','Бетке қайтқаннан кейінгі сол газдың V көлемі'])}"
+  },
+  {
+    "file": "public/module-twenty-three.js",
+    "old": ">Depth (m)</text>",
+    "new": ">${tr(l,['Глубина (м)','Depth (m)','Тереңдік (м)'])}</text>"
+  },
+  {
+    "file": "public/module-twenty-three.js",
+    "old": "<div class=\"lab-controls\"><label>",
+    "new": "<p>${tr(l,['V₀ задан на поверхности. Газ замкнут, температура постоянна, утечек и добавления газа нет: Vглуб=V₀/P, Vвозврат=Vглуб×P=V₀. Это один обратимый опыт, не модель объёма лёгких дайвера с регулятором.','V₀ is specified at the surface. Gas is sealed, temperature is constant, and no gas is added or lost: Vdepth=V₀/P; Vreturn=Vdepth×P=V₀. This is one reversible experiment, not a diver’s lung-volume model with a regulator.','V₀ бетте берілген. Газ тұйық, температура тұрақты, газ қосылмайды және жоғалмайды: Vтерең=V₀/P; Vқайту=Vтерең×P=V₀. Бұл бір қайтымды тәжірибе, реттегіші бар сүңгуір өкпесінің көлемдік моделі емес.'])}</p><div class=\"lab-controls\"><label>"
+  },
+  {
+    "file": "public/module-twenty-four.js",
+    "old": "Inconsistent inputs: FEV₁ ≤ FVC and RV ≤ TLC are required.",
+    "new": "Inconsistent teaching inputs: FEV₁ ≤ FVC, RV < TLC and FVC + RV ≤ TLC are required; the curve is hidden."
+  },
+  {
+    "file": "public/module-twenty-four.js",
+    "old": "Сәйкес емес мәндер: FEV₁ ≤ FVC және RV ≤ TLC болуы тиіс.",
+    "new": "Оқу мәндері сәйкес емес: FEV₁ ≤ FVC, RV < TLC және FVC + RV ≤ TLC болуы тиіс; қисық жасырылған."
+  },
+  {
+    "file": "public/module-twenty-four.js",
+    "old": "Несогласованные значения: необходимо FEV₁ ≤ FVC и RV ≤ TLC.",
+    "new": "Несогласованные учебные значения: нужны FEV₁ ≤ FVC, RV < TLC и FVC + RV ≤ TLC; кривая скрыта."
+  },
+  {
+    "file": "public/module-twenty-four.js",
+    "old": ">Volume (L)</text>",
+    "new": ">${tr(l,['Объём (л)','Volume (L)','Көлем (л)'])}</text>"
+  },
+  {
+    "file": "public/module-twenty-four.js",
+    "old": ">Time (s)</text>",
+    "new": ">${tr(l,['Время (с)','Time (s)','Уақыт (с)'])}</text>"
+  },
+  {
+    "file": "public/module-twenty-five.js",
+    "old": "${name}: <strong data-value=",
+    "new": "${id==='co'?T(l,['Сердечный выброс (л/мин)','Cardiac output (L/min)','Жүректің минуттық көлемі (л/мин)']):name}: <strong data-value="
+  },
+  {
+    "file": "public/module-twenty-five.js",
+    "old": "R=0,8; PAO₂ рассчитано приближённо.",
+    "new": "R=0,8; PAO₂ = FiO₂(PB−47) − PaCO₂[FiO₂+(1−FiO₂)/R], принято PACO₂≈PaCO₂. CaO₂=1,34×Hb×SaO₂/100+0,003×PaO₂; DO₂=CO×CaO₂×10. Численные верхние границы шкал показаны под диаграммой."
+  },
+  {
+    "file": "public/module-twenty-five.js",
+    "old": "Assumptions: PB=760 mmHg, PH₂O=47 mmHg, R=0.8.",
+    "new": "Assumptions: PB=760 mmHg, PH₂O=47 mmHg, R=0.8; PAO₂=FiO₂(PB−47)−PaCO₂[FiO₂+(1−FiO₂)/R], assuming PACO₂≈PaCO₂. CaO₂=1.34×Hb×SaO₂/100+0.003×PaO₂; DO₂=CO×CaO₂×10. Scale maxima are displayed below the bars."
+  },
+  {
+    "file": "public/module-twenty-five.js",
+    "old": "Болжам: PB=760, PH₂O=47 мм сын. бағ., R=0,8.",
+    "new": "Болжам: PB=760, PH₂O=47 мм сын. бағ., R=0,8; PAO₂=FiO₂(PB−47)−PaCO₂[FiO₂+(1−FiO₂)/R], PACO₂≈PaCO₂. CaO₂=1,34×Hb×SaO₂/100+0,003×PaO₂; DO₂=CO×CaO₂×10. Шкалалардың жоғарғы шектері диаграмма астында көрсетілген."
+  },
+  {
+    "file": "public/module-four.js",
+    "old": "Спокойный выдох обычно пассивен благодаря упругой отдаче лёгких и грудной стенки; при форсированном выдохе подключаются мышцы брюшной стенки и внутренние межрёберные мышцы.",
+    "new": "Спокойный выдох обычно пассивен: после расслабления инспираторных мышц суммарная упругая отдача дыхательной системы возвращает её к функциональной остаточной ёмкости (FRC). У FRC лёгкие тянут внутрь, а расслабленная грудная стенка — наружу; эти силы уравновешиваются. При форсированном выдохе подключаются мышцы живота и межкостные части внутренних межрёберных мышц.",
+    "scope": "restored_precision_from_interrupted_review"
+  },
+  {
+    "file": "public/module-four.js",
+    "old": "Quiet expiration is usually passive through elastic recoil; forced expiration recruits abdominal muscles and internal intercostals.",
+    "new": "Quiet expiration is usually passive: after inspiratory muscles relax, net respiratory-system recoil returns the system toward functional residual capacity (FRC). At FRC, inward lung recoil balances outward recoil of the relaxed chest wall. Forced expiration recruits abdominal muscles and the interosseous portions of the internal intercostals.",
+    "scope": "restored_precision_from_interrupted_review"
+  },
+  {
+    "file": "public/module-four.js",
+    "old": "Тыныш дем шығару әдетте серпімді қайту есебінен пассивті; күшті дем шығаруда құрсақ және ішкі қабырғааралық бұлшықеттер қатысады.",
+    "new": "Тыныш дем шығару әдетте пассивті: дем алу бұлшықеттері босаңсыған соң тыныс жүйесінің жиынтық серпімді қайтуы оны функционалдық қалдық сыйымдылыққа (FRC) қайтарады. FRC кезінде өкпенің ішке тартылуы босаңсыған кеуде қабырғасының сыртқа бағытталған күшімен теңеседі. Күшті дем шығаруға құрсақ бұлшықеттері мен ішкі қабырғааралық бұлшықеттердің сүйекаралық бөліктері қатысады.",
+    "scope": "restored_precision_from_interrupted_review"
+  },
+  {
+    "file": "public/module-one-theory-expansion.js",
+    "old": "Hb в г/дл, давления в мм рт. ст., результат — мл O₂/дл",
+    "new": "Hb в г/дл, SaO₂ — доля: 0,98 при 98%, давления в мм рт. ст., результат — мл O₂/дл",
+    "scope": "restored_precision_from_interrupted_review"
+  },
+  {
+    "file": "public/module-one-theory-expansion.js",
+    "old": "with Hb in g/dL, pressure in mmHg and content in mL O₂/dL",
+    "new": "with Hb in g/dL, SaO₂ as a fraction (0.98 for 98%), pressure in mmHg and content in mL O₂/dL",
+    "scope": "restored_precision_from_interrupted_review"
+  },
+  {
+    "file": "public/module-one-theory-expansion.js",
+    "old": "Hb г/дл, қысым мм сын. бағ., нәтиже мл O₂/дл",
+    "new": "Hb г/дл, SaO₂ — үлес: 98% үшін 0,98, қысым мм сын. бағ., нәтиже мл O₂/дл",
+    "scope": "restored_precision_from_interrupted_review"
+  },
+  {
+    "file": "public/module-one-upgrade.js",
+    "old": "ḊO₂ = Q̇ × CaO₂. Поэтому",
+    "new": "ḊO₂ = Q̇ × CaO₂ × 10 при Q̇ в л/мин и CaO₂ в мл O₂/дл; результат — мл O₂/мин. Множитель 10 переводит литры в децилитры. Поэтому",
+    "scope": "restored_precision_from_interrupted_review"
+  },
+  {
+    "file": "public/module-one-upgrade.js",
+    "old": "ḊO₂ = Q̇ × CaO₂. Thus",
+    "new": "ḊO₂ = Q̇ × CaO₂ × 10 with Q̇ in L/min and CaO₂ in mL O₂/dL, giving mL O₂/min. The factor 10 converts liters to deciliters. Thus",
+    "scope": "restored_precision_from_interrupted_review"
+  },
+  {
+    "file": "public/module-one-upgrade.js",
+    "old": "ḊO₂ = Q̇ × CaO₂. Сондықтан",
+    "new": "ḊO₂ = Q̇ × CaO₂ × 10, мұнда Q̇ л/мин, CaO₂ мл O₂/дл, нәтиже мл O₂/мин. 10 көбейткіші литрді децилитрге айналдырады. Сондықтан",
+    "scope": "restored_precision_from_interrupted_review"
+  }
+]
