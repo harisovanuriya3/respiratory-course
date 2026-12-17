@@ -65,8 +65,8 @@
  #main .clinical-anatomy,#main .clinical-portrait img{height:clamp(190px,57vw,240px)}
  #main .m2-atlas-viewport{height:clamp(220px,68vw,330px)}
  #main .figure-enlarge{min-height:44px}
- #main .sectionnav{padding:8px;gap:6px;grid-template-columns:repeat(2,minmax(0,1fr))}
- #main .sectionnav a{min-width:0;min-height:45px;padding:7px;font-size:.79rem}
+ #main .sectionnav{display:flex;flex-wrap:nowrap;overflow-x:auto;align-items:stretch;scrollbar-width:thin;padding:8px;gap:6px;scroll-snap-type:x proximity}
+ #main .sectionnav a{flex:0 0 132px;min-width:0;min-height:48px;padding:7px;font-size:.79rem;scroll-snap-align:start}
  #main .sectionnav .section-number{width:24px;height:24px}
  #main .sectionnav .section-label{overflow-wrap:anywhere}
  #main .media-preview-link{max-inline-size:100%}
@@ -81,5 +81,5 @@
 @media(max-width:380px){
  .hero-copy{padding-inline:12px}
  .hero::after{height:155px}
- #main .sectionnav{grid-template-columns:minmax(0,1fr)}
+ #main .sectionnav a{flex-basis:122px}
 }

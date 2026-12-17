@@ -47,6 +47,8 @@ function show(figure,button){
 }
 function decorate(){
  const main=document.querySelector('#main');if(!main)return;
+ const nav=main.querySelector('.sectionnav'),current=nav?.querySelector('[aria-current=page]');
+ if(nav&&current&&nav.scrollWidth>nav.clientWidth){nav.scrollLeft=Math.max(0,current.offsetLeft-nav.offsetLeft-8);}
  for(const figure of main.querySelectorAll('img,svg[viewBox]')){
   if(figure.dataset.figureReady||figure.closest('a,button,.clinical-anatomy,.clinical-portrait,.m2-atlas-viewport,.media-preview-link,.patient-case-visual,.study-progress,.figure-viewer-content')||figure.parentElement.closest('svg'))continue;
   const isSvg=figure.tagName.toLowerCase()==='svg',box=isSvg?figure.getAttribute('viewBox')?.split(/[ ,]+/).map(Number):null;
