@@ -19,7 +19,8 @@ for(const m of modules){
  for(let L=0;L<3;L++){
   const html=mediaAtlas(m.id,L);
   assert.ok(html.includes('media-atlas'));
-  assert.equal((html.match(/target="_blank"/g)||[]).length,1,'Duplicate media links');
+  assert.equal((html.match(/Ресурс по теме \(англ\.\)|Topic resource|Тақырыптық ресурс \(ағылш\.\)/g)||[]).length,1,'Primary topic resource duplicated');
+  for(const tag of html.match(/<a\b[^>]*target="_blank"[^>]*>/g)||[])assert.ok(tag.includes('rel="noopener noreferrer"'),'Unsafe external resource');
   assert.ok(!html.includes('Category:Spirometry') || m.id===7 || m.id===23,'Off-topic spirometry category');
  }
 }

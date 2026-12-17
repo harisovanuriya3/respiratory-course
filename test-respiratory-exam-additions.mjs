@@ -4,7 +4,7 @@ import {allExamItems} from './public/exam-center.js';
 assert.equal(respiratoryExamAdditions.length,6);
 for(const q of respiratoryExamAdditions){
  assert.equal(q.q.length,3);
- assert.equal(q.options.length,3);
+ assert.equal(q.options.length,4);
  assert.equal(q.explain.length,3);
  assert.equal(q.answer,0);
  for(const choice of q.options)assert.equal(choice.length,3);

@@ -11,7 +11,8 @@ for(const [id,...labels] of checks){
  for(let L=0;L<3;L++){
   const html=mediaAtlas(id,L);
   assert.ok(html.includes(labels[L]),`Module ${id}, language ${L}: missing ${labels[L]}`);
-  assert.equal((html.match(/target="_blank"/g)||[]).length,1);
+  assert.equal((html.match(/Ресурс по теме \(англ\.\)|Topic resource|Тақырыптық ресурс \(ағылш\.\)/g)||[]).length,1);
+  for(const tag of html.match(/<a\b[^>]*target="_blank"[^>]*>/g)||[])assert.ok(tag.includes('rel="noopener noreferrer"'));
  }
 }
 for(let id=1;id<=25;id++)for(let L=0;L<3;L++){
