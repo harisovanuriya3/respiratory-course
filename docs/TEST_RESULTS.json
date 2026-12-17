@@ -144,6 +144,10 @@
     "passed": true
   },
   {
+    "file": "test-five-virtual-patients.mjs",
+    "passed": true
+  },
+  {
     "file": "test-forced-expiration-extension.mjs",
     "passed": true
   },

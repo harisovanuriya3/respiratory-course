@@ -5,7 +5,7 @@ const revision=process.env.VERCEL_GIT_COMMIT_SHA||process.env.GITHUB_SHA||(()=>{
 const buildMeta={revision,shortRevision:revision==='unknown'?'unknown':revision.slice(0,7),builtAt:new Date().toISOString(),source:'harisovanuriya3/respiratory-course'};
 await rm('dist',{recursive:true,force:true});await cp('public','dist',{recursive:true});
 const html=await readFile('public/index.html','utf8');
-const paths=['bibliography','media-library','contents','labs','patients','patients/advanced','exam',...modules.flatMap(m=>['modules/'+m.id,...sections.map(s=>'modules/'+m.id+'/'+s[0])])];
+const paths=['bibliography','media-library','contents','labs','patients','patients/advanced','patients/simulation','exam',...modules.flatMap(m=>['modules/'+m.id,...sections.map(s=>'modules/'+m.id+'/'+s[0])])];
 for(const p of paths){await mkdir('dist/'+p,{recursive:true});await writeFile('dist/'+p+'/index.html',html)}
 await writeFile('dist/404.html',html);
 await writeFile('dist/build-info.json',JSON.stringify(buildMeta,null,2)+'\n');

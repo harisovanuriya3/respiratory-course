@@ -1,0 +1,38 @@
+[
+  {
+    "path": "public/patient-cases.js",
+    "base_blob": "202e853836db044c0a12427bc54540e3032a0469",
+    "current_blob": "202e853836db044c0a12427bc54540e3032a0469",
+    "preserved": true
+  },
+  {
+    "path": "public/advanced-patients.js",
+    "base_blob": "a14f3708d922894e40bcf1af36ccfe2e304b5474",
+    "current_blob": "a14f3708d922894e40bcf1af36ccfe2e304b5474",
+    "preserved": true
+  },
+  {
+    "path": "public/patient-evidence.js",
+    "base_blob": "b3e11e281534ea9f302cc63bc36587320746fb27",
+    "current_blob": "b3e11e281534ea9f302cc63bc36587320746fb27",
+    "preserved": true
+  },
+  {
+    "path": "public/regulation-patient-cases.js",
+    "base_blob": "dbcdcd1df854167177d5fe34fee5e0c0c143d54a",
+    "current_blob": "dbcdcd1df854167177d5fe34fee5e0c0c143d54a",
+    "preserved": true
+  },
+  {
+    "path": "public/mechanics-patient-cases.js",
+    "base_blob": "138bc9bd2c7dbbf1a718d9073c4da2e48c76b0c3",
+    "current_blob": "138bc9bd2c7dbbf1a718d9073c4da2e48c76b0c3",
+    "preserved": true
+  },
+  {
+    "path": "public/interactive-patient-decisions.js",
+    "base_blob": "28464a0d99840df26be26954c78df4b8bccbe11f",
+    "current_blob": "28464a0d99840df26be26954c78df4b8bccbe11f",
+    "preserved": true
+  }
+]
