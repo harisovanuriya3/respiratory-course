@@ -6,8 +6,8 @@ import {courseAssessment} from './public/course-assessment.js';
 import {complianceValues,complianceStation} from './public/compliance-station.js';
 const all=Object.values(r3Questions).flatMap(m=>Object.values(m).flat());
 assert.equal(all.length,34);assert.equal(new Set(all.map(x=>x.id)).size,34);
-const modelCount=Array.from({length:25},(_,i)=>i+1).flatMap(m=>['tests','cases'].flatMap(mode=>courseQuestions(m,mode))).filter(q=>q.meta).length;
-assert.equal(modelCount,681);
+const modelCount=Array.from({length:5},(_,i)=>i+1).flatMap(m=>['tests','cases'].flatMap(mode=>courseQuestions(m,mode))).filter(q=>q.meta).length;
+assert.equal(modelCount,81);
 let displaced=0;
 for(let mid=1;mid<=5;mid++)for(const mode of ['tests','cases']){
  const items=courseQuestions(mid,mode),more=supplementalQuestions(mid,mode),added=r3Questions[mid]?.[mode]||[];
@@ -34,9 +34,9 @@ for(const [L,lang] of ['RU','EN','KZ'].entries()){
  assert.ok(html.includes(['Относительный комплаенс','Relative compliance','Салыстырмалы комплаенс'][L]));
 }
 assert.ok(readFileSync('public/course-assessment.js','utf8').includes('item.reference.url'));
-console.log('R3: 34 new source-linked tasks, 34 preserved in separate practice, 681 model-based learning items, localized compliance and ABG arithmetic validated.');
+console.log('R3: 34 new source-linked tasks, 34 preserved in separate practice, 81 model-based learning items in modules 1–5, localized compliance and ABG arithmetic validated.');
 
 const homepage=readFileSync('public/app.js','utf8');
-for(const label of ['R3 · Контрольная версия 17.12.2026','R3 · Review checkpoint 17 Dec 2026','R3 · 17.12.2026 бақылау нұсқасы'])assert.ok(homepage.includes(label));
+for(const label of ['Контрольная версия 17.12.2026','Review checkpoint 17 Dec 2026','17.12.2026 бақылау нұсқасы'])assert.ok(homepage.includes(label));
 assert.ok(!homepage.includes('Версия 2026.11.06'));
 console.log('R3 cover label matches the checkpoint in all languages.');

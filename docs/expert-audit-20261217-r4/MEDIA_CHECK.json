@@ -1,0 +1,99 @@
+{
+  "scope": "Structural media preview check only; not scientific review, rights clearance or publication authorization",
+  "generatedAt": "2026-12-17T13:31:30.270Z",
+  "modules": 25,
+  "uniqueBasePhotos": 9,
+  "repeatedBasePhotoGroups": [
+    {
+      "asset": "thorax-inspiration",
+      "modules": [
+        1,
+        4,
+        8
+      ]
+    },
+    {
+      "asset": "alveolus-capillary-atlas",
+      "modules": [
+        2,
+        5,
+        9,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "asset": "thorax-expiration",
+      "modules": [
+        3,
+        6,
+        23
+      ]
+    },
+    {
+      "asset": "spirometry-workstation",
+      "modules": [
+        7,
+        24
+      ]
+    },
+    {
+      "asset": "blood-gas-analyzer",
+      "modules": [
+        10,
+        14,
+        15,
+        16,
+        25
+      ]
+    },
+    {
+      "asset": "brain-spinal-cord",
+      "modules": [
+        17,
+        18,
+        19
+      ]
+    }
+  ],
+  "languageChecks": {
+    "RU": {
+      "cards": 25,
+      "missingModuleMedia": [],
+      "missingModuleInteractive": [],
+      "reflexAtlasLink": true,
+      "uniqueVisiblePreviewImages": 25,
+      "missingAssets": [],
+      "distinctFileHashes": 25,
+      "repeatedVisiblePreviews": [],
+      "topicCovers": 0,
+      "spirometryLinks": true
+    },
+    "EN": {
+      "cards": 25,
+      "missingModuleMedia": [],
+      "missingModuleInteractive": [],
+      "reflexAtlasLink": true,
+      "uniqueVisiblePreviewImages": 25,
+      "missingAssets": [],
+      "distinctFileHashes": 25,
+      "repeatedVisiblePreviews": [],
+      "topicCovers": 0,
+      "spirometryLinks": true
+    },
+    "KZ": {
+      "cards": 25,
+      "missingModuleMedia": [],
+      "missingModuleInteractive": [],
+      "reflexAtlasLink": true,
+      "uniqueVisiblePreviewImages": 25,
+      "missingAssets": [],
+      "distinctFileHashes": 25,
+      "repeatedVisiblePreviews": [],
+      "topicCovers": 0,
+      "spirometryLinks": true
+    }
+  },
+  "publicationGate": "PASS"
+}

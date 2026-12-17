@@ -1,0 +1,39 @@
+{
+  "base": "respiratory-course_R3_CONTROL_20261217.zip",
+  "base_files": 623,
+  "unchanged": 606,
+  "deleted": [],
+  "modified": [
+    "VERSION_INFO.txt",
+    "audit-results/media-preview-audit.json",
+    "course-audit.json",
+    "docs/RENDERED_AUDIT.json",
+    "docs/TEST_RESULTS.json",
+    "public/airway-resistance-station.js",
+    "public/alveolar-gas-station.js",
+    "public/alveolar-ventilation-station.js",
+    "public/app.js",
+    "public/course-assessment-bank.js",
+    "public/course-assessment-core.js",
+    "public/diffusion-station.js",
+    "public/lung-capacity-station.js",
+    "public/module-eight.js",
+    "public/module-ten.js",
+    "public/ventilation-station.css",
+    "test-r3-checkpoint.mjs"
+  ],
+  "added": [
+    "docs/expert-audit-20261217-r4/CLAIM_SOURCE_DECISION.csv",
+    "docs/expert-audit-20261217-r4/COVERAGE.json",
+    "docs/expert-audit-20261217-r4/FILE_CHANGE_MANIFEST.json",
+    "docs/expert-audit-20261217-r4/LOCAL_BUILD_INFO.json",
+    "docs/expert-audit-20261217-r4/MEDIA_CHECK.json",
+    "docs/expert-audit-20261217-r4/MEDIA_REUSE_CHECK.json",
+    "docs/expert-audit-20261217-r4/MODULE_LANGUAGE_MATRIX.csv",
+    "docs/expert-audit-20261217-r4/REPORT_RU.md",
+    "docs/expert-audit-20261217-r4/VERIFY_LOG.txt",
+    "public/r4-reviewed-questions.js",
+    "scripts/audit-expert-coverage-r4.mjs",
+    "test-r4-checkpoint.mjs"
+  ]
+}
