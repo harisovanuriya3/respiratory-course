@@ -6,3 +6,5 @@
 .alveolar-ventilation-station [data-rv-bar]{background:#d7a251}
 .alveolar-ventilation-station [data-flux-bar]{background:#167b9c}
 .alveolar-ventilation-station [data-vent-note]:empty,.alveolar-ventilation-station [data-gas-note]:empty{display:none}
+.alveolar-ventilation-station [data-bound-bar]{background:#b83954}
+.alveolar-ventilation-station [data-dissolved-bar]{background:#167b9c}

@@ -1,6 +1,6 @@
 const tr=(L,ru,en,kz)=>[ru,en,kz][L];
 export function pulmonaryResistanceValues(mpap,pawp,co){
- if(co<=0||mpap<pawp||pawp<0)throw new RangeError('Invalid hemodynamic inputs');
+ if(![mpap,pawp,co].every(Number.isFinite)||co<=0||mpap<pawp||pawp<0||!Number.isFinite((mpap-pawp)/co))throw new RangeError('Invalid hemodynamic inputs');
  return {gradient:mpap-pawp,pvr:(mpap-pawp)/co};
 }
 export function pulmonaryResistanceStation(mid,section,L,lang){
@@ -22,9 +22,9 @@ export function initPulmonaryResistanceStations(){
   const update=()=>{
    const [mpap,pawp,co]=inputs.map(x=>Number(x.value));
    names.forEach((n,i)=>root.querySelector('[data-'+n+'-out]').textContent=String(inputs[i].value));
-   if(mpap<pawp){
-    root.querySelector('[data-pvr]').textContent='—';
-    root.querySelector('[data-pvr-note]').textContent=['Проверьте исходные давления: mPAP меньше PAWP.','Check inputs: mPAP is below PAWP.','Бастапқы қысымдарды тексеріңіз: mPAP PAWP-тан төмен.'][L];return;
+   if(mpap<=pawp){
+    root.querySelector('[data-pvr]').textContent=mpap===pawp?'0.00':'—';
+    root.querySelector('[data-pvr-note]').textContent=mpap===pawp?tr(L,'Нулевой градиент: формальный результат 0 WU при положительном потоке не описывает реалистичное сосудистое русло.','Zero pressure gradient: the formal result 0 WU at positive flow does not describe a realistic vascular bed.','Қысым айырмасы нөл: оң ағында 0 WU формалды нәтижесі нақты тамырлық арнаны сипаттамайды.'):tr(L,'Проверьте исходные давления: mPAP меньше PAWP.','Check inputs: mPAP is below PAWP.','Бастапқы қысымдарды тексеріңіз: mPAP PAWP-тан төмен.');return;
    }
    root.querySelector('[data-pvr]').textContent=pulmonaryResistanceValues(mpap,pawp,co).pvr.toFixed(2);
    root.querySelector('[data-pvr-note]').textContent='';

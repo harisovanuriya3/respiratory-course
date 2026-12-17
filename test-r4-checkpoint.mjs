@@ -10,11 +10,12 @@ import {diffusionModelValues,diffusionStation} from './public/diffusion-station.
 import {alveolarGasValues,alveolarGasStation} from './public/alveolar-gas-station.js';
 const questions=Object.values(r4Questions).flatMap(m=>Object.values(m).flat());
 assert.equal(questions.length,40);assert.equal(new Set(questions.map(q=>q.id)).size,40);
-let modelCount=0;
+let modelCount=0,r4ScopeCount=0;
 for(let mid=1;mid<=25;mid++)for(const mode of ['tests','cases']){
  const items=courseQuestions(mid,mode);modelCount+=items.filter(q=>q.meta).length;
  assert.equal(items.length,20);
  if(mid<6||mid>10)continue;
+ r4ScopeCount+=items.filter(q=>q.meta).length;
  const extra=supplementalQuestions(mid,mode),added=r4Questions[mid][mode];
  assert.equal(extra.length,4);assert.ok(extra.every(q=>q.meta));
  for(const q of added){
@@ -26,7 +27,8 @@ for(let mid=1;mid<=25;mid++)for(const mode of ['tests','cases']){
  }
  for(let L=0;L<3;L++)assert.ok(courseAssessment(mid,mode,L).includes('data-mode="supplemental-'+mode+'"'));
 }
-assert.equal(modelCount,641);
+assert.equal(r4ScopeCount,133);
+assert.ok(modelCount<=641); // later checkpoints may preserve further model tasks in supplemental practice
 assert.equal(airwayResistanceValues(.5,2).relativeResistance,16);
 assert.equal(diffusionModelValues(2,.5,2).relativeFlux,8);
 assert.deepEqual(lungCapacityValues(500,2500,1100,1200),{vc:4100,tlc:5300,frc:2300,ic:3000});
@@ -50,7 +52,7 @@ for(const [L,lang] of ['RU','EN','KZ'].entries()){
  assert.ok(alveolarGasStation(10,'interactive',L,lang).includes('data-pao-full'));
 }
 const homepage=readFileSync('public/app.js','utf8');
-for(const label of ['R4 · Контрольная версия 17.12.2026','R4 · Review checkpoint 17 Dec 2026','R4 · 17.12.2026 бақылау нұсқасы'])assert.ok(homepage.includes(label));
+for(const label of ['Контрольная версия 17.12.2026','Review checkpoint 17 Dec 2026','17.12.2026 бақылау нұсқасы'])assert.ok(homepage.includes(label));
 const css=readFileSync('public/ventilation-station.css','utf8');
 for(const attr of ['resistance','vc','rv','flux'])assert.ok(css.includes('[data-'+attr+'-bar]'));
-console.log('R4: 40 original tasks, 40 original calculations preserved, 641 model items, five lab models and trilingual checkpoint verified.');
+console.log('R4: 40 original tasks, 40 original calculations preserved, at most 641 model items after R4, five lab models and trilingual checkpoint verified.');

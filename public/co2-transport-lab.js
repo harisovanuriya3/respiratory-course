@@ -1,3 +1,4 @@
+import {bicarbonatePH} from './co2-steady-values.js';
 // V89: academic teaching model of bicarbonate equilibrium and CO2 carriage.
 const m=location.pathname.match(/^\/modules\/15\/([a-z-]+)\/?$/);
 if(m && ['theory','interactive','practice','cases'].includes(m[1])){
@@ -12,7 +13,7 @@ if(m && ['theory','interactive','practice','cases'].includes(m[1])){
       <label>PaCO₂: <output id='v89-paco2'>40</output> mmHg <input id='v89-co2' type='range' min='20' max='80' step='2' value='40'></label>
       <label>HCO₃⁻: <output id='v89-hco3'>24</output> mmol/L <input id='v89-h' type='range' min='10' max='40' step='1' value='24'></label>
     </div>
-    <svg viewBox='0 0 360 145' width='100%' role='img' aria-label='Bicarbonate buffer equilibrium and erythrocyte CO2 transport' style='max-width:650px;background:#f8fafc;border-radius:12px'>
+    <svg viewBox='0 0 360 145' width='100%' role='img' aria-label='${tr('Бикарбонатный буфер и перенос CO₂ в эритроците','Bicarbonate buffer equilibrium and erythrocyte CO₂ transport','Бикарбонат буфері және эритроциттегі CO₂ тасымалы')}' style='max-width:650px;background:#f8fafc;border-radius:12px'>
       <rect x='8' y='12' width='156' height='116' rx='15' fill='#fee2e2' stroke='#b91c1c'/>
       <rect x='198' y='12' width='154' height='116' rx='15' fill='#dbeafe' stroke='#2563eb'/>
       <text x='86' y='36' font-size='12' text-anchor='middle' fill='#7f1d1d'>CO₂ + H₂O</text>
@@ -20,7 +21,7 @@ if(m && ['theory','interactive','practice','cases'].includes(m[1])){
       <text x='86' y='79' font-size='11' text-anchor='middle' fill='#7f1d1d'>${tr('Эритроцит','Erythrocyte','Эритроцит')}</text>
       <text x='275' y='44' font-size='12' text-anchor='middle' fill='#1e40af'>HCO₃⁻ ⇄ Cl⁻</text>
       <text x='275' y='66' font-size='11' text-anchor='middle' fill='#1e40af'>${tr('Плазма','Plasma','Плазма')}</text>
-      <path d='M164 72 H196' stroke='#0f766e' stroke-width='3'/><path d='M187 65 L197 72 L187 79' fill='none' stroke='#0f766e' stroke-width='2'/>
+      <path d='M164 72 H196 M188 66 L197 72 L188 78' fill='none' stroke='#0f766e' stroke-width='2'/><path d='M196 91 H164 M172 85 L163 91 L172 97' fill='none' stroke='#2563eb' stroke-width='2'/><text x='181' y='63' font-size='9' text-anchor='middle' fill='#0f766e'>HCO₃⁻</text><text x='181' y='102' font-size='9' text-anchor='middle' fill='#2563eb'>Cl⁻</text>
       <text x='180' y='111' font-size='10' text-anchor='middle' fill='#334155'>AE1</text>
     </svg>
     <p><strong>pH ≈ <output id='v89-ph'>7.40</output></strong> <span id='v89-status' aria-live='polite'></span></p>
@@ -35,7 +36,7 @@ if(m && ['theory','interactive','practice','cases'].includes(m[1])){
     </details>`;
     const pagination=main.querySelector('.pagination');if(pagination)main.insertBefore(section,pagination);else main.append(section);
     const co2=section.querySelector('#v89-co2'),h=section.querySelector('#v89-h');
-    const update=()=>{const p=Number(co2.value),b=Number(h.value),ph=6.1+Math.log10(b/(0.03*p));section.querySelector('#v89-paco2').textContent=p;section.querySelector('#v89-hco3').textContent=b;section.querySelector('#v89-ph').textContent=ph.toFixed(2);section.querySelector('#v89-status').textContent=ph<7.35?tr('— ацидемия','— acidemia','— ацидемия'):ph>7.45?tr('— алкалемия','— alkalemia','— алкалемия'):tr('— диапазон нормального pH','— normal pH range','— қалыпты pH аралығы');};
+    const update=()=>{const p=Number(co2.value),b=Number(h.value),ph=bicarbonatePH(p,b);section.querySelector('#v89-paco2').textContent=p;section.querySelector('#v89-hco3').textContent=b;section.querySelector('#v89-ph').textContent=ph.toFixed(2);section.querySelector('#v89-status').textContent=ph<7.35?tr('— ацидемия','— acidemia','— ацидемия'):ph>7.45?tr('— алкалемия','— alkalemia','— алкалемия'):tr('— диапазон нормального pH','— normal pH range','— қалыпты pH аралығы');};
     co2.addEventListener('input',update);h.addEventListener('input',update);update();
   }
 }

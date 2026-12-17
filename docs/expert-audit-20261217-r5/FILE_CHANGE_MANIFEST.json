@@ -1,0 +1,42 @@
+{
+  "base": "respiratory-course_R4_CONTROL_20261217.zip",
+  "base_files": 635,
+  "unchanged": 617,
+  "deleted": [],
+  "modified": [
+    "VERSION_INFO.txt",
+    "audit-results/media-preview-audit.json",
+    "course-audit.json",
+    "docs/RENDERED_AUDIT.json",
+    "docs/TEST_RESULTS.json",
+    "public/app.js",
+    "public/co2-transport-lab.js",
+    "public/course-assessment-bank.js",
+    "public/course-assessment-core.js",
+    "public/module-eleven.js",
+    "public/module-fifteen.js",
+    "public/module-thirteen.js",
+    "public/module-twelve.js",
+    "public/oxygen-delivery-station.js",
+    "public/pulmonary-resistance-station.js",
+    "public/ventilation-station.css",
+    "public/vq-learning-model.js",
+    "test-r4-checkpoint.mjs"
+  ],
+  "added": [
+    "docs/expert-audit-20261217-r5/CLAIM_SOURCE_DECISION.csv",
+    "docs/expert-audit-20261217-r5/COVERAGE.json",
+    "docs/expert-audit-20261217-r5/FILE_CHANGE_MANIFEST.json",
+    "docs/expert-audit-20261217-r5/LOCAL_BUILD_INFO.json",
+    "docs/expert-audit-20261217-r5/MEDIA_CHECK.json",
+    "docs/expert-audit-20261217-r5/MEDIA_REUSE_CHECK.json",
+    "docs/expert-audit-20261217-r5/MODULE_LANGUAGE_MATRIX.csv",
+    "docs/expert-audit-20261217-r5/REPORT_RU.md",
+    "docs/expert-audit-20261217-r5/VERIFY_LOG.txt",
+    "public/capillary-equilibration-lab.js",
+    "public/co2-steady-values.js",
+    "public/r5-reviewed-questions.js",
+    "scripts/audit-expert-coverage-r5.mjs",
+    "test-r5-checkpoint.mjs"
+  ]
+}
