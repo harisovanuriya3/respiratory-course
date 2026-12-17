@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const app=readFileSync('public/app.js','utf8'),html=readFileSync('public/index.html','utf8'),css=readFileSync('public/responsive-reading.css','utf8'),js=readFileSync('public/figure-viewer.js','utf8');
+assert.ok(html.indexOf('responsive-reading.css')>html.indexOf('neuro-navigation.css'));
+assert.ok(html.includes('figure-viewer.js'));
+const page=app.slice(app.indexOf('function modulePage'),app.indexOf('function home'));
+assert.ok(page.indexOf('class="sectionnav"')<page.indexOf('class="lesson-card anatomy-preview"'));
+assert.ok(page.includes('class="inline-media-preview"'));assert.ok(page.includes('mediaAtlas(mid,L)'));
+assert.ok(css.includes('--study-visual-width:640px'));assert.ok(css.includes('--study-visual-height:390px'));assert.ok(css.includes('--study-visual-height:280px'));
+assert.ok(css.includes('grid-template-columns:minmax(0,1fr)'));assert.ok(css.includes('max-block-size:var(--study-visual-height)'));
+assert.ok(js.includes('showModal()'));assert.ok(js.includes('cloneNode(true)'));assert.ok(js.includes('opener?.focus()'));assert.ok(js.includes('Math.min(4'));assert.ok(js.includes('kk:'));
+console.log('R6.1 Responsive reading: early section navigation, collapsed inline atlas, compact figure styles and trilingual accessible enlargement.');

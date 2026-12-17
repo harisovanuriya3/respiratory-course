@@ -1,0 +1,26 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>R6.1 — проверка адаптивности</title><style>*{box-sizing:border-box}body{font:15px/1.5 Arial,sans-serif;margin:20px;color:#173e38;background:#f6f8f3}h1{font-size:23px}label{display:inline-block;margin:6px}button,select{font:inherit;padding:8px;border:1px solid #8db2a3;border-radius:6px;background:white;color:#173e38}button{cursor:pointer}#stage{overflow:auto;border:1px solid #9fb8aa;background:#dfe9e3;margin-top:12px;max-height:900px}iframe{display:block;border:0;background:white;max-width:none}pre{white-space:pre-wrap;background:#fff;border:1px solid #b8d0c3;padding:12px}small{color:#49645b}</style>
+<h1>R6.1 — проверка телефонов, планшетов и компьютеров</h1>
+<p>Реальная страница учебника в окне браузера с заданной шириной. Доступна только по прямому адресу контрольной ветки.</p>
+<label>Ширина <select id="width"><option>360</option><option selected>390</option><option>768</option><option>1440</option></select> px</label><label>Язык <select id="lang"><option>RU</option><option>EN</option><option>KZ</option></select></label><label>Раздел <select id="route"></select></label>
+<button id="open">Открыть</button> <button id="matrix">Проверить матрицу</button>
+<p><small>При проверке измеряются ширина документа, выход содержимого за экран, видимые иллюстрации, размеры и наличие увеличения. Внешние видео не проверяются.</small></p>
+<pre id="result" aria-live="polite">Готово.</pre><div id="stage"><iframe id="preview" title="Учебник в выбранной ширине" width="390" height="844"></iframe></div>
+<script type="module">
+const $=id=>document.getElementById(id),routes=['/','/contents','/media-library','/exam',...['2/theory','2/media','7/interactive','11/theory','14/interactive','16/interactive','18/media','20/interactive','24/interactive','25/virtual-patient'].map(x=>'/modules/'+x)];
+for(const path of routes){let o=document.createElement('option');o.value=path;o.textContent=path;$('route').append(o)}
+let frame=$('preview'),running=false;
+const inspect=(f,path,w,lang)=>{const d=f.contentDocument,m=d.querySelector('#main'),width=d.documentElement.clientWidth;if(!m)throw Error('No course content');
+ const visible=e=>e.getBoundingClientRect().width>8&&e.getBoundingClientRect().height>8&&e.checkVisibility({checkOpacity:true,checkVisibilityCSS:true});
+ const visuals=[...m.querySelectorAll('img,svg[viewBox]')].filter(e=>!e.parentElement.closest('svg')&&visible(e)).map(e=>({w:Math.round(e.getBoundingClientRect().width),h:Math.round(e.getBoundingClientRect().height),decorated:e.classList.contains('study-visual'),label:e.getAttribute('aria-label')||e.getAttribute('alt')||''}));
+ const nav=m.querySelector('.sectionnav'),after=m.querySelector('.anatomy-preview,.inline-media-preview');
+ return {path,w,lang,measured:width,scroll:d.documentElement.scrollWidth,overflow:d.documentElement.scrollWidth>width+2,visuals:visuals.length,maxWidth:Math.max(0,...visuals.map(v=>v.w)),maxHeight:Math.max(0,...visuals.map(v=>v.h)),enlarge:[...m.querySelectorAll('.figure-enlarge')].filter(visible).length,navBeforeAtlas:nav&&after?Boolean(nav.compareDocumentPosition(after)&Node.DOCUMENT_POSITION_FOLLOWING):null};
+};
+async function open(f,path,w,lang){f.width=w;f.height=w<=768?844:900;const params=new URLSearchParams({lang});await new Promise((resolve,reject)=>{const timer=setTimeout(()=>reject(Error('load timeout')),15000);f.onload=()=>{clearTimeout(timer);resolve()};f.src=path+'?'+params;});await f.contentDocument.fonts.ready;return inspect(f,path,w,lang);}
+$('open').onclick=async()=>{if(running)return;try{$('result').textContent=JSON.stringify(await open(frame,$('route').value,+$('width').value,$('lang').value),null,2)}catch(e){$('result').textContent=String(e)}};
+$('matrix').onclick=async()=>{if(running)return;running=true;$('matrix').disabled=true;$('open').disabled=true;const cases=[...['RU','EN','KZ'].flatMap(l=>[360,390,768,1440].flatMap(w=>routes.map(p=>[p,w,l])))];const rows=[];let next=0;const wrap=document.createElement('div');wrap.style.cssText='position:absolute;left:-20000px;top:0';document.body.append(wrap);
+ try{await Promise.all(Array.from({length:4},async()=>{const f=document.createElement('iframe');wrap.append(f);while(next<cases.length){const [path,w,lang]=cases[next++];try{rows.push(await open(f,path,w,lang))}catch(e){rows.push({path,w,lang,error:String(e)})}$('result').textContent='Проверено '+rows.length+' / '+cases.length;}f.remove()}));const errors=rows.filter(x=>x.error),overflow=rows.filter(x=>x.overflow);$('result').textContent=JSON.stringify({total:rows.length,errors,overflow,oversized:rows.filter(x=>x.maxWidth>760||x.maxHeight>500),details:rows.filter(x=>x.overflow||x.error)},null,2);window.responsiveAudit=rows}
+ finally{wrap.remove();running=false;$('matrix').disabled=false;$('open').disabled=false}
+};
+$('open').click();
+</script></html>
