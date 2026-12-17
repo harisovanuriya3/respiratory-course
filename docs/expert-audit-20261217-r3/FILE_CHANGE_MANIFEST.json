@@ -1,0 +1,29 @@
+{
+  "base": "R2_CONTROL_20261217.zip",
+  "base_files": 611,
+  "unchanged": 603,
+  "deleted": [],
+  "modified": [
+    "audit-results/media-preview-audit.json",
+    "course-audit.json",
+    "docs/RENDERED_AUDIT.json",
+    "docs/TEST_RESULTS.json",
+    "public/compliance-station.js",
+    "public/course-assessment-bank.js",
+    "public/course-assessment.js",
+    "public/module-one-expanded-data.js"
+  ],
+  "added_excluding_manifest": [
+    "docs/expert-audit-20261217-r3/CLAIM_SOURCE_DECISION.csv",
+    "docs/expert-audit-20261217-r3/COVERAGE.json",
+    "docs/expert-audit-20261217-r3/LOCAL_BUILD_INFO.json",
+    "docs/expert-audit-20261217-r3/MEDIA_CHECK.json",
+    "docs/expert-audit-20261217-r3/MEDIA_REUSE_CHECK.json",
+    "docs/expert-audit-20261217-r3/MODULE_LANGUAGE_MATRIX.csv",
+    "docs/expert-audit-20261217-r3/REPORT_RU.md",
+    "docs/expert-audit-20261217-r3/VERIFY_LOG.txt",
+    "public/r3-reviewed-questions.js",
+    "scripts/audit-expert-coverage-r3.mjs",
+    "test-r3-checkpoint.mjs"
+  ]
+}

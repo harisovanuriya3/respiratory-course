@@ -30,7 +30,10 @@ assert.equal(sections.length,17,'Must retain 17 lesson sections');
 assert.equal(new Set(sections.map(x=>x[0])).size,17,'Section keys must be unique');
 for(const m of modules)assert.equal(m.title.length,3,'Missing translated module title: '+m.id);
 for(const [mid,render,init] of labs){
- assert.ok(app.includes('${'+render+'(mid,section,L,lang)}'),'Laboratory not rendered: '+mid);
+ // Module 14 is intentionally rendered early on interactive pages and in
+ // its original position on other pages; test-r2-checkpoint checks the actual HTML.
+ if(mid===14)assert.ok(app.includes("oxygenStudyGuide(L)+oxygenDeliveryStation(mid,section,L,lang)")&&app.includes("?'':oxygenDeliveryStation(mid,section,L,lang)"),'Laboratory 14 conditional placements missing');
+ else assert.ok(app.includes('${'+render+'(mid,section,L,lang)}'),'Laboratory not rendered: '+mid);
  assert.ok(app.includes(init+'();'),'Laboratory not initialized: '+mid);
  assert.ok(media.includes("id==="+mid+"?"),'Lab not indexed in central media library: '+mid);
  assert.ok(media.includes("'/modules/"+mid+"/interactive'"),'Media library lacks lab link: '+mid);

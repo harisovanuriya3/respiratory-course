@@ -1,11 +1,12 @@
 {
-  "generatedAt": "2026-12-17T08:32:22.125Z",
+  "generatedAt": "2026-12-17T13:09:38.849Z",
   "modules": 25,
   "sectionsPerModule": 17,
   "advancedCases": 27,
   "mediaPreviewCount": 25,
-  "uniquePreviewAssets": 9,
-  "reusedPreviewAssets": [
+  "uniquePreviewAssets": 25,
+  "legacyBasePhotoCount": 9,
+  "legacyReusedBasePhotos": [
     {
       "asset": "thorax-inspiration",
       "modules": [
@@ -58,6 +59,33 @@
         19
       ]
     }
+  ],
+  "visiblePreviewSources": [
+    "/assets/clinical/thorax-inspiration.webp",
+    "/assets/clinical/alveolus-capillary-atlas.webp",
+    "/assets/clinical/thorax-expiration.webp",
+    "/assets/review-r2/module-04.png",
+    "/assets/lung-compliance-pressure-volume.svg",
+    "/assets/review-r2/module-06.png",
+    "/assets/clinical/spirometry-workstation.webp",
+    "/assets/alveolar-ventilation-patterns.svg",
+    "/assets/review-r2/module-09.png",
+    "/assets/clinical/blood-gas-analyzer.webp",
+    "/images/respiratory-alveolus-exchange.svg",
+    "/assets/review-r2/module-12.png",
+    "/assets/vq-relationships-physiology.svg",
+    "/assets/oxyhemoglobin-p50-curves.svg",
+    "/assets/review-r2/module-15.png",
+    "/assets/review-r2/module-16.png",
+    "/assets/clinical/brain-spinal-cord.webp",
+    "/assets/review-r2/module-18.png",
+    "/assets/review-r2/module-19.png",
+    "/assets/clinical/young-man.webp",
+    "/assets/altitude-alveolar-oxygen-comparison.svg",
+    "/assets/clinical/senior-man.webp",
+    "/assets/review-r2/module-23.png",
+    "/assets/review-r2/module-24.png",
+    "/assets/review-r2/module-25.png"
   ],
   "mediaLinks": [
     {

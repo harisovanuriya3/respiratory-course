@@ -1,0 +1,8 @@
+Respiratory course — R3 CONTROL checkpoint, 2026-12-17.
+Source baseline: harisovanuriya3/respiratory-course
+Verified remote R1 commit: 79df000cfffa9d43f76b5f0a315eb6035d0797fc
+Prior exact source checkpoint: respiratory-course_R2_CONTROL_20261217.zip
+R3 local source verification: f5d0a143387c16319121b4941926d9a97829cc38 (local verification commit).
+Review branch: review/respiratory-r3-20261217. No main merge or production deployment.
+Full source tree, no node_modules/dist/.git; review documentation and audit results included.
+Read docs/expert-audit-20261217-r3/REPORT_RU.md.

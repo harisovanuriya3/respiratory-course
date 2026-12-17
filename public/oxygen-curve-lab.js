@@ -6,7 +6,7 @@ if(match&&['theory','interactive','practice','cases'].includes(match[1])){
  const root=document.getElementById('main');
  if(root){
  const el=document.createElement('section');el.className='guided-v38';
- el.innerHTML=`<h3>${t('Лаборатория: кривая диссоциации оксигемоглобина','Laboratory: oxyhemoglobin dissociation curve','Зертхана: оксигемоглобин диссоциациясының қисығы')}</h3>
+ el.innerHTML=`<h3>${t('Дополнительная модель: кривая диссоциации оксигемоглобина','Supplemental model: oxyhemoglobin dissociation curve','Қосымша модель: оксигемоглобин диссоциациясының қисығы')}</h3>
  <p>${t('Исследуйте влияние PO₂, P50 и гемоглобина на расчётную сатурацию и содержание кислорода. P50 — PO₂ при 50%-ном насыщении гемоглобина.','Explore how PO₂, P50 and hemoglobin affect estimated saturation and oxygen content. P50 is the PO₂ at 50% hemoglobin saturation.','PO₂, P50 және гемоглобиннің есептік қанығуға және оттегі мөлшеріне әсерін зерттеңіз. P50 — гемоглобин 50% қаныққан кездегі PO₂.')}</p>
  <label>${t('PO₂','PO₂','PO₂')}: <output id='o2-po-val'></output> mmHg <input id='o2-po' type='range' min='10' max='120' step='2' value='60'></label>
  <label>P50: <output id='o2-p50-val'></output> mmHg <input id='o2-p50' type='range' min='20' max='35' step='1' value='27'></label>

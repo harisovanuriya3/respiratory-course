@@ -1,3 +1,4 @@
+import {r3Questions} from './r3-reviewed-questions.js';
 import {coreAssessmentBank} from './course-assessment-core.js';
 import {modelProblem} from './course-assessment-models.js';
 import {neuralScenarios,anatomyScenarios,centralScenarios} from './course-assessment-scenarios.js';
@@ -9,7 +10,7 @@ function contextual(item,scenario,index){return {...item,q:item.q.map((q,L)=>sce
 const unique=items=>{const seen=new Set;return items.filter(q=>{const key=normal(q.q[0]);if(seen.has(key))return false;seen.add(key);return true;});};
 function buildCourseQuestions(mid,mode='tests'){
  if(mid===1){
-  if(mode==='cases')return moduleOneCaseBank.RU.map((row,i)=>({title:[row[0],moduleOneCaseBank.EN[i][0],moduleOneCaseBank.KZ[i][0]],q:[0,1,2].map(L=>{const r=moduleOneCaseBank[['RU','EN','KZ'][L]][i];return r[1]+' '+r[2];}),options:moduleOneCaseOptions[i][0].map((_,j)=>moduleOneCaseOptions[i].map(lang=>lang[j])),answer:0,explain:[row[3],moduleOneCaseBank.EN[i][3],moduleOneCaseBank.KZ[i][3]],kind:['calculation','mechanism','interpretation','prediction','comparison'][i%5],written:true,source:'restored-module-one'}));
+  if(mode==='cases')return moduleOneCaseBank.RU.map((row,i)=>({title:[row[0],moduleOneCaseBank.EN[i][0],moduleOneCaseBank.KZ[i][0]],q:[0,1,2].map(L=>{const r=moduleOneCaseBank[['RU','EN','KZ'][L]][i];return r[1]+' '+r[2];}),options:moduleOneCaseOptions[i][0].map((_,j)=>moduleOneCaseOptions[i].map(lang=>lang[j])),answer:0,explain:[row[3],moduleOneCaseBank.EN[i][3],moduleOneCaseBank.KZ[i][3]],kind:['calculation','mechanism','mechanism','mechanism','mechanism','mechanism','mechanism','interpretation','calculation','prediction','interpretation','calculation','mechanism','mechanism','mechanism','mechanism','mechanism','mechanism','interpretation','prediction'][i],written:true,source:'restored-module-one'}));
   if(mode==='practice')return moduleOnePracticeBank.RU.map((row,i)=>({q:[row[0],moduleOnePracticeBank.EN[i][0],moduleOnePracticeBank.KZ[i][0]],options:row[1].map((_,j)=>[row[1][j],moduleOnePracticeBank.EN[i][1][j],moduleOnePracticeBank.KZ[i][1][j]]),answer:row[2],explain:[row[3],moduleOnePracticeBank.EN[i][3],moduleOnePracticeBank.KZ[i][3]],kind:'application',source:'restored-module-one'}));
   return transposeRows(moduleOneQuizBank,mode==='pretest'?'pre':'tests');
  }
@@ -31,11 +32,24 @@ function buildCourseQuestions(mid,mode='tests'){
  if(items.length!==20)throw Error('Insufficient unique test questions in module '+mid);
  return items;
 }
+// Replace only verified redundant learning items. Retain each displaced item
+// verbatim in a separate, optional practice bank, without changing the 20-item score.
+function revisedQuestions(mid,mode){
+ const original=buildCourseQuestions(mid,mode),newItems=r3Questions[mid]?.[mode];
+ if(!newItems)return {items:original,displaced:[]};
+ const indices=mid===1&&mode==='tests'?[15,16]:original.map((q,i)=>q.meta?i:-1).filter(i=>i>=0).slice(-newItems.length);
+ if(indices.length!==newItems.length)throw Error('R3 replacement count mismatch '+mid+'/'+mode);
+ const items=[...original],displaced=indices.map(i=>original[i]);
+ indices.forEach((i,j)=>{items[i]=newItems[j];});
+ return {items,displaced};
+}
+export const supplementalQuestions=(mid,mode)=>revisedQuestions(mid,mode).displaced;
 // One public assessment interface for all 25 modules. Module-specific source
 // banks are retained unchanged; this adapter checks a common contract.
 export function courseQuestions(mid,mode='tests'){
  if(!Number.isInteger(mid)||mid<1||mid>25)throw Error('Invalid respiratory module: '+mid);
- const items=buildCourseQuestions(mid,mode);
+ if(mode==='supplemental-tests'||mode==='supplemental-cases')return supplementalQuestions(mid,mode.slice('supplemental-'.length));
+ const items=revisedQuestions(mid,mode).items;
  if(!['tests','cases'].includes(mode))return items;
  if(items.length!==20)throw Error('Module '+mid+' '+mode+': expected 20, received '+items.length);
  const seenPrompts=[new Set(),new Set(),new Set()];

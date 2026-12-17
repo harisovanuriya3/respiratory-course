@@ -1,5 +1,6 @@
 {
-  "generatedAt": "2026-12-17T08:36:32.786Z",
+  "scope": "Structural media preview check only; not scientific review, rights clearance or publication authorization",
+  "generatedAt": "2026-12-17T13:09:38.711Z",
   "modules": 25,
   "uniqueBasePhotos": 9,
   "repeatedBasePhotoGroups": [
@@ -62,9 +63,11 @@
       "missingModuleMedia": [],
       "missingModuleInteractive": [],
       "reflexAtlasLink": true,
-      "uniqueVisiblePreviewImages": 14,
+      "uniqueVisiblePreviewImages": 25,
+      "missingAssets": [],
+      "distinctFileHashes": 25,
       "repeatedVisiblePreviews": [],
-      "topicCovers": 11,
+      "topicCovers": 0,
       "spirometryLinks": true
     },
     "EN": {
@@ -72,9 +75,11 @@
       "missingModuleMedia": [],
       "missingModuleInteractive": [],
       "reflexAtlasLink": true,
-      "uniqueVisiblePreviewImages": 14,
+      "uniqueVisiblePreviewImages": 25,
+      "missingAssets": [],
+      "distinctFileHashes": 25,
       "repeatedVisiblePreviews": [],
-      "topicCovers": 11,
+      "topicCovers": 0,
       "spirometryLinks": true
     },
     "KZ": {
@@ -82,11 +87,13 @@
       "missingModuleMedia": [],
       "missingModuleInteractive": [],
       "reflexAtlasLink": true,
-      "uniqueVisiblePreviewImages": 14,
+      "uniqueVisiblePreviewImages": 25,
+      "missingAssets": [],
+      "distinctFileHashes": 25,
       "repeatedVisiblePreviews": [],
-      "topicCovers": 11,
+      "topicCovers": 0,
       "spirometryLinks": true
     }
   },
-  "publicationGate": "BLOCKED_VISUAL_AUDIT"
+  "publicationGate": "PASS"
 }
