@@ -75,3 +75,7 @@ const css=readFileSync('public/virtual-encounters.css','utf8');assert.ok(css.inc
 console.log('Five virtual encounters: trilingual content, distinct portraits, 5 complete paths, masking, delay/rescue, prerequisites, secure resume, export and preserved 25 cases verified.');
 
 assert.ok(readFileSync('public/figure-viewer.js','utf8').includes('.vp-person,.vp-gallery'));
+
+let ventilation=createEncounter('ventilation');ventilation=run(ventilation,['support','exam']);
+assert.ok(encounterLogText(ventilation,0).includes('Контакт после помощи лучше'));
+assert.ok(encounterLogText(ventilation,1).includes('After support the patient is more alert'));

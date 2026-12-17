@@ -14,7 +14,7 @@ const words={
  portrait:A('Учебный синтетический портрет, не фотография пациента|Synthetic teaching portrait, not a patient photograph|Оқу синтетикалық портреті, пациент фотосы емес'),
  rr:A('ЧД /мин|RR /min|ТЖ /мин'),hr:A('Пульс /мин|Pulse /min|Пульс /мин'),bp:A('АД мм рт. ст.|BP mmHg|АҚ мм сын. бағ.'),
  baseline:A('Жалоба при поступлении|Presenting complaint|Бастапқы шағым'),
- stateInitial:A('Исходное состояние|Initial state|Бастапқы күй'),stateWorse:A('Учебная ветвь ухудшения|Deterioration branch|Нашарлау оқу тармағы'),stateSupported:A('Помощь / план организованы: нужна переоценка|Support / plan arranged: reassessment needed|Көмек / жоспар ұйымдастырылды: қайта бағалау қажет'),stateMasked:A('Оксигенация не равна устранению причины|Oxygenation does not establish resolution|Оксигенация себептің жойылуын білдірмейді'),
+ stateInitial:A('Исходное состояние|Initial state|Бастапқы күй'),stateWorse:A('Учебная ветвь ухудшения|Deterioration branch|Нашарлау оқу тармағы'),stateSupported:A('Помощь / план организованы; наблюдение продолжается|Support / plan arranged; observation continues|Көмек / жоспар ұйымдастырылды; бақылау жалғасады'),stateMasked:A('Оксигенация не равна устранению причины|Oxygenation does not establish resolution|Оксигенация себептің жойылуын білдірмейді'),
  recheck:A('Повторно оценить пациента|Reassess the patient|Пациентті қайта бағалау'),
  wait:A('Отложить активные действия|Defer active action|Белсенді әрекетті кейінге қалдыру'),
  waited:A('Прошло несколько условных шагов. Проверьте пациента и приоритеты.|Several illustrative steps passed. Review the patient and priorities.|Бірнеше шартты қадам өтті. Пациент пен басымдықтарды қайта қараңыз.'),
@@ -61,7 +61,7 @@ function replyFor(event,state,L){
  if(!event.ready)return w('pending',L)+(a.requires||[]).map(id=>actionLabel(encounterAction(state.id,id),L)).join('; ');
  if(event.id==='wait')return w('waited',L);
  if(event.id==='recheck')return `${w('recheck',L)}: ${event.snapshot.rr}/min · SpO₂ ${event.snapshot.spo2}% · ${event.snapshot.bp} mmHg. ${event.snapshot.speech[L]}`;
- return a.reply[L];
+ return (a.replyStates?.[event.snapshot.branch]||a.reply)[L];
 }
 // Reconstruct snapshots from the action sequence, not from editable cached vitals.
 function logRows(state){let cursor=createEncounter(state.id);return state.events.map(ev=>{cursor=performEncounterAction(cursor,ev.id);return {...ev,snapshot:encounterFrame(cursor)};});}
@@ -73,6 +73,7 @@ export function initVirtualEncounters(L,lang){
  const root=document.querySelector('[data-virtual-encounters]');if(!root)return;
  const requested=new URLSearchParams(location.search).get('patient');let p=patientById(requested),state=null,group='history',saveError=false;
  if(p){try{state=restoreEncounter(localStorage.getItem('neuro-resp-vp1:'+p.id),p.id);}catch{state=createEncounter(p.id);saveError=true;}}
+ document.title=(p?p.name[L]+' · ':'')+w('title',L);
  const save=()=>{if(!state)return;try{localStorage.setItem('neuro-resp-vp1:'+state.id,serializeEncounter(state));}catch{saveError=true;}};
  const textState=()=>{const hypothesis=root.querySelector('[data-hypothesis]'),reasoning=root.querySelector('[data-reasoning]');if(hypothesis)state.hypothesis=hypothesis.value;if(reasoning)state.reasoning=reasoning.value;};
  function render(){
@@ -82,7 +83,7 @@ export function initVirtualEncounters(L,lang){
   const stateLabel=f.masked?'stateMasked':f.branch==='worse'?'stateWorse':f.branch==='supported'?'stateSupported':'stateInitial';
   const current=p.actions.filter(a=>a.group===group),extra=group==='exam'?[{id:'recheck',repeatable:true}]:group==='care'?[{id:'wait',repeatable:true}]:[];
   const tabs=['history','exam','tests','care'].map(g=>`<button type="button" data-group="${g}" aria-pressed="${g===group}">${w(g,L)}</button>`).join('');
-  const actions=[...current,...extra].map(a=>{const used=state.done.includes(a.id),pending=(a.requires||[]).filter(id=>!state.done.includes(id));const event=[...events].reverse().find(x=>x.id===a.id);return `<article class="vp-action"><button type="button" data-action="${a.id}" ${state.finished||used&&!a.repeatable?'disabled':''}>${used&&a.repeatable?w('repeat',L)+': ':''}${e(actionLabel(a,L))}</button>${pending.length?`<small>${w('pending',L)}${pending.map(id=>e(actionLabel(encounterAction(p.id,id),L))).join('; ')}</small>`:''}${event?`<div class="vp-result">${e(replyFor(event,state,L))}</div>`:''}</article>`;}).join('');
+  const actions=[...current,...extra].map(a=>{const used=state.done.includes(a.id),pending=(a.requires||[]).filter(id=>!state.done.includes(id));const event=[...events].reverse().find(x=>x.id===a.id);return `<article class="vp-action"><button type="button" data-action="${a.id}" ${state.finished||used&&!a.repeatable?'disabled':''}>${used&&a.repeatable?w('repeat',L)+': ':''}${e(actionLabel(a,L))}</button>${pending.length?`<small>${w('pending',L)}${pending.map(id=>e(actionLabel(encounterAction(p.id,id),L))).join('; ')}</small>`:''}${event?`<div class="vp-result"><small>${w('steps',L)}: ${event.at}</small>${e(replyFor(event,state,L))}</div>`:''}</article>`;}).join('');
   const summary=state.finished?reviewHtml():'';
   root.innerHTML=`<p><a href="/patients/simulation?lang=${lang}">← ${w('gallery',L)}</a> · <a href="/modules/${p.module}/theory?lang=${lang}">${L===0?'Теория':L===1?'Theory':'Теория'} ${p.module}</a></p>
   <div class="vp-layout"><aside class="vp-person"><div class="vp-portrait"><img src="/assets/clinical/${p.portrait}.webp" alt="${e(p.name[L])}" style="--vp-breath:${Math.max(1,60/f.rr).toFixed(2)}s"><span class="vp-live" aria-hidden="true"></span></div><small>${w('portrait',L)}</small><h2>${e(p.name[L])}</h2><p>${e(p.setting[L])}</p><p class="vp-status ${f.branch==='worse'?'vp-danger':''}">${w(stateLabel,L)}</p><div class="vp-vitals"><span>${w('rr',L)}<b>${f.rr}</b></span><span>${w('hr',L)}<b>${f.hr}</b></span><span>SpO₂<b>${f.spo2}%</b></span><span>${w('bp',L)}<b>${f.bp}</b></span></div><blockquote>${e(patientSpeech)}</blockquote><button type="button" data-speak>${w('speak',L)}</button><small data-voice-notice></small><p>${w('steps',L)}: <strong>${state.clock}</strong></p></aside>
