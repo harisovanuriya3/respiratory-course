@@ -1,0 +1,42 @@
+{
+  "base": "respiratory-course_R5_CONTROL_20261217.zip",
+  "base_files": 649,
+  "unchanged": 631,
+  "deleted": [],
+  "modified": [
+    "VERSION_INFO.txt",
+    "audit-results/media-preview-audit.json",
+    "course-audit.json",
+    "docs/RENDERED_AUDIT.json",
+    "docs/TEST_RESULTS.json",
+    "public/acid-base-station.js",
+    "public/additional-clinical-readings.js",
+    "public/app.js",
+    "public/course-assessment-bank.js",
+    "public/course-assessment-core.js",
+    "public/exercise-gas-station.js",
+    "public/module-eighteen.js",
+    "public/module-nineteen.js",
+    "public/module-seventeen.js",
+    "public/module-sixteen.js",
+    "public/module-twenty.js",
+    "test-r5-checkpoint.mjs",
+    "test-scenario-question-preservation.mjs"
+  ],
+  "added": [
+    "docs/expert-audit-20261217-r6/CLAIM_SOURCE_DECISION.csv",
+    "docs/expert-audit-20261217-r6/COVERAGE.json",
+    "docs/expert-audit-20261217-r6/FILE_CHANGE_MANIFEST.json",
+    "docs/expert-audit-20261217-r6/LOCAL_BUILD_INFO.json",
+    "docs/expert-audit-20261217-r6/MEDIA_CHECK.json",
+    "docs/expert-audit-20261217-r6/MEDIA_REUSE_CHECK.json",
+    "docs/expert-audit-20261217-r6/MODULE_LANGUAGE_MATRIX.csv",
+    "docs/expert-audit-20261217-r6/REPORT_RU.md",
+    "docs/expert-audit-20261217-r6/VERIFY_LOG.txt",
+    "public/r6-reviewed-questions.js",
+    "public/regulation-exercise-values.js",
+    "scripts/audit-expert-coverage-r6.mjs",
+    "test-r6-checkpoint.mjs"
+  ],
+  "total": 662
+}

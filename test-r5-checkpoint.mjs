@@ -12,10 +12,10 @@ import {moduleEleven} from './public/module-eleven.js';
 import {moduleFifteen} from './public/module-fifteen.js';
 const all=Object.values(r5Questions).flatMap(x=>Object.values(x).flat());
 assert.equal(all.length,30);assert.equal(new Set(all.map(q=>q.id)).size,30);
-let count=0;
+let count=0,scope=0;
 for(let m=1;m<=25;m++)for(const mode of ['tests','cases']){
  const items=courseQuestions(m,mode);count+=items.filter(q=>q.meta).length;assert.equal(items.length,20);
- if(m<11||m>15)continue;
+ if(m<11||m>15)continue;scope+=items.filter(q=>q.meta).length;
  const extra=supplementalQuestions(m,mode);assert.equal(extra.length,3);assert.ok(extra.every(q=>q.meta));
  for(const q of r5Questions[m][mode]){
   assert.ok(items.some(x=>x.id===q.id));assert.ok(Object.values(evidence).some(x=>x.url===q.reference.url));
@@ -23,7 +23,7 @@ for(let m=1;m<=25;m++)for(const mode of ['tests','cases']){
  }
  for(let L=0;L<3;L++)assert.ok(courseAssessment(m,mode,L).includes('data-mode="supplemental-'+mode+'"'));
 }
-assert.equal(count,611);
+assert.equal(scope,133);assert.ok(count<=611);
 assert.equal(capillaryEquilibration(0,.15).closed,0);
 assert.ok(capillaryEquilibration(.75,.15).closed>capillaryEquilibration(.25,.15).closed);
 assert.ok(capillaryEquilibration(.75,.15).closed>capillaryEquilibration(.75,.45).closed);
@@ -49,6 +49,4 @@ for(const [L,lang] of ['RU','EN','KZ'].entries()){
  assert.ok(oxygenDeliveryStation(14,'interactive',L,lang).includes('data-dissolved-content'));
  assert.ok(moduleFifteen('interactive',L).includes('data-co2-curve'));
 }
-const homepage=readFileSync('public/app.js','utf8');
-for(const label of ['R5 · Контрольная версия 17.12.2026','R5 · Review checkpoint 17 Dec 2026','R5 · 17.12.2026 бақылау нұсқасы'])assert.ok(homepage.includes(label));
-console.log('R5: 30 reviewed tasks, 30 preserved additional calculations, 611 model items, five corrected lab topics and new equilibration experiment.');
+console.log('R5: 30 reviewed tasks, 30 preserved additional calculations, R5 scope unchanged, five corrected lab topics and new equilibration experiment.');

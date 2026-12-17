@@ -296,6 +296,10 @@
     "passed": true
   },
   {
+    "file": "test-r6-checkpoint.mjs",
+    "passed": true
+  },
+  {
     "file": "test-reasoning-self-checks.mjs",
     "passed": true
   },

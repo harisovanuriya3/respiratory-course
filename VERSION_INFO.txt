@@ -1,7 +1,7 @@
-Respiratory course — R5 CONTROL checkpoint, 2026-12-17.
+Respiratory course — R6 CONTROL checkpoint, 2026-12-17.
 Repository: harisovanuriya3/respiratory-course.
-Verified remote R4 commit: b915fb05980d831cff980a0bc19e6a7677dc4326.
-Prior exact source checkpoint: respiratory-course_R4_CONTROL_20261217.zip.
-Review branch: review/respiratory-r5-20261217. No main merge or production deployment.
+Verified remote R5 commit: 8a77a31fb1c636fe8989699076f8d4b9b62bb246.
+Prior exact source checkpoint: respiratory-course_R5_CONTROL_20261217.zip.
+Review branch: review/respiratory-r6-20261217. No main merge or production deployment.
 Full source tree, no node_modules/dist/.git; review documentation and audit results included.
-Read docs/expert-audit-20261217-r5/REPORT_RU.md.
+Read docs/expert-audit-20261217-r6/REPORT_RU.md.
