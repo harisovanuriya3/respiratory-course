@@ -11,7 +11,7 @@ if(match&&['theory','interactive','practice','cases'].includes(match[1])){
  <label>${t('PO₂','PO₂','PO₂')}: <output id='o2-po-val'></output> mmHg <input id='o2-po' type='range' min='10' max='120' step='2' value='60'></label>
  <label>P50: <output id='o2-p50-val'></output> mmHg <input id='o2-p50' type='range' min='20' max='35' step='1' value='27'></label>
  <label>${t('Гемоглобин','Hemoglobin','Гемоглобин')}: <output id='o2-hb-val'></output> g/dL <input id='o2-hb' type='range' min='6' max='18' step='1' value='15'></label>
- <svg viewBox='0 0 350 205' width='100%' role='img' aria-label='Illustrative hemoglobin oxygen saturation curve' style='max-width:650px;background:#f8fafc;border-radius:12px'>
+ <svg viewBox='0 0 350 205' width='100%' role='img' aria-label='${t("Учебная кривая насыщения гемоглобина кислородом","Illustrative hemoglobin oxygen saturation curve","Гемоглобиннің оттегімен қанығуының оқу қисығы")}' style='max-width:650px;background:#f8fafc;border-radius:12px'>
  <line x1='38' y1='170' x2='334' y2='170' stroke='#475569'/><line x1='38' y1='16' x2='38' y2='170' stroke='#475569'/>
  <text x='170' y='197' font-size='11' fill='#334155'>PO₂ (mmHg)</text><text x='4' y='12' font-size='11' fill='#334155'>SaO₂ (%)</text>
  <path id='o2-curve' fill='none' stroke='#dc2626' stroke-width='3'/><circle id='o2-dot' r='5' fill='#0f766e'/>

@@ -1,0 +1,92 @@
+{
+  "generatedAt": "2026-12-17T08:36:32.786Z",
+  "modules": 25,
+  "uniqueBasePhotos": 9,
+  "repeatedBasePhotoGroups": [
+    {
+      "asset": "thorax-inspiration",
+      "modules": [
+        1,
+        4,
+        8
+      ]
+    },
+    {
+      "asset": "alveolus-capillary-atlas",
+      "modules": [
+        2,
+        5,
+        9,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "asset": "thorax-expiration",
+      "modules": [
+        3,
+        6,
+        23
+      ]
+    },
+    {
+      "asset": "spirometry-workstation",
+      "modules": [
+        7,
+        24
+      ]
+    },
+    {
+      "asset": "blood-gas-analyzer",
+      "modules": [
+        10,
+        14,
+        15,
+        16,
+        25
+      ]
+    },
+    {
+      "asset": "brain-spinal-cord",
+      "modules": [
+        17,
+        18,
+        19
+      ]
+    }
+  ],
+  "languageChecks": {
+    "RU": {
+      "cards": 25,
+      "missingModuleMedia": [],
+      "missingModuleInteractive": [],
+      "reflexAtlasLink": true,
+      "uniqueVisiblePreviewImages": 14,
+      "repeatedVisiblePreviews": [],
+      "topicCovers": 11,
+      "spirometryLinks": true
+    },
+    "EN": {
+      "cards": 25,
+      "missingModuleMedia": [],
+      "missingModuleInteractive": [],
+      "reflexAtlasLink": true,
+      "uniqueVisiblePreviewImages": 14,
+      "repeatedVisiblePreviews": [],
+      "topicCovers": 11,
+      "spirometryLinks": true
+    },
+    "KZ": {
+      "cards": 25,
+      "missingModuleMedia": [],
+      "missingModuleInteractive": [],
+      "reflexAtlasLink": true,
+      "uniqueVisiblePreviewImages": 14,
+      "repeatedVisiblePreviews": [],
+      "topicCovers": 11,
+      "spirometryLinks": true
+    }
+  },
+  "publicationGate": "BLOCKED_VISUAL_AUDIT"
+}

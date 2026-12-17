@@ -1,0 +1,26 @@
+{
+  "baseline": "49f2c9682bbabaf50e73b6c74d06b70773c82cae",
+  "modules": 25,
+  "languages": 3,
+  "sectionsPerModule": 17,
+  "renderedCombinations": 1275,
+  "renderErrors": 0,
+  "detectedPlaceholders": 0,
+  "repeatedParagraphGroups": 902,
+  "learningItems": 1000,
+  "modelBasedItems": 713,
+  "textCoverModules": [
+    4,
+    6,
+    9,
+    12,
+    15,
+    16,
+    18,
+    19,
+    23,
+    24,
+    25
+  ],
+  "automaticChecksAreScientificCertification": false
+}

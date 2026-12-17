@@ -1,0 +1,195 @@
+{
+  "generatedAt": "2026-12-17T08:32:22.125Z",
+  "modules": 25,
+  "sectionsPerModule": 17,
+  "advancedCases": 27,
+  "mediaPreviewCount": 25,
+  "uniquePreviewAssets": 9,
+  "reusedPreviewAssets": [
+    {
+      "asset": "thorax-inspiration",
+      "modules": [
+        1,
+        4,
+        8
+      ]
+    },
+    {
+      "asset": "alveolus-capillary-atlas",
+      "modules": [
+        2,
+        5,
+        9,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "asset": "thorax-expiration",
+      "modules": [
+        3,
+        6,
+        23
+      ]
+    },
+    {
+      "asset": "spirometry-workstation",
+      "modules": [
+        7,
+        24
+      ]
+    },
+    {
+      "asset": "blood-gas-analyzer",
+      "modules": [
+        10,
+        14,
+        15,
+        16,
+        25
+      ]
+    },
+    {
+      "asset": "brain-spinal-cord",
+      "modules": [
+        17,
+        18,
+        19
+      ]
+    }
+  ],
+  "mediaLinks": [
+    {
+      "module": 1,
+      "media": true,
+      "interactive": true
+    },
+    {
+      "module": 2,
+      "media": true,
+      "interactive": true
+    },
+    {
+      "module": 3,
+      "media": true,
+      "interactive": true
+    },
+    {
+      "module": 4,
+      "media": true,
+      "interactive": true
+    },
+    {
+      "module": 5,
+      "media": true,
+      "interactive": true
+    },
+    {
+      "module": 6,
+      "media": true,
+      "interactive": true
+    },
+    {
+      "module": 7,
+      "media": true,
+      "interactive": true
+    },
+    {
+      "module": 8,
+      "media": true,
+      "interactive": true
+    },
+    {
+      "module": 9,
+      "media": true,
+      "interactive": true
+    },
+    {
+      "module": 10,
+      "media": true,
+      "interactive": true
+    },
+    {
+      "module": 11,
+      "media": true,
+      "interactive": true
+    },
+    {
+      "module": 12,
+      "media": true,
+      "interactive": true
+    },
+    {
+      "module": 13,
+      "media": true,
+      "interactive": true
+    },
+    {
+      "module": 14,
+      "media": true,
+      "interactive": true
+    },
+    {
+      "module": 15,
+      "media": true,
+      "interactive": true
+    },
+    {
+      "module": 16,
+      "media": true,
+      "interactive": true
+    },
+    {
+      "module": 17,
+      "media": true,
+      "interactive": true
+    },
+    {
+      "module": 18,
+      "media": true,
+      "interactive": true
+    },
+    {
+      "module": 19,
+      "media": true,
+      "interactive": true
+    },
+    {
+      "module": 20,
+      "media": true,
+      "interactive": true
+    },
+    {
+      "module": 21,
+      "media": true,
+      "interactive": true
+    },
+    {
+      "module": 22,
+      "media": true,
+      "interactive": true
+    },
+    {
+      "module": 23,
+      "media": true,
+      "interactive": true
+    },
+    {
+      "module": 24,
+      "media": true,
+      "interactive": true
+    },
+    {
+      "module": 25,
+      "media": true,
+      "interactive": true
+    }
+  ],
+  "duplicateTextGroups": [],
+  "notes": [
+    "Automated exact-normalized duplicate scan only. Semantically similar tasks require human review.",
+    "Media link existence in HTML does not verify visual quality, asset loading or runtime behavior.",
+    "Academic references and correctness of clinical cases require manual evidence verification."
+  ]
+}
