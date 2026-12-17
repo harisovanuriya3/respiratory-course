@@ -1,13 +1,15 @@
 {
   "base": "R2_CONTROL_20261217.zip",
   "base_files": 611,
-  "unchanged": 603,
+  "unchanged": 601,
   "deleted": [],
   "modified": [
+    "VERSION_INFO.txt",
     "audit-results/media-preview-audit.json",
     "course-audit.json",
     "docs/RENDERED_AUDIT.json",
     "docs/TEST_RESULTS.json",
+    "public/app.js",
     "public/compliance-station.js",
     "public/course-assessment-bank.js",
     "public/course-assessment.js",

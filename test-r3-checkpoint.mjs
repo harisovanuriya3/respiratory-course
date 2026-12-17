@@ -35,3 +35,8 @@ for(const [L,lang] of ['RU','EN','KZ'].entries()){
 }
 assert.ok(readFileSync('public/course-assessment.js','utf8').includes('item.reference.url'));
 console.log('R3: 34 new source-linked tasks, 34 preserved in separate practice, 681 model-based learning items, localized compliance and ABG arithmetic validated.');
+
+const homepage=readFileSync('public/app.js','utf8');
+for(const label of ['R3 · Контрольная версия 17.12.2026','R3 · Review checkpoint 17 Dec 2026','R3 · 17.12.2026 бақылау нұсқасы'])assert.ok(homepage.includes(label));
+assert.ok(!homepage.includes('Версия 2026.11.06'));
+console.log('R3 cover label matches the checkpoint in all languages.');
