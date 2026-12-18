@@ -180,6 +180,10 @@
     "passed": true
   },
   {
+    "file": "test-lecturer-avatar-r68.mjs",
+    "passed": true
+  },
+  {
     "file": "test-lesson-localization.mjs",
     "passed": true
   },

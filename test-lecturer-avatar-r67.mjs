@@ -30,5 +30,5 @@ let count=lectureParts(18,0).length;for(let i=0;i<count;i++){const hook=current;
 assert.equal(spoken.length,count);assert.equal(root.dataset.avatarState,'finished');assert.equal($('progress').value,count);
 $('prev').onclick();$('play').onclick();const first=current;$('stop').onclick();assert.equal(root.dataset.avatarState,'idle');let n=spoken.length;first.done();assert.equal(spoken.length,n,'cancelled lecture must not resume');
 $('play').onclick();root.open=false;eventHandlers.toggle();assert.equal(root.dataset.avatarState,'idle');assert.ok(cancels>=2);
-const source=readFileSync('public/app.js','utf8');assert.ok(source.includes("section==='theory'?lecturerAvatarCard(mid,L,lang):''"));assert.ok(source.includes('R6.7 · Контрольная версия'));
+const source=readFileSync('public/app.js','utf8');assert.ok(source.includes("section==='theory'?lecturerAvatarCard(mid,L,lang):''"));assert.ok(source.includes('R6.8 · Контрольная версия'));
 console.log('R6.7: 75 localized topic lectures; portrait file, full text, manual parts, event state, pause, stop, auto-advance and stale callbacks checked.');

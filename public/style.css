@@ -196,3 +196,26 @@ body{padding-bottom:76px}
 [data-avatar-status]:empty{display:none}
 @media(max-width:600px){.lecturer-avatar>summary{padding:9px 10px;gap:9px}.lecturer-portrait{flex-basis:54px;width:54px;height:68px;border-radius:10px}.lecturer-title strong{font-size:1rem}.lecturer-title small{font-size:.76rem}.lecturer-panel{padding:0 10px 12px}.lecturer-lesson{display:block}.lecturer-figure{margin-top:10px;max-width:220px}.lecturer-controls button{min-height:44px}.lecturer-caption{padding:10px}.lecturer-progress{font-size:.8rem}}
 @media(min-width:601px){.lecturer-avatar[open] .lecturer-portrait{flex-basis:102px;width:102px;height:128px}}
+
+/* R6.8: four registered portrait frames; the animation is illustrative, not phoneme-aligned video. */
+.lecturer-avatar .lecturer-portrait{background-image:var(--lecturer-mimic);background-size:200% 200%;background-position:0 0;background-repeat:no-repeat;width:76px;height:76px;flex-basis:76px}
+.lecturer-avatar[data-avatar-portrait=static] .lecturer-portrait{background-image:var(--lecturer-static);background-size:cover;background-position:50% 32%}
+.lecturer-avatar[data-avatar-portrait=animated][open][data-avatar-state=reading] .lecturer-portrait,
+.lecturer-avatar[data-avatar-portrait=animated][open][data-avatar-demo=true] .lecturer-portrait{animation:lecturer-mimic-r68 2.65s steps(1,end) infinite;box-shadow:0 0 0 3px #d6eee5;border-color:#39836e}
+@keyframes lecturer-mimic-r68{
+ 0%,11%,40%,59%,84%,100%{background-position:0 0}
+ 12%{background-position:100% 0} /* blink */
+ 17%,48%,69%,90%{background-position:0 100%} /* small mouth opening */
+ 29%,79%,96%{background-position:100% 100%} /* rounded mouth */
+}
+.lecturer-motion-controls{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;border:1px solid #dce7e1;background:#f7faf8;border-radius:10px;padding:10px;margin:0 0 13px}
+.lecturer-motion-controls label{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:.83rem;color:#214d45;max-width:100%}
+.lecturer-motion-controls select{max-width:100%;font-size:.85rem;padding:5px 7px;border:1px solid #8ba89e;border-radius:6px;background:white;color:#193f36}
+.lecturer-motion-controls button,.lecturer-controls button{background:white;border:1px solid #759b8e;color:#174b3e;border-radius:8px;padding:8px 13px;font-weight:600;cursor:pointer;font-size:.85rem;min-height:40px}
+.lecturer-controls [data-avatar-play]:not(:disabled){background:#206b56;color:white;border-color:#206b56}
+.lecturer-motion-controls button:disabled,.lecturer-controls button:disabled{cursor:default;color:#687c76;background:#f1f4f2;border-color:#d7e2dd}
+.lecturer-motion-controls [aria-pressed=true]{background:#205e52;color:white}
+.lecturer-motion-controls [role=status]{font-size:.78rem;color:#3a6458}
+@media(min-width:601px){.lecturer-avatar[open] .lecturer-portrait{width:128px;height:128px;flex-basis:128px}}
+@media(max-width:600px){.lecturer-avatar .lecturer-portrait{width:60px;height:60px;flex-basis:60px}.lecturer-avatar[open] .lecturer-portrait{width:78px;height:78px;flex-basis:78px}.lecturer-motion-controls button{min-height:44px}.lecturer-motion-controls label{width:100%}}
+@media(prefers-reduced-motion:reduce){.lecturer-avatar[data-avatar-portrait=animated][open][data-avatar-state=reading] .lecturer-portrait{animation:none}}
