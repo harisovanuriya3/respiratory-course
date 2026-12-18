@@ -219,3 +219,16 @@ body{padding-bottom:76px}
 @media(min-width:601px){.lecturer-avatar[open] .lecturer-portrait{width:128px;height:128px;flex-basis:128px}}
 @media(max-width:600px){.lecturer-avatar .lecturer-portrait{width:60px;height:60px;flex-basis:60px}.lecturer-avatar[open] .lecturer-portrait{width:78px;height:78px;flex-basis:78px}.lecturer-motion-controls button{min-height:44px}.lecturer-motion-controls label{width:100%}}
 @media(prefers-reduced-motion:reduce){.lecturer-avatar[data-avatar-portrait=animated][open][data-avatar-state=reading] .lecturer-portrait{animation:none}}
+
+/* R6.9 — author-provided sample, separate from browser narration. */
+.lecturer-video{margin:0;min-width:0;max-width:100%;flex:0 1 190px;display:flex;flex-direction:column;gap:7px}
+.lecturer-video video{display:block;width:100%;height:auto;max-width:190px;max-height:255px;object-fit:contain;background:#eef4f1;border:1px solid #d4e2da;border-radius:10px}
+.lecturer-video figcaption{font-size:.76rem;line-height:1.43;color:#45625a;overflow-wrap:anywhere}
+.lecturer-video figcaption strong,.lecturer-video figcaption span{display:block}
+.lecturer-video figcaption span{margin-top:4px}
+.lecturer-welcome{margin:18px 0 24px}
+.lecturer-welcome-body{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr);align-items:start;gap:16px;padding:12px}
+.lecturer-video--full video{max-width:170px;max-height:302px}
+.lecturer-welcome-body h3{margin-top:0}
+@media(max-width:600px){.lecturer-video--theory{margin:0 0 12px;max-width:100%;display:grid;grid-template-columns:minmax(0,130px) minmax(0,1fr);align-items:start;gap:12px}.lecturer-video--theory video{max-width:130px;max-height:174px}.lecturer-welcome-body{grid-template-columns:minmax(0,120px) minmax(0,1fr);gap:10px;padding:9px}.lecturer-video--full video{max-width:120px;max-height:215px}}
+@media(max-width:350px){.lecturer-welcome-body,.lecturer-video--theory{display:flex;flex-direction:column}}
