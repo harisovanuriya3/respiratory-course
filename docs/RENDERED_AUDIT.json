@@ -3061,7 +3061,7 @@
       "section": "interactive",
       "language": "RU",
       "primaryCharacters": 2832,
-      "characters": 36281,
+      "characters": 42787,
       "placeholder": false,
       "controls": 112,
       "patient": false,
@@ -3313,8 +3313,8 @@
       "module": 18,
       "section": "media",
       "language": "RU",
-      "primaryCharacters": 3339,
-      "characters": 22679,
+      "primaryCharacters": 9845,
+      "characters": 29185,
       "placeholder": false,
       "controls": 50,
       "patient": false,
@@ -7736,7 +7736,7 @@
       "section": "interactive",
       "language": "EN",
       "primaryCharacters": 2628,
-      "characters": 33178,
+      "characters": 39362,
       "placeholder": false,
       "controls": 112,
       "patient": false,
@@ -7988,8 +7988,8 @@
       "module": 18,
       "section": "media",
       "language": "EN",
-      "primaryCharacters": 3195,
-      "characters": 21253,
+      "primaryCharacters": 9379,
+      "characters": 27437,
       "placeholder": false,
       "controls": 50,
       "patient": false,
@@ -12411,7 +12411,7 @@
       "section": "interactive",
       "language": "KZ",
       "primaryCharacters": 2641,
-      "characters": 33343,
+      "characters": 39528,
       "placeholder": false,
       "controls": 112,
       "patient": false,
@@ -12663,8 +12663,8 @@
       "module": 18,
       "section": "media",
       "language": "KZ",
-      "primaryCharacters": 2925,
-      "characters": 21372,
+      "primaryCharacters": 9110,
+      "characters": 27557,
       "placeholder": false,
       "controls": 50,
       "patient": false,
@@ -16575,6 +16575,54 @@
     },
     {
       "language": "RU",
+      "text": "Пять рефлексов: от рецептора до эффектора. Цветом различены сенсорный, центральный и моторный участки. Стрелки обозначают направление сигнала, ⊣ — суммарное тормозное влияние. Схемы функциональные, не анатомическая карта всех синапсов.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "CN V — основной сенсорный вход, а не обонятельный нерв. В моторном ответе участвуют несколько нервов; IX не следует обозначать как единственный или обязательный эфферент. Детальный пептидергический путь Li et al. установлен преимущественно в эксперименте на мышах.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "Типичный кашель включает вдох, компрессионную фазу при закрытой голосовой щели и выброс воздуха после её открытия. Чувствительность кашлевых афферентов неоднородна, а NTS — часть распределённой сети, не единственный «центр кашля».",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "SAR возбуждают нейроны NTS; итоговое действие на инспираторную активность тормозное (⊣). Объём 1500 мл не является универсальным порогом: при спокойном дыхании взрослого вклад рефлекса обычно невелик. Детали синаптических связей основаны главным образом на экспериментальных исследованиях.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "Брадикардия и периферическая вазоконстрикция возникают параллельно, а не последовательно. При апноэ хеморефлексы также могут усиливать ответ. Детальные стволовые сети изучались у млекопитающих; выраженность ответа у человека вариабельна.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "Гипоксемический вентиляционный ответ прежде всего обеспечивают каротидные тельца. CO₂/pH чувствуют периферические и центральные компоненты; центральная рецепция внутри ЦНС не проходит по IX или X. RTN — важный узел, но не единственный центральный сенсор.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
       "text": "Качественная схема без прогнозируемых числовых значений. Ползунок обозначает только условную выраженность стимула. Рефлексы зависят от контекста; кашель и апноэ показаны упрощённо.",
       "paths": [
         "17/interactive",
@@ -19948,6 +19996,54 @@
     },
     {
       "language": "EN",
+      "text": "Five reflexes from receptor to effector. Colors distinguish sensory, central and motor components. Arrows indicate signal direction; ⊣ denotes net inhibition. Functional diagrams, not complete anatomical connectomes.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "EN",
+      "text": "CN V is the main sensory input, not the olfactory nerve. Multiple motor nerves contribute; IX is not the sole or obligatory efferent. Li et al. identified the detailed peptidergic pathway primarily in mice.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "EN",
+      "text": "Typical cough includes inspiration, compression with the glottis closed, and expulsion after it opens. Cough afferents are heterogeneous; NTS is part of a distributed network, not a single cough center.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "EN",
+      "text": "SAR inputs excite NTS neurons; net influence on inspiratory activity is inhibitory (⊣). 1500 mL is not a universal threshold: the reflex usually contributes little during quiet adult breathing. Detailed synaptic pathways derive mainly from experimental studies.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "EN",
+      "text": "Bradycardia and peripheral vasoconstriction occur in parallel, not sequentially. Chemoreflexes may augment the response during apnea. Detailed brainstem circuits were studied in mammals; human response magnitude varies.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "EN",
+      "text": "Carotid bodies principally mediate the hypoxemic ventilatory response. Peripheral and central components sense CO₂/pH; central sensing is within the CNS, not via IX or X. RTN is a major node but not the sole central sensor.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "EN",
       "text": "Qualitative diagram without predicted numerical values. The slider represents illustrative stimulus intensity only. Reflexes depend on context; cough and apnea are simplified.",
       "paths": [
         "17/interactive",
@@ -22741,6 +22837,54 @@
     },
     {
       "language": "KZ",
+      "text": "Рецептордан эффекторға дейінгі бес рефлекс. Түстер сезімтал, орталық және моторлық бөліктерді ажыратады. Жебелер сигнал бағытын, ⊣ қорытынды тежегіш әсерді білдіреді. Сызбалар функционалдық, барлық синапстардың анатомиялық картасы емес.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "KZ",
+      "text": "CN V — иіс сезу жүйкесі емес, негізгі сезімтал кіріс. Қимыл жауабына бірнеше жүйке қатысады; IX жалғыз немесе міндетті эфферент емес. Li және әріптестері пептидергиялық жолды негізінен тышқандарда анықтады.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "KZ",
+      "text": "Әдеттегі жөтел дем алуды, дауыс саңылауы жабық кездегі қысу фазасын және ашылғаннан кейін ауа шығаруды қамтиды. Афференттер әркелкі; NTS — жалғыз орталық емес, таралған желінің бөлігі.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "KZ",
+      "text": "SAR NTS нейрондарын қоздырады; инспираторлық белсенділікке қорытынды әсер тежегіш (⊣). 1500 мл әмбебап шек емес: ересектің тыныш тынысында үлесі әдетте аз. Синапстық байланыстар негізінен эксперименттерде зерттелген.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "KZ",
+      "text": "Брадикардия мен шеткі вазоконстрикция бірінен кейін бірі емес, қатар жүреді. Апноэ кезінде хеморефлекстер де жауапты күшейтуі мүмкін. Ми бағанының желілері сүтқоректілерде зерттелген; адамда жауаптың айқындылығы өзгермелі.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "KZ",
+      "text": "Гипоксемиялық вентиляциялық жауапты негізінен каротид денешіктері қамтамасыз етеді. CO₂/pH-ты шеткі және орталық компоненттер сезеді; орталық рецепция ОЖЖ ішінде жүреді, IX немесе X арқылы емес. RTN — маңызды, бірақ жалғыз орталық сенсор емес.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "KZ",
       "text": "Сандық болжам жасамайтын сапалық сызба. Жүгірткі тек шартты тітіркендіргіш күшін білдіреді. Рефлекстер жағдайға тәуелді; жөтел мен апноэ жеңілдетіліп көрсетілген.",
       "paths": [
         "17/interactive",
@@ -23700,7 +23844,7 @@
     "17/theory/RU": "08d02ab2c5140d7cd669a5d825e2e0d2d70cb5fed858ef0c02e432ad94b571bc",
     "17/one-minute/RU": "e25a34836e04e4c89b5683c967d67e96c3bc398cca3123356f747910ad3ffcf7",
     "17/clinical/RU": "85231643a11c6414ad797e7d991a96a875ae3ec1cbff656ec2d09d3e49d9d7b6",
-    "17/interactive/RU": "c25a76802f65833289b802cf50b01fb20dd6add295f58a707fa4a77986a268e7",
+    "17/interactive/RU": "4a508d4298123ba8cea600473477a822966a21f576dfcdabbb1e081e6656139a",
     "17/practice/RU": "3e2bb3fcf886d6e37e27b06e34b35775bd7758b0975f4ffe3d4ef4ad0332c16e",
     "17/cases/RU": "89e99ef18bb8b70dded981a4ab39347a0ca364df26a05f73a591532292cc58f9",
     "17/tests/RU": "5a46cf3e6c95d53480ba5f0566991ec4c8a5d7c8f379a0fa375c1284e93a0220",
@@ -23723,7 +23867,7 @@
     "18/tests/RU": "aca34a452e96fe1615437c6ad690d2612500556b63c21966c3e8944d84b261b8",
     "18/questions/RU": "7029d363a30d3c62939aaaf1ab218b88d4944632b3cae0c1dc0196fc16f95059",
     "18/virtual-patient/RU": "07f6a56c9fb858d7aba209b9c121f8e063ace209d402f39275594575fe96149c",
-    "18/media/RU": "69c424d44db8ba726ec31df9b0520f20d6c149307c8227c31cfd707726c53473",
+    "18/media/RU": "257856c5bb37c0fdd4c49e00b12005f9c74e9b36f5a2c260acf25e498c471506",
     "18/glossary/RU": "51b7f8e0d9313dfc86a16d0149d6a3d1aeedab3af941d93d9629d831b63fd31c",
     "18/voice/RU": "5735d37b0fb63c68343cf5bc968a8a2421ff9d35f2d4cb0dcd5040648d20d132",
     "18/progress/RU": "cdcefef4dccd7938e6184472bba21f034d977af9230b7d6f6a2d3020953b3a12",
@@ -24125,7 +24269,7 @@
     "17/theory/EN": "bbd0d6295fdba33842662d2adefee3c3993ce3de4bfbbe20d2278b413ddbdd54",
     "17/one-minute/EN": "72a8344e63a1f6f469017d90e8335cf940b4d9760f0e8c4d4c5bcc314f81a9b2",
     "17/clinical/EN": "234c4bea741b5c2b0050fb8b04e20a039e23e0d72e345a9809706a120dc11041",
-    "17/interactive/EN": "01b0376314306543f2c58e65303e32e18be90f74271a344dff3c667a6cfee9db",
+    "17/interactive/EN": "5a61cfe22fe7c65ee2fe73dc870925fa0dbe4d700df97c4d30782c48c21d924e",
     "17/practice/EN": "4906357be05af29fd0a81965fb176492a363c3e97b9a565efc080791e95f6930",
     "17/cases/EN": "0100731218f2c83ca599790199bea7574c3c16bc6075734e5a8f45e18647fbb8",
     "17/tests/EN": "2bc29a6dadf0b1524201b14a800cf6133dcb71573940e37cf861e8a770a83159",
@@ -24148,7 +24292,7 @@
     "18/tests/EN": "fa09bbacbdea5b743480a5623331e3af19fedf19757361b899fb7dd79cb3abf3",
     "18/questions/EN": "e74d5e59ba8bf58e76894dad80f700ed2c59d745d611adf5a5043910ed726b46",
     "18/virtual-patient/EN": "dc1b275ba2def32fd3fecc7b34267a30bac69a3d1465a2be03c981993da4c530",
-    "18/media/EN": "70dc3c12420eb352e5e7f844c786b5a540e647e44881e59a5289923d006c2f5b",
+    "18/media/EN": "83330f0411d4c5289b48755215f745702a31143c2e97ea7f6475ca5c7d60c384",
     "18/glossary/EN": "42897aa2fedd929b712078a091683db8985bca1fbf327ef547459c50db3a4a7a",
     "18/voice/EN": "85e48cf59ecbbcc26ffecf6f71075c32d6f1c8d9e5b4adc53e4e8984e7c8265b",
     "18/progress/EN": "c19364caa61a4b88e9549d4e3e011664a48af1437fa58da9136f3fd81ae0d604",
@@ -24550,7 +24694,7 @@
     "17/theory/KZ": "a790cb5b62168859f6911c69cf2afc4a6d25ec72a6598abdde4fe996c40fac8e",
     "17/one-minute/KZ": "3c37f44267e46c88713527a54879b270c490235ff662face0c1f72e4ffc460ad",
     "17/clinical/KZ": "ee229a293b91ffb672654e91ce68e2ec60b6715a26c23c1b641bc136950173ac",
-    "17/interactive/KZ": "b2d953f65904feeb087210389f18c303d7f31af58ce411ec53e5d05e511b3fdd",
+    "17/interactive/KZ": "7cc9b021b48f6d433b0cbbb4d8d15fedadbc232d1a5a2a37b019bf648632da9d",
     "17/practice/KZ": "b3f47ff2303807becabd1bda9aa2c480d5b818e16cfd53c301cc57ad93cdb3a3",
     "17/cases/KZ": "252f2376204b6307a9c7800b3d1968049dc3a3b2eb11fde7632efd89bcbc8bf1",
     "17/tests/KZ": "7ddaee27120ad106885c951f50ffdcbcebb4dac909205924d452dc865db9ffdd",
@@ -24573,7 +24717,7 @@
     "18/tests/KZ": "87fbd7b4001545434d5a36d44a5d8ed502e30b48d834089ccf569edb14bfefc4",
     "18/questions/KZ": "0f0388935cdbe861146d3db0c81b8fdee9a05f141789cc6200050420a9fa2073",
     "18/virtual-patient/KZ": "e55e41ffc948a6444ae97f00ff91d3f4d7f4a5125050900059f355fba34861a9",
-    "18/media/KZ": "65b89464fc8c86e747a30d8acf1becd7eea388790c5495aa8be061b225f00d3a",
+    "18/media/KZ": "726c4104a220c615400a2b73397d28432328dea83b7da31c3c43714f4de80f28",
     "18/glossary/KZ": "f7f53676317f21c4b424c5c4c01e96939b77b44608e306147bd00e5a0c02bd6e",
     "18/voice/KZ": "2f9e4a0e433067d17f27a52a0d66b6d38a63b0257954f3f49630a487a52dc075",
     "18/progress/KZ": "4e861ee4e598c70744af52bfb4886f6e0fea5d34d0ebc6471e30143016531cf9",

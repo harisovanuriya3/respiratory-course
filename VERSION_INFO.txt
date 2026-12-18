@@ -1,6 +1,6 @@
-Respiratory course — R6.3 REFLEX LEARNING CONTROL checkpoint, 2026-12-18.
+Respiratory course — R6.4 SCIENTIFIC REFLEX PATHWAYS checkpoint, 2026-12-18.
 Repository: harisovanuriya3/respiratory-course.
-Prior verified remote R6.2 commit: fbe539dcca6713abf101e19e59ee47e82e6fabbd.
-Prior exact source checkpoint: respiratory-course_R6.2_REFLEX_20261218.zip.
-Review branch: review/respiratory-r63-learning-20261218. No main merge or production deployment.
-Full source tree; no node_modules/dist/.git. Read docs/reflex-learning-r63/REPORT_RU.md.
+Prior verified remote R6.3 commit: 516a6e000b61b07b26f9946f2455a1e6491eb396.
+Prior exact source checkpoint: respiratory-course_R6.3_REFLEX_LEARNING_20261218.zip.
+Review branch: review/respiratory-r64-scientific-20261218. No main merge or production deployment.
+Full source tree; no node_modules/dist/.git. Read docs/reflex-scientific-r64/REPORT_RU.md.

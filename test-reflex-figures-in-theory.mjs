@@ -6,7 +6,7 @@ assert.ok(app.includes("section==='theory'&&mid===18?scientificallyReviewedRefle
 assert.ok(app.includes("section==='media'&&mid===18?scientificallyReviewedReflexFigures(L)"));
 for(let L=0;L<3;L++){
  const html=scientificallyReviewedReflexFigures(L);
- assert.equal((html.match(/class="reviewed-reflex-svg"/g)||[]).length,2);
+ assert.equal((html.match(/class="reviewed-reflex-svg"/g)||[]).length,5);
  assert.ok(html.includes('CN V')&&html.includes('CN X (vagus)'));
  assert.ok(html.includes('1500'));
 }

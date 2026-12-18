@@ -1,0 +1,1 @@
+Full npm run verify: PASS. 112/112 Node test suites; 1275 rendered pages; no errors, placeholders or short pages; 5 distinct scientific circuit topologies, source links, multilingual alternate layout. Final node height adjustment checked by targeted test; live browser verification recorded after deployment.

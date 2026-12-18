@@ -80,3 +80,29 @@
 .reflex-answer{padding:.65rem;background:#e4f1e8;border-left:3px solid #2a7c66;border-radius:.3rem}
 @media(max-width:820px){.reflex-significance-content{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:420px){.reflex-study summary{min-height:44px}.reflex-study h4{font-size:.91rem}.reflex-study p{font-size:.9rem}.reflex-stage-text .reflex-stage-explanation{font-size:.86rem}}
+
+/* R6.4: scientific pathway diagrams with unique topology and legible mobile reading. */
+.scientifically-reviewed-reflex-figures{background:#f6faf8;border:1px solid #c6ddd3;padding:clamp(.7rem,2vw,1.2rem)}
+.reviewed-reflex-intro,.reviewed-reflex-abbreviations{line-height:1.6;font-size:.9rem;color:#43645a}
+#main .reviewed-reflex-figure{margin-block:1rem;overflow:visible!important;border:1px solid #d9e6e0;background:#fff;padding:clamp(.65rem,1.5vw,1rem);box-shadow:0 2px 7px #193d3210}
+.reviewed-reflex-figure h4{font-size:1.05rem;margin:0 0 .7rem;color:#184c41}
+#main .reviewed-reflex-figure>.reviewed-reflex-svg{min-width:0;width:100%;max-inline-size:min(100%,940px)!important;max-block-size:410px!important;display:block;margin-inline:auto;height:auto!important;background:#f7faf8;border-radius:.6rem}
+.reviewed-reflex-qualification{margin:.7rem 0;padding:.7rem .8rem;border-left:3px solid #63549c;background:#f4f2f9;border-radius:.4rem;color:#36405a}
+.reviewed-reflex-qualification>p{margin:.35rem 0 0;font-size:.9rem;line-height:1.55}
+.reviewed-reflex-sources{display:flex;flex-wrap:wrap;gap:.25rem .75rem;padding:.3rem .1rem;font-size:.82rem;line-height:1.4;overflow-wrap:anywhere}
+.reviewed-reflex-sources>strong{flex:0 0 100%;color:#41655a}
+.reviewed-reflex-sources a{color:#1c6858;text-decoration:underline;text-underline-offset:2px}
+.reviewed-mobile-path{display:none}
+@media(max-width:700px){
+ #main .reviewed-reflex-figure>.reviewed-reflex-svg{display:none!important}
+ #main .reviewed-reflex-figure>.figure-enlarge{margin:.5rem 0 .75rem;min-height:44px}
+ .reviewed-mobile-path{display:grid;gap:.65rem}
+ .reviewed-mobile-stage{border-left:4px solid var(--stage-color);border-radius:.55rem;background:var(--stage-pale);padding:.7rem;min-width:0;position:relative}
+ .reviewed-mobile-stage:not(:last-of-type)::after{content:"↓";position:absolute;left:50%;bottom:-.77rem;color:#4c6d63;font-weight:800;line-height:1rem}
+ .reviewed-mobile-stage h5{margin:0 0 .3rem;color:var(--stage-color);font-size:.87rem;text-transform:none}
+ .reviewed-mobile-stage p{border-top:1px solid #00000012;padding:.35rem 0;margin:.12rem 0;font-size:.87rem;line-height:1.35}
+ .reviewed-mobile-stage p strong,.reviewed-mobile-stage p span{display:block}
+ .reviewed-mobile-stage p span{margin-top:.15rem}
+ .reviewed-mobile-feedback{border-left:4px solid #a95149;border-radius:.5rem;background:#fff6ed;padding:.65rem;font-size:.86rem;margin:0;color:#853c35}
+ .reviewed-reflex-sources a{flex-basis:100%}
+}
