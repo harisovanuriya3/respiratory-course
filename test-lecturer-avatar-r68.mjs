@@ -5,7 +5,7 @@ assert.ok(existsSync('public'+lecturerMimic));assert.ok(existsSync('public'+lect
 assert.ok(readFileSync('public'+lecturerMimic).length<150000);
 for(let m=1;m<=25;m++)for(let L=0;L<3;L++){
  const html=lecturerAvatarCard(m,L,['RU','EN','KZ'][L]);
- for(const s of [lecturerMimic,lecturerPortrait,'data-avatar-portrait-select','data-avatar-demo-button','data-avatar-demo-status','data-avatar-portrait="animated"'])assert.ok(html.includes(s));
+ for(const s of [lecturerMimic,lecturerPortrait,'data-avatar-portrait-select','data-avatar-demo-button','data-avatar-demo-status','data-avatar-portrait="video"'])assert.ok(html.includes(s));
 }
 const names=['play','pause','stop','prev','next','status','caption','progress','position','rate','portrait-select','demo-button','demo-status'];
 const nodes=Object.fromEntries(names.map(s=>['[data-avatar-'+s+']',{value:s==='rate'?'1':s==='portrait-select'?'animated':0,disabled:false,textContent:'',attrs:{},setAttribute(k,v){this.attrs[k]=v;}}]));

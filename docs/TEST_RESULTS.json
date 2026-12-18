@@ -184,6 +184,10 @@
     "passed": true
   },
   {
+    "file": "test-lecturer-section-guides-r610.mjs",
+    "passed": true
+  },
+  {
     "file": "test-lecturer-video-r69.mjs",
     "passed": true
   },

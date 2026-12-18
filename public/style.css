@@ -232,3 +232,16 @@ body{padding-bottom:76px}
 .lecturer-welcome-body h3{margin-top:0}
 @media(max-width:600px){.lecturer-video--theory{margin:0 0 12px;max-width:100%;display:grid;grid-template-columns:minmax(0,130px) minmax(0,1fr);align-items:start;gap:12px}.lecturer-video--theory video{max-width:130px;max-height:174px}.lecturer-welcome-body{grid-template-columns:minmax(0,120px) minmax(0,1fr);gap:10px;padding:9px}.lecturer-video--full video{max-width:120px;max-height:215px}}
 @media(max-width:350px){.lecturer-welcome-body,.lecturer-video--theory{display:flex;flex-direction:column}}
+
+/* R6.10 — actual supplied video portrait by default, section-specific guidance. */
+.lecturer-avatar[data-avatar-portrait=video] .lecturer-portrait{background-image:var(--lecturer-video-portrait);background-size:cover;background-position:center;animation:none}
+.lecturer-legacy{margin:0 0 10px}
+.lecturer-legacy>summary{cursor:pointer;font-size:.82rem;color:#466b60;font-weight:600;padding:5px 0}
+.lecturer-legacy .lecturer-motion-controls{margin:6px 0 9px}
+.lecturer-legacy .lecturer-disclosure{margin:0}
+.lecturer-avatar .lecturer-title{min-width:0}
+.lecturer-avatar .lecturer-title small{overflow-wrap:anywhere}
+@media(max-width:600px){.lecturer-avatar[open] .lecturer-portrait{flex-basis:60px;width:60px;height:60px}}
+.lecturer-reflex-select{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:9px 11px;background:#eef6f3;border:1px solid #bfd7ce;border-radius:9px;margin-bottom:12px;font-size:.85rem}
+.lecturer-reflex-select label{display:flex;align-items:center;flex-wrap:wrap;gap:6px;min-width:0;max-width:100%;color:#214d45;font-weight:600}
+.lecturer-reflex-select select{max-width:100%;min-width:0;border:1px solid #8ba89e;border-radius:7px;padding:7px;color:#214d45;background:#fff}
