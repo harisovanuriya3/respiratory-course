@@ -117,3 +117,22 @@ body{padding-bottom:76px}
 
 /* Anatomical scenes: explicit model values, readable plots and manual animation. */
 .clinical-scene{margin:20px 0;padding:22px;border:1px solid #b9d2d7;border-radius:18px;background:#f7fafb;color:#203740}.clinical-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:22px;align-items:start}.clinical-grid:has(.clinical-portrait){grid-template-columns:minmax(0,.85fr) minmax(0,1fr)}.clinical-grid:has(.clinical-portrait) .clinical-console{grid-column:1/-1}.clinical-anatomy{position:relative;margin:0;background:#e6edf0;border-radius:12px;overflow:hidden;height:350px}.clinical-anatomy img{height:100%;width:100%;object-fit:contain;display:block}.clinical-anatomy .clinical-phase-image{position:absolute;inset:0;opacity:0}.clinical-phase{position:absolute;bottom:8px;right:8px;background:#fff;padding:3px 9px;border-radius:20px;font-size:12px}.clinical-portrait{margin:0}.clinical-portrait img{height:350px;width:100%;object-fit:cover;border-radius:12px}.clinical-portrait figcaption,.clinical-credit,.clinical-legend{font-size:12px;line-height:1.5;color:#455b62}.clinical-console label{display:block;margin:12px 0}.clinical-console input[type=range]{width:100%;accent-color:#007c83}.clinical-console output{float:right;font-weight:700}.clinical-console code{display:block;white-space:normal;overflow-wrap:anywhere;font-size:13px}.clinical-result{font-size:23px;font-weight:700;color:#00656d}.clinical-buttons{display:flex;gap:10px;margin:14px 0;flex-wrap:wrap}.clinical-buttons button{background:#00656d;color:white;border:0;border-radius:8px;padding:10px 16px;cursor:pointer}.clinical-console canvas{width:100%;height:auto;display:block;background:white;border-radius:8px}.clinical-console p{line-height:1.6}.clinical-console button:focus-visible,.clinical-console input:focus-visible{outline:3px solid #c35928;outline-offset:3px}@media(max-width:700px){.clinical-scene{padding:12px}.clinical-grid,.clinical-grid:has(.clinical-portrait){grid-template-columns:1fr}.clinical-anatomy,.clinical-portrait img{height:280px}.clinical-grid:has(.clinical-portrait) .clinical-console{grid-column:auto}}
+
+/* R6.5 voice controls: compact, keyboard accessible, responsive. */
+.course-speech{margin:12px 0 18px;padding:12px 16px}
+.course-speech summary{cursor:pointer;font-weight:700;color:var(--ink,#174b43)}
+.course-speech .speech-help{font-size:.82rem;line-height:1.5;margin:8px 0}
+.speech-actions{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:8px 0}
+.speech-actions[hidden],.speech-actions [hidden]{display:none!important}
+.speech-settings label{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:.88rem}
+.speech-settings input[type=range]{width:100px;max-width:100%}
+.speech-draft-label{display:block;margin:10px 0;font-weight:600}
+.speech-draft-label textarea{display:block;width:100%;box-sizing:border-box;font-weight:400;margin-top:5px}
+.speech-field-tools{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:4px 0 10px;max-width:100%}
+.speech-field-tools button,.course-speech button{font-size:.84rem;min-height:36px;white-space:normal}
+.speech-field-tools button[aria-pressed=true],.course-speech button[aria-pressed=true]{background:#9c332f;color:white}
+.speech-field-tools [role=status],.course-speech [role=status],[data-reflex-speech-status]{font-size:.8rem;color:#315b52;line-height:1.4;overflow-wrap:anywhere}
+[data-reflex-speech-status]:empty,.course-speech [role=status]:empty{display:none}
+@media(max-width:600px){.course-speech{padding:10px}.speech-field-tools button,.course-speech button{min-height:44px}.speech-settings label{width:100%}.speech-actions button{max-width:100%}}
+.speech-question-button{font-size:.82rem;min-height:36px;margin:4px 0 8px}
+@media(max-width:600px){.speech-question-button{min-height:44px}}
