@@ -64,3 +64,19 @@
 .reflex-anatomy-figure details{margin:.35rem 0 .55rem;font-size:.85rem}
 .reflex-anatomy-figure details summary{font-weight:600;cursor:pointer;color:#146450}
 @media(max-width:420px){.reflex-landmark-overlay span{width:18px;height:18px;font-size:10px}.reflex-landmark-legend{grid-template-columns:1fr}}
+
+/* R6.3: synchronised explanation, compact study panels, native accessible disclosures. */
+.reflex-stage-text .reflex-phase-summary{font-weight:650}
+.reflex-stage-text .reflex-stage-explanation{font-weight:400;line-height:1.5;margin:.5rem 0 0}
+.reflex-full-arc{border-top:1px solid #d7e6e1;padding-top:.5rem}
+.reflex-full-arc li p{margin:.25rem 0 .7rem;line-height:1.55}
+.reflex-study{margin:.8rem 0;display:grid;gap:.65rem}
+.reflex-significance,.reflex-self-check{background:#f5f9f7;border:1px solid #d2e5dc;border-radius:.65rem;padding:.75rem;min-width:0;overflow-wrap:anywhere}
+.reflex-study summary{cursor:pointer;font-weight:650;color:#174e42;min-height:36px;display:list-item;align-content:center}
+.reflex-study h4{font-size:.96rem;margin:.35rem 0;color:#174e42}
+.reflex-study p{margin:.3rem 0;line-height:1.55}
+.reflex-significance-content{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}
+.reflex-significance-content section{padding:.2rem .3rem;min-width:0}
+.reflex-answer{padding:.65rem;background:#e4f1e8;border-left:3px solid #2a7c66;border-radius:.3rem}
+@media(max-width:820px){.reflex-significance-content{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.reflex-study summary{min-height:44px}.reflex-study h4{font-size:.91rem}.reflex-study p{font-size:.9rem}.reflex-stage-text .reflex-stage-explanation{font-size:.86rem}}

@@ -3061,7 +3061,7 @@
       "section": "interactive",
       "language": "RU",
       "primaryCharacters": 2832,
-      "characters": 24773,
+      "characters": 36281,
       "placeholder": false,
       "controls": 112,
       "patient": false,
@@ -3314,7 +3314,7 @@
       "section": "media",
       "language": "RU",
       "primaryCharacters": 3339,
-      "characters": 11171,
+      "characters": 22679,
       "placeholder": false,
       "controls": 50,
       "patient": false,
@@ -7736,7 +7736,7 @@
       "section": "interactive",
       "language": "EN",
       "primaryCharacters": 2628,
-      "characters": 22454,
+      "characters": 33178,
       "placeholder": false,
       "controls": 112,
       "patient": false,
@@ -7989,7 +7989,7 @@
       "section": "media",
       "language": "EN",
       "primaryCharacters": 3195,
-      "characters": 10529,
+      "characters": 21253,
       "placeholder": false,
       "controls": 50,
       "patient": false,
@@ -12411,7 +12411,7 @@
       "section": "interactive",
       "language": "KZ",
       "primaryCharacters": 2641,
-      "characters": 22256,
+      "characters": 33343,
       "placeholder": false,
       "controls": 112,
       "patient": false,
@@ -12664,7 +12664,7 @@
       "section": "media",
       "language": "KZ",
       "primaryCharacters": 2925,
-      "characters": 10285,
+      "characters": 21372,
       "placeholder": false,
       "controls": 50,
       "patient": false,
@@ -16231,6 +16231,350 @@
     },
     {
       "language": "RU",
+      "text": "Свободные чувствительные окончания слизистой носа активируются механическими частицами и химическими раздражителями. Обонятельный нерв не является основным афферентным путём чихания.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "Стимул: Раздражение слизистой носа Свободные чувствительные окончания слизистой носа активируются механическими частицами и химическими раздражителями. Обонятельный нерв не является основным афферентным путём чихания.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "Афферентный путь: Чувствительные ветви V1/V2 тройничного нерва Потенциалы действия идут по чувствительным ветвям V1/V2 тройничного нерва через тройничный узел к стволу мозга.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "Центральная интеграция: Стволовые сети чихания Тригеминальные стволовые сети взаимодействуют с сетями дыхательного ритма. Они переключают обычный дыхательный цикл на согласованный защитный паттерн.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "Эфферентный путь: Дыхательные мотонейроны, мышцы гортани и лица Двигательные импульсы через диафрагмальные и спинальные нервы, а также черепные моторные пути координируют вдох, мышцы гортани, глотки и форсированного выдоха.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "Результат: Координированный вдох и резкий выброс воздуха После подготовки дыхательных путей быстрый выдох через нос и/или рот выносит раздражающие частицы и слизь.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "При аллергическом рините медиаторы воспаления повышают чувствительность носовых афферентов; повторное чихание отражает активацию защитной дуги. Само чихание не устанавливает диагноз аллергии.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "Стимул: Раздражение гортани, трахеи и бронхов Механочувствительные и химически чувствительные окончания, особенно в гортани, трахее и крупных бронхах, реагируют на слизь, частицы и раздражающие вещества.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "Афферентный путь: Преимущественно блуждающий нерв (X) Основной афферентный путь — блуждающий нерв (X), в том числе чувствительные ветви верхнего гортанного нерва; подтипы волокон различаются по стимулам.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "Центральная интеграция: NTS и защитные сети ствола мозга В ядре одиночного пути и других стволовых сетях сенсорный сигнал меняет работу дыхательных нейронов, формируя кашлевой моторный паттерн.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "Эфферентный путь: После глубокого вдоха голосовая щель закрывается, мышцы выдоха создают давление После усиленного вдоха моторные пути координируют закрытие голосовой щели и сокращение мышц выдоха; давление в грудной клетке возрастает.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "Результат: Голосовая щель открывается: форсированный выдох очищает дыхательные пути Открытие голосовой щели при сохраняющемся усилии выдоха создаёт быстрый воздушный поток. Он помогает перемещать слизь и инородные частицы к выходу.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "При нарушении глотания и ослаблении кашля снижается защита от аспирации. Хронический кашель может быть связан с повышенной чувствительностью кашлевых путей, а не только с наличием мокроты.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "При увеличении объёма лёгких растягиваются стенки внутрилёгочных дыхательных путей. Медленно адаптирующиеся рецепторы растяжения (SAR) увеличивают частоту разрядов.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "Стимул: Значительное растяжение лёгких При увеличении объёма лёгких растягиваются стенки внутрилёгочных дыхательных путей. Медленно адаптирующиеся рецепторы растяжения (SAR) увеличивают частоту разрядов.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "Афферентный путь: Вагусные рецепторы растяжения (X) Механорецепторные сигналы поступают по миелинизированным афферентным волокнам блуждающего нерва (X) в ядро одиночного пути.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "Центральная интеграция: NTS и инспираторные сети продолговатого мозга Нейроны ядра одиночного пути взаимодействуют с понтомедуллярными сетями дыхания и способствуют переключению с вдоха на выдох.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "Эфферентный путь: Снижение инспираторного моторного драйва Инспираторная активность снижается, уменьшает поток импульсов к диафрагме по диафрагмальному нерву и к наружным межрёберным мышцам.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "Результат: Ограничение или завершение вдоха Вдох заканчивается раньше, возможное удлинение выдоха ограничивает дальнейшее растяжение. Это отрицательная обратная связь по объёму лёгких.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "Ограничивает чрезмерное растяжение и участвует в переключении дыхательных фаз. Вклад обычно выражен при большом дыхательном объёме и у новорождённых, а не при каждом спокойном вдохе взрослого.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "При искусственной вентиляции и изменении механики лёгких обратная связь от растяжения может менять собственный дыхательный паттерн. Рефлекс не является самостоятельным критерием безопасного дыхательного объёма.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "Охлаждение кожи и слизистых областей лица, особенно вокруг носа и глаз, активирует чувствительные окончания. Задержка дыхания усиливает ответ; это не один и тот же стимул.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "Сигналы от лица идут преимущественно по чувствительным ветвям тройничного нерва (V) в ствол мозга; при продолжающемся апноэ добавляются хеморефлекторные влияния.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "Парасимпатический вагусный выход воздействует на сердце (M2-рецепторы); одновременно симпатические сосудосуживающие сигналы воздействуют на периферические резистивные сосуды (преимущественно α₁-рецепторы).",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "Частота сердечных сокращений снижается, периферическое сосудистое сопротивление увеличивается. Это способствует перераспределению кровотока при ограниченном поступлении кислорода.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "Стимул: Холодовое воздействие на лицо и апноэ Охлаждение кожи и слизистых областей лица, особенно вокруг носа и глаз, активирует чувствительные окончания. Задержка дыхания усиливает ответ; это не один и тот же стимул.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "Афферентный путь: Тройничный нерв (V) Сигналы от лица идут преимущественно по чувствительным ветвям тройничного нерва (V) в ствол мозга; при продолжающемся апноэ добавляются хеморефлекторные влияния.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "Центральная интеграция: Взаимодействие стволовых автономных и дыхательных сетей Стволовые автономные и дыхательные сети согласуют сердечно-сосудистую реакцию с ограниченной вентиляцией.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "Эфферентный путь: Вагусные сердечные и симпатические сосудистые пути Парасимпатический вагусный выход воздействует на сердце (M2-рецепторы); одновременно симпатические сосудосуживающие сигналы воздействуют на периферические резистивные сосуды (преимущественно α₁-рецепторы).",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "Результат: Брадикардия и периферическая вазоконстрикция, возможное апноэ Частота сердечных сокращений снижается, периферическое сосудистое сопротивление увеличивается. Это способствует перераспределению кровотока при ограниченном поступлении кислорода.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "Рефлекс иллюстрирует одновременную активацию парасимпатического и симпатического отделов. При выраженной реакции возможны нарушения ритма; не следует воспроизводить её задержкой дыхания в холодной воде на занятии.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "Каротидные тельца чувствительны к снижению артериального PaO₂, повышению PaCO₂ и снижению pH. Центральные хемочувствительные сети реагируют прежде всего на изменения CO₂ и pH в мозге.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "Сигналы от каротидных телец идут по нерву Геринга в составе IX нерва; от аортальных — преимущественно по X нерву. Центральные сенсоры действуют внутри ЦНС, без отдельного периферического нерва.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "Периферические афференты интегрируются в NTS; CO₂ проходит гематоэнцефалический барьер, изменяет pH, активируя RTN и другие центральные хемочувствительные сети. Оба механизма влияют на дыхательный генератор.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "Частота и/или глубина дыхания увеличиваются. Рост альвеолярной вентиляции при неизменной продукции CO₂ снижает PaCO₂; при гипоксемии ответ способствует повышению PaO₂, если газообмен позволяет.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "Стимул: ↑ PaCO₂, ↓ pH или ↓ PaO₂ Каротидные тельца чувствительны к снижению артериального PaO₂, повышению PaCO₂ и снижению pH. Центральные хемочувствительные сети реагируют прежде всего на изменения CO₂ и pH в мозге.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "Афферентный путь: Каротидное тельце: IX; аортальное: X; центральные сети Сигналы от каротидных телец идут по нерву Геринга в составе IX нерва; от аортальных — преимущественно по X нерву. Центральные сенсоры действуют внутри ЦНС, без отдельного периферического нерва.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "Центральная интеграция: NTS, RTN и дыхательные сети Периферические афференты интегрируются в NTS; CO₂ проходит гематоэнцефалический барьер, изменяет pH, активируя RTN и другие центральные хемочувствительные сети. Оба механизма влияют на дыхательный генератор.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "Эфферентный путь: Диафрагмальный и межрёберные моторные пути Дыхательный драйв передаётся спинальным мотонейронам; диафрагмальные и межрёберные нервы активируют дыхательные мышцы.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "Результат: Усиление вентиляционного драйва Частота и/или глубина дыхания увеличиваются. Рост альвеолярной вентиляции при неизменной продукции CO₂ снижает PaCO₂; при гипоксемии ответ способствует повышению PaO₂, если газообмен позволяет.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "Хеморефлексы поддерживают гомеостаз газов крови и кислотно-основного состояния посредством отрицательной обратной связи. Центральный и периферический компоненты взаимодействуют, но не тождественны.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "На высоте снижение PaO₂ усиливает периферический хеморефлекс; гипервентиляция может снижать PaCO₂. При угнетении дыхательного драйва, например опиоидами, компенсация гиповентиляции может быть недостаточной.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
+      "text": "Периферические хеморецепторы, прежде всего каротидные тельца. Центральные хеморецепторные сети непосредственно реагируют главным образом на CO₂/pH, а не на артериальную гипоксемию.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "RU",
       "text": "Качественная схема без прогнозируемых числовых значений. Ползунок обозначает только условную выраженность стимула. Рефлексы зависят от контекста; кашель и апноэ показаны упрощённо.",
       "paths": [
         "17/interactive",
@@ -19308,6 +19652,302 @@
     },
     {
       "language": "EN",
+      "text": "Stimulus: Nasal mucosal irritation Free sensory endings in the nasal mucosa respond to particles and chemical irritants. The olfactory nerve is not the main afferent pathway for sneezing.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "EN",
+      "text": "Afferent pathway: Trigeminal sensory branches V1/V2 Action potentials travel through trigeminal V1/V2 sensory branches and the trigeminal ganglion to the brainstem.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "EN",
+      "text": "Central integration: Brainstem sneeze networks Brainstem trigeminal networks interact with respiratory rhythm circuits, switching the usual breathing cycle to a coordinated protective pattern.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "EN",
+      "text": "Efferent pathway: Respiratory motor neurons, laryngeal and facial muscles Motor output via phrenic and spinal nerves and cranial motor pathways coordinates inspiration, laryngeal and pharyngeal muscles and forced expiration.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "EN",
+      "text": "Response: Coordinated inspiration and explosive air expulsion Following airway preparation, rapid expiration through the nose and/or mouth removes irritants and mucus.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "EN",
+      "text": "In allergic rhinitis, inflammatory mediators sensitize nasal afferents; repeated sneezing reflects protective pathway activation. Sneezing alone does not establish an allergy diagnosis.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "EN",
+      "text": "Stimulus: Laryngeal, tracheal and bronchial irritation Mechanosensitive and chemosensitive endings, particularly in the larynx, trachea and large bronchi, respond to mucus, particles and irritating substances.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "EN",
+      "text": "Afferent pathway: Predominantly vagus nerve (X) The principal afferent pathway is the vagus (X), including sensory fibers in the superior laryngeal nerve; fiber subtypes respond to different stimuli.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "EN",
+      "text": "Central integration: NTS and brainstem protective circuits In the nucleus tractus solitarius and other brainstem networks, sensory input reconfigures respiratory neurons into a cough motor pattern.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "EN",
+      "text": "Efferent pathway: After inspiration, the glottis closes and expiratory muscles build pressure After an enhanced inspiration, motor pathways coordinate glottic closure and contraction of expiratory muscles; intrathoracic pressure rises.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "EN",
+      "text": "Response: Glottis opens: expulsive expiration helps clear the airway Glottic opening during sustained expiratory effort creates rapid airflow, helping move mucus and foreign particles outward.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "EN",
+      "text": "Impaired swallowing and weak cough reduce protection against aspiration. Chronic cough may reflect cough-pathway hypersensitivity rather than simply the presence of sputum.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "EN",
+      "text": "Stimulus: Substantial lung inflation As lung volume increases, intrapulmonary airway walls stretch. Slowly adapting stretch receptors (SARs) increase their firing rate.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "EN",
+      "text": "Afferent pathway: Vagal pulmonary stretch afferents (X) Mechanoreceptor signals travel through myelinated vagal afferents (X) to the nucleus tractus solitarius.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "EN",
+      "text": "Central integration: NTS and medullary inspiratory networks NTS neurons interact with pontomedullary respiratory networks and promote switching from inspiration to expiration.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "EN",
+      "text": "Efferent pathway: Reduced inspiratory motor drive Inspiratory activity decreases, reducing drive to the diaphragm via the phrenic nerve and to the external intercostal muscles.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "EN",
+      "text": "Response: Inspiration inhibition or termination Inspiration terminates earlier; expiration may be prolonged, limiting further inflation. This is negative feedback based on lung volume.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "EN",
+      "text": "Limits excessive inflation and contributes to phase switching. Its contribution is generally more prominent at large tidal volumes and in newborns than during quiet adult breathing.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "EN",
+      "text": "During mechanical ventilation and altered lung mechanics, stretch feedback may modify intrinsic breathing patterns. The reflex is not a stand-alone criterion for safe tidal volume.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "EN",
+      "text": "Cooling facial skin and mucosal areas, especially around the nose and eyes, activates sensory endings. Breath holding augments the response; these are distinct stimuli.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "EN",
+      "text": "Parasympathetic vagal output acts on the heart (M2 receptors); concurrent sympathetic vasoconstrictor signals act on peripheral resistance vessels (mainly α₁ receptors).",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "EN",
+      "text": "Stimulus: Facial cold exposure and apnea Cooling facial skin and mucosal areas, especially around the nose and eyes, activates sensory endings. Breath holding augments the response; these are distinct stimuli.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "EN",
+      "text": "Afferent pathway: Trigeminal nerve (V) Facial signals mainly travel through trigeminal sensory branches (V) to the brainstem; chemoreflex influences add to the response during sustained apnea.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "EN",
+      "text": "Central integration: Interacting brainstem autonomic and respiratory networks Brainstem autonomic and respiratory circuits coordinate the cardiovascular response with restricted ventilation.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "EN",
+      "text": "Efferent pathway: Cardiac vagal and vascular sympathetic outputs Parasympathetic vagal output acts on the heart (M2 receptors); concurrent sympathetic vasoconstrictor signals act on peripheral resistance vessels (mainly α₁ receptors).",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "EN",
+      "text": "Response: Bradycardia, peripheral vasoconstriction, possible apnea Heart rate falls and peripheral vascular resistance increases, helping redistribute blood flow when oxygen supply is limited.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "EN",
+      "text": "The reflex illustrates simultaneous parasympathetic and sympathetic activation. A pronounced response may provoke rhythm disturbances; do not reproduce it by holding breath in cold water in class.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "EN",
+      "text": "Carotid bodies sense reduced arterial PaO₂, increased PaCO₂ and decreased pH. Central chemosensitive networks mainly respond to CO₂ and pH changes in the brain.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "EN",
+      "text": "Carotid body signals travel via Hering’s nerve, a branch of IX; aortic signals mainly via X. Central sensors operate within the CNS without a separate peripheral nerve.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "EN",
+      "text": "Peripheral afferents are integrated in the NTS; CO₂ crosses the blood–brain barrier, alters pH and activates the RTN and other central chemosensitive circuits. Both mechanisms influence the respiratory rhythm generator.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "EN",
+      "text": "Breathing frequency and/or depth increase. Higher alveolar ventilation at constant CO₂ production lowers PaCO₂; during hypoxemia the response helps raise PaO₂ if gas exchange permits.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "EN",
+      "text": "Stimulus: ↑ PaCO₂, ↓ pH or ↓ PaO₂ Carotid bodies sense reduced arterial PaO₂, increased PaCO₂ and decreased pH. Central chemosensitive networks mainly respond to CO₂ and pH changes in the brain.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "EN",
+      "text": "Afferent pathway: Carotid: IX; aortic: X; central networks Carotid body signals travel via Hering’s nerve, a branch of IX; aortic signals mainly via X. Central sensors operate within the CNS without a separate peripheral nerve.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "EN",
+      "text": "Central integration: NTS, RTN and respiratory networks Peripheral afferents are integrated in the NTS; CO₂ crosses the blood–brain barrier, alters pH and activates the RTN and other central chemosensitive circuits. Both mechanisms influence the respiratory rhythm generator.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "EN",
+      "text": "Efferent pathway: Phrenic and intercostal motor pathways Respiratory drive is transmitted to spinal motor neurons; phrenic and intercostal nerves activate respiratory muscles.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "EN",
+      "text": "Response: Increased ventilatory drive Breathing frequency and/or depth increase. Higher alveolar ventilation at constant CO₂ production lowers PaCO₂; during hypoxemia the response helps raise PaO₂ if gas exchange permits.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "EN",
+      "text": "At altitude reduced PaO₂ enhances peripheral chemoreflexes; hyperventilation can lower PaCO₂. When respiratory drive is suppressed, for example by opioids, compensation for hypoventilation may be inadequate.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "EN",
       "text": "Qualitative diagram without predicted numerical values. The slider represents illustrative stimulus intensity only. Reflexes depend on context; cough and apnea are simplified.",
       "paths": [
         "17/interactive",
@@ -21797,6 +22437,310 @@
     },
     {
       "language": "KZ",
+      "text": "Мұрын шырышты қабығының бос сезімтал жүйке ұштары механикалық бөлшектер мен химиялық тітіркендіргіштерге жауап береді. Иіс сезу жүйкесі түшкірудің негізгі афференттік жолы емес.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "KZ",
+      "text": "Тітіркендіргіш: Мұрын шырышты қабығының тітіркенуі Мұрын шырышты қабығының бос сезімтал жүйке ұштары механикалық бөлшектер мен химиялық тітіркендіргіштерге жауап береді. Иіс сезу жүйкесі түшкірудің негізгі афференттік жолы емес.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "KZ",
+      "text": "Орталық интеграция: Ми бағанының түшкіру желілері Үшкіл жүйкенің ми бағанындағы желілері тыныс ырғағының желілерімен әрекеттесіп, қалыпты тыныс циклін үйлесімді қорғаныш үлгісіне ауыстырады.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "KZ",
+      "text": "Эфферент жол: Тыныс мотонейрондары, көмей және бет бұлшықеттері Көкет, жұлын жүйкелері және бассүйек-қимыл жолдары арқылы қозғалтқыш импульстер дем алуды, көмей, жұтқыншақ және күшті дем шығару бұлшықеттерін үйлестіреді.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "KZ",
+      "text": "Жауап: Үйлесімді дем алу және ауаның күрт шығарылуы Тыныс жолдары дайындалғаннан кейін мұрын және/немесе ауыз арқылы жылдам дем шығару тітіркендіргіш бөлшектер мен шырышты сыртқа шығарады.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "KZ",
+      "text": "Аллергиялық ринитте қабыну медиаторлары мұрын афференттерінің сезімталдығын арттырады; қайталанған түшкіру қорғаныш доғасының белсенуін көрсетеді. Түшкірудің өзі аллергия диагнозын дәлелдемейді.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "KZ",
+      "text": "Күшейтілген дем алудан кейін қозғалтқыш жолдар дауыс саңылауының жабылуын және дем шығару бұлшықеттерінің жиырылуын үйлестіреді; кеуде ішіндегі қысым жоғарылайды.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "KZ",
+      "text": "Тітіркендіргіш: Көмей, кеңірдек және бронх тітіркенуі Механикалық және химиялық әсерлерге сезімтал ұштар, әсіресе көмей, кеңірдек пен ірі бронхтарда, шырышқа, бөлшектерге және тітіркендіргіш заттарға жауап береді.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "KZ",
+      "text": "Афферент жол: Негізінен кезбе жүйке (X) Негізгі афференттік жол — кезбе жүйке (X), оның ішінде жоғарғы көмей жүйкесінің сезімтал талшықтары; талшық түрлері әртүрлі әсерлерге жауап береді.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "KZ",
+      "text": "Орталық интеграция: NTS және ми бағанының қорғаныш желілері Жалғыз жол ядросында және ми бағанының басқа желілерінде сезімтал сигнал тыныс нейрондарының жұмысын өзгертіп, жөтелдің қозғалтқыш үлгісін қалыптастырады.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "KZ",
+      "text": "Эфферент жол: Терең дем алғаннан кейін дауыс саңылауы жабылып, дем шығару бұлшықеттері қысым жасайды Күшейтілген дем алудан кейін қозғалтқыш жолдар дауыс саңылауының жабылуын және дем шығару бұлшықеттерінің жиырылуын үйлестіреді; кеуде ішіндегі қысым жоғарылайды.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "KZ",
+      "text": "Жауап: Дауыс саңылауы ашылады: күшті дем шығару тыныс жолдарын тазартады Дем шығару күші сақталған кезде дауыс саңылауының ашылуы жылдам ауа ағынын туғызады; ол шырыш пен бөгде бөлшектердің сыртқа қозғалуына көмектеседі.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "KZ",
+      "text": "Жұтыну бұзылып, жөтел әлсірегенде аспирациядан қорғаныш төмендейді. Созылмалы жөтел тек қақырыққа емес, жөтел жолдарының жоғары сезімталдығына да байланысты болуы мүмкін.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "KZ",
+      "text": "Тітіркендіргіш: Өкпенің едәуір керілуі Өкпе көлемі артқанда өкпе ішіндегі тыныс жолдарының қабырғалары созылады. Баяу бейімделетін созылу рецепторларының (SAR) импульс жиілігі артады.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "KZ",
+      "text": "Афферент жол: Кезбе жүйкенің созылу афференттері (X) Механорецептор сигналдары кезбе жүйкенің (X) миелинді афференттік талшықтары арқылы жалғыз жол ядросына жетеді.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "KZ",
+      "text": "Орталық интеграция: NTS және сопақша мидың инспираторлық желілері Жалғыз жол ядросының нейрондары көпір мен сопақша мидың тыныс желілерімен әрекеттесіп, дем алудан дем шығаруға ауысуға ықпал етеді.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "KZ",
+      "text": "Эфферент жол: Инспираторлық моторлық қозудың төмендеуі Инспираторлық белсенділік төмендеп, көкетке көкет жүйкесі арқылы және сыртқы қабырғааралық бұлшықеттерге баратын импульстер азаяды.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "KZ",
+      "text": "Жауап: Дем алудың тежелуі немесе аяқталуы Дем алу ертерек аяқталып, дем шығару ұзаруы мүмкін, әрі қарай созылу шектеледі. Бұл өкпе көлемі бойынша теріс кері байланыс.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "KZ",
+      "text": "Шамадан тыс созылуды шектеп, тыныс фазаларының ауысуына қатысады. Оның үлесі әдетте үлкен тыныс көлемінде және жаңа туған нәрестелерде ересектердің тыныш тынысына қарағанда айқынырақ.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "KZ",
+      "text": "Өкпені жасанды желдетуде және өкпе механикасы өзгергенде созылу кері байланысы өздігінен тыныс алу үлгісін өзгертуі мүмкін. Рефлекс қауіпсіз тыныс көлемінің жеке өлшемі емес.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "KZ",
+      "text": "Парасимпатикалық вагустық сигнал жүрекке (M2-рецепторлар) әсер етеді; бір мезгілде симпатикалық тамыр тарылтушы сигналдар шеткі резистивтік тамырларға (негізінен α₁-рецепторлар) әсер етеді.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "KZ",
+      "text": "Тітіркендіргіш: Бетке суық әсері және апноэ Бет терісі мен шырышты аймақтардың, әсіресе мұрын мен көз маңының салқындауы сезімтал ұштарды белсендіреді. Демді ұстау жауапты күшейтеді; бұлар бөлек әсерлер.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "KZ",
+      "text": "Афферент жол: Үшкіл жүйке (V) Беттен сигналдар негізінен үшкіл жүйкенің (V) сезімтал тармақтары арқылы ми бағанына өтеді; апноэ жалғасқанда хеморефлекстік әсерлер қосылады.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "KZ",
+      "text": "Орталық интеграция: Ми бағанының вегетативтік және тыныс желілерінің өзара әрекеті Ми бағанының вегетативтік және тыныс желілері жүрек-қантамыр жауабын шектеулі вентиляциямен үйлестіреді.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "KZ",
+      "text": "Эфферент жол: Жүректің вагустық және тамырдың симпатикалық жолдары Парасимпатикалық вагустық сигнал жүрекке (M2-рецепторлар) әсер етеді; бір мезгілде симпатикалық тамыр тарылтушы сигналдар шеткі резистивтік тамырларға (негізінен α₁-рецепторлар) әсер етеді.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "KZ",
+      "text": "Жауап: Брадикардия, шеткі вазоконстрикция, ықтимал апноэ Жүрек соғу жиілігі төмендеп, шеткі тамыр кедергісі артады. Бұл оттегі түсуі шектелгенде қан ағынын қайта бөлуге ықпал етеді.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "KZ",
+      "text": "Рефлекс парасимпатикалық және симпатикалық бөлімдердің бір мезгілде белсенуін көрсетеді. Айқын жауапта ырғақ бұзылыстары болуы мүмкін; сабақта суық суда демді ұстап оны қайталауға болмайды.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "KZ",
+      "text": "Каротид денешіктері артериялық PaO₂ төмендеуін, PaCO₂ жоғарылауын және pH төмендеуін сезеді. Орталық хемосезімтал желілер негізінен мидағы CO₂ мен pH өзгерістеріне жауап береді.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "KZ",
+      "text": "Каротид денешіктерінің сигналдары IX жүйкесінің тармағы Геринг жүйкесімен, қолқадан негізінен X жүйкесімен өтеді. Орталық сенсорлар шеткі жеке жүйкесіз ОЖЖ ішінде әрекет етеді.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "KZ",
+      "text": "Шеткі афференттер NTS-те бірігеді; CO₂ гематоэнцефалдық тосқауылдан өтіп, pH-ты өзгертіп, RTN және басқа орталық хемосезімтал желілерді белсендіреді. Екі механизм де тыныс ырғағы генераторына әсер етеді.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "KZ",
+      "text": "Тыныс жиілігі және/немесе тереңдігі артады. CO₂ түзілуі тұрақты кезде альвеолалық вентиляцияның артуы PaCO₂-ні төмендетеді; гипоксемияда газ алмасу мүмкіндік берсе, жауап PaO₂-ні көтеруге көмектеседі.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "KZ",
+      "text": "Тітіркендіргіш: ↑ PaCO₂, ↓ pH немесе ↓ PaO₂ Каротид денешіктері артериялық PaO₂ төмендеуін, PaCO₂ жоғарылауын және pH төмендеуін сезеді. Орталық хемосезімтал желілер негізінен мидағы CO₂ мен pH өзгерістеріне жауап береді.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "KZ",
+      "text": "Афферент жол: Каротид: IX; қолқа: X; орталық желілер Каротид денешіктерінің сигналдары IX жүйкесінің тармағы Геринг жүйкесімен, қолқадан негізінен X жүйкесімен өтеді. Орталық сенсорлар шеткі жеке жүйкесіз ОЖЖ ішінде әрекет етеді.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "KZ",
+      "text": "Орталық интеграция: NTS, RTN және тыныс желілері Шеткі афференттер NTS-те бірігеді; CO₂ гематоэнцефалдық тосқауылдан өтіп, pH-ты өзгертіп, RTN және басқа орталық хемосезімтал желілерді белсендіреді. Екі механизм де тыныс ырғағы генераторына әсер етеді.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "KZ",
+      "text": "Эфферент жол: Көкет және қабырғааралық моторлық жолдар Тыныстық қозу жұлынның мотонейрондарына беріледі; көкет және қабырғааралық жүйкелер тыныс бұлшықеттерін белсендіреді.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "KZ",
+      "text": "Жауап: Вентиляциялық қозудың күшеюі Тыныс жиілігі және/немесе тереңдігі артады. CO₂ түзілуі тұрақты кезде альвеолалық вентиляцияның артуы PaCO₂-ні төмендетеді; гипоксемияда газ алмасу мүмкіндік берсе, жауап PaO₂-ні көтеруге көмектеседі.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "KZ",
+      "text": "Хеморефлекстер теріс кері байланыс арқылы қан газдары мен қышқыл-сілтілік күй гомеостазын сақтайды. Орталық және шеткі компоненттер өзара әрекеттеседі, бірақ бірдей емес.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "KZ",
+      "text": "Биіктікте PaO₂ төмендеуі шеткі хеморефлексті күшейтеді; гипервентиляция PaCO₂-ні төмендетуі мүмкін. Тыныстық қозу, мысалы опиоидтар әсерінен, тежелгенде гиповентиляция өтемі жеткіліксіз болуы мүмкін.",
+      "paths": [
+        "17/interactive",
+        "18/media"
+      ]
+    },
+    {
+      "language": "KZ",
       "text": "Сандық болжам жасамайтын сапалық сызба. Жүгірткі тек шартты тітіркендіргіш күшін білдіреді. Рефлекстер жағдайға тәуелді; жөтел мен апноэ жеңілдетіліп көрсетілген.",
       "paths": [
         "17/interactive",
@@ -22756,7 +23700,7 @@
     "17/theory/RU": "08d02ab2c5140d7cd669a5d825e2e0d2d70cb5fed858ef0c02e432ad94b571bc",
     "17/one-minute/RU": "e25a34836e04e4c89b5683c967d67e96c3bc398cca3123356f747910ad3ffcf7",
     "17/clinical/RU": "85231643a11c6414ad797e7d991a96a875ae3ec1cbff656ec2d09d3e49d9d7b6",
-    "17/interactive/RU": "c77ea02f5a0f38b6889091ce0477c2137555e0db8150d4a1af2deab3ab8da22e",
+    "17/interactive/RU": "c25a76802f65833289b802cf50b01fb20dd6add295f58a707fa4a77986a268e7",
     "17/practice/RU": "3e2bb3fcf886d6e37e27b06e34b35775bd7758b0975f4ffe3d4ef4ad0332c16e",
     "17/cases/RU": "89e99ef18bb8b70dded981a4ab39347a0ca364df26a05f73a591532292cc58f9",
     "17/tests/RU": "5a46cf3e6c95d53480ba5f0566991ec4c8a5d7c8f379a0fa375c1284e93a0220",
@@ -22779,7 +23723,7 @@
     "18/tests/RU": "aca34a452e96fe1615437c6ad690d2612500556b63c21966c3e8944d84b261b8",
     "18/questions/RU": "7029d363a30d3c62939aaaf1ab218b88d4944632b3cae0c1dc0196fc16f95059",
     "18/virtual-patient/RU": "07f6a56c9fb858d7aba209b9c121f8e063ace209d402f39275594575fe96149c",
-    "18/media/RU": "9c6ed12943bd3526589d223621a66c0b113b60231757758672337e5544abc9ae",
+    "18/media/RU": "69c424d44db8ba726ec31df9b0520f20d6c149307c8227c31cfd707726c53473",
     "18/glossary/RU": "51b7f8e0d9313dfc86a16d0149d6a3d1aeedab3af941d93d9629d831b63fd31c",
     "18/voice/RU": "5735d37b0fb63c68343cf5bc968a8a2421ff9d35f2d4cb0dcd5040648d20d132",
     "18/progress/RU": "cdcefef4dccd7938e6184472bba21f034d977af9230b7d6f6a2d3020953b3a12",
@@ -23181,7 +24125,7 @@
     "17/theory/EN": "bbd0d6295fdba33842662d2adefee3c3993ce3de4bfbbe20d2278b413ddbdd54",
     "17/one-minute/EN": "72a8344e63a1f6f469017d90e8335cf940b4d9760f0e8c4d4c5bcc314f81a9b2",
     "17/clinical/EN": "234c4bea741b5c2b0050fb8b04e20a039e23e0d72e345a9809706a120dc11041",
-    "17/interactive/EN": "f4d648b234e2e2f62642955475e94010dcd74cb55f25b2135b7a38c223487087",
+    "17/interactive/EN": "01b0376314306543f2c58e65303e32e18be90f74271a344dff3c667a6cfee9db",
     "17/practice/EN": "4906357be05af29fd0a81965fb176492a363c3e97b9a565efc080791e95f6930",
     "17/cases/EN": "0100731218f2c83ca599790199bea7574c3c16bc6075734e5a8f45e18647fbb8",
     "17/tests/EN": "2bc29a6dadf0b1524201b14a800cf6133dcb71573940e37cf861e8a770a83159",
@@ -23204,7 +24148,7 @@
     "18/tests/EN": "fa09bbacbdea5b743480a5623331e3af19fedf19757361b899fb7dd79cb3abf3",
     "18/questions/EN": "e74d5e59ba8bf58e76894dad80f700ed2c59d745d611adf5a5043910ed726b46",
     "18/virtual-patient/EN": "dc1b275ba2def32fd3fecc7b34267a30bac69a3d1465a2be03c981993da4c530",
-    "18/media/EN": "caa2215b44c2b1dd395ac6a4ef8d2416d9c5d438d566ce8f7fe936def7813a64",
+    "18/media/EN": "70dc3c12420eb352e5e7f844c786b5a540e647e44881e59a5289923d006c2f5b",
     "18/glossary/EN": "42897aa2fedd929b712078a091683db8985bca1fbf327ef547459c50db3a4a7a",
     "18/voice/EN": "85e48cf59ecbbcc26ffecf6f71075c32d6f1c8d9e5b4adc53e4e8984e7c8265b",
     "18/progress/EN": "c19364caa61a4b88e9549d4e3e011664a48af1437fa58da9136f3fd81ae0d604",
@@ -23606,7 +24550,7 @@
     "17/theory/KZ": "a790cb5b62168859f6911c69cf2afc4a6d25ec72a6598abdde4fe996c40fac8e",
     "17/one-minute/KZ": "3c37f44267e46c88713527a54879b270c490235ff662face0c1f72e4ffc460ad",
     "17/clinical/KZ": "ee229a293b91ffb672654e91ce68e2ec60b6715a26c23c1b641bc136950173ac",
-    "17/interactive/KZ": "af6b0afd243b48d0d33e1436fc59e10002f97b619775c0489d53679465163cc3",
+    "17/interactive/KZ": "b2d953f65904feeb087210389f18c303d7f31af58ce411ec53e5d05e511b3fdd",
     "17/practice/KZ": "b3f47ff2303807becabd1bda9aa2c480d5b818e16cfd53c301cc57ad93cdb3a3",
     "17/cases/KZ": "252f2376204b6307a9c7800b3d1968049dc3a3b2eb11fde7632efd89bcbc8bf1",
     "17/tests/KZ": "7ddaee27120ad106885c951f50ffdcbcebb4dac909205924d452dc865db9ffdd",
@@ -23629,7 +24573,7 @@
     "18/tests/KZ": "87fbd7b4001545434d5a36d44a5d8ed502e30b48d834089ccf569edb14bfefc4",
     "18/questions/KZ": "0f0388935cdbe861146d3db0c81b8fdee9a05f141789cc6200050420a9fa2073",
     "18/virtual-patient/KZ": "e55e41ffc948a6444ae97f00ff91d3f4d7f4a5125050900059f355fba34861a9",
-    "18/media/KZ": "b345a6db7d6617f19a5d57c4e3e9ffb5aa49f40c4f1afe2d62bc49e99f479ab7",
+    "18/media/KZ": "65b89464fc8c86e747a30d8acf1becd7eea388790c5495aa8be061b225f00d3a",
     "18/glossary/KZ": "f7f53676317f21c4b424c5c4c01e96939b77b44608e306147bd00e5a0c02bd6e",
     "18/voice/KZ": "2f9e4a0e433067d17f27a52a0d66b6d38a63b0257954f3f49630a487a52dc075",
     "18/progress/KZ": "4e861ee4e598c70744af52bfb4886f6e0fea5d34d0ebc6471e30143016531cf9",

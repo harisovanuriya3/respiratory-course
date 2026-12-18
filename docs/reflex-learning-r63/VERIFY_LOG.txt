@@ -1,0 +1,1 @@
+npm run verify PASS. 111/111 test suites, 1275 rendered pages, no errors, placeholders or short pages. R6.2 player controls regression passed. R6.3 synchronisation and localised explanations test passed, all source assets preserved.
