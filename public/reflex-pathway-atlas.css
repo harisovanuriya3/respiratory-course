@@ -9,3 +9,58 @@
 .respiratory-reflex-infographics{margin:1.2rem 0;padding:1rem;border:1px solid #b9d6ce;border-radius:1rem;background:#f7faf9}.reflex-infographic-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1rem}.reflex-infographic-card{padding:1rem;border:1px solid #c7dcd5;border-radius:.9rem;background:white;box-shadow:0 2px 7px rgba(22,74,65,.07)}.reflex-infographic-card:nth-child(5n+1){border-top:5px solid #2f75bb}.reflex-infographic-card:nth-child(5n+2){border-top:5px solid #ba678c}.reflex-infographic-card:nth-child(5n+3){border-top:5px solid #2f9b79}.reflex-infographic-card:nth-child(5n+4){border-top:5px solid #6586b6}.reflex-infographic-card:nth-child(5n+5){border-top:5px solid #d49c3d}.reflex-infographic-card h3{font-size:1.05rem;line-height:1.4}.reflex-illustration{width:100%;height:auto;display:block;border-radius:.7rem}.reflex-infographic-card ol{padding-left:1.3rem;line-height:1.6}.reflex-infographic-card li{margin:.45rem 0}.reflex-infographic-note{padding:.7rem;border-radius:.6rem;background:#f1f7f4;font-size:.88rem}
 
 .scientifically-reviewed-reflex-figures{padding:1rem;margin:1rem 0;border:1px solid #b9d5ce;border-radius:1rem;background:#f6faf9}.reviewed-reflex-figure{margin:1rem 0;padding:1rem;background:#fff;border-radius:.8rem}.reviewed-reflex-svg{display:block;width:100%;height:auto;min-width:640px}.reviewed-reflex-figure{overflow-x:auto}.reviewed-reflex-figure figcaption{line-height:1.6;font-size:.9rem;color:#355b52}
+
+/* R6.2: each reflex has a compact anatomical illustration and an independently controlled animation. */
+.reflex-infographic-grid{grid-template-columns:minmax(0,1fr)}
+.reflex-infographic-card{min-width:0;padding:clamp(.65rem,1.8vw,1.1rem)}
+.reflex-anatomy-layout{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:1rem}
+.reflex-anatomy-figure,.reflex-animation{min-width:0;margin:0;border:1px solid #d4e5df;border-radius:.75rem;background:#fff;padding:.75rem}
+.reflex-anatomy-layout h4{font-size:1rem;color:#194c43;margin:0 0 .6rem}
+.reflex-anatomy-figure img{display:block;width:100%;height:auto;max-height:330px;object-fit:contain;margin:auto;border-radius:.4rem}
+.reflex-anatomy-figure figcaption ul{padding-left:1.15rem;margin:.5rem 0;font-size:.88rem;line-height:1.45}
+.reflex-anatomy-figure figcaption li{margin:.25rem 0}
+.reflex-anatomy-layout small{display:block;font-size:.78rem;color:#546b63;line-height:1.4}
+.reflex-animation svg{width:100%;height:auto;max-height:330px;display:block}
+.reflex-svg-label{fill:#214d46;font-size:13px;font-family:system-ui,sans-serif;font-weight:600}
+.reflex-impulse{stroke:#087eaa;stroke-width:5.5;stroke-dasharray:9 6}
+.reflex-effect{stroke:#1c8063;stroke-width:5;fill:none}
+.reflex-receptor{fill:#ffd28e;stroke:#a94435;stroke-width:2.5}
+.reflex-animation [data-reflex-phase]{opacity:.14;transition:opacity .35s}
+.reflex-animation[data-stage="0"] [data-reflex-phase="0"],.reflex-animation[data-stage="1"] [data-reflex-phase="1"],.reflex-animation[data-stage="2"] [data-reflex-phase="2"],.reflex-animation[data-stage="3"] [data-reflex-phase="3"],.reflex-animation[data-stage="4"] [data-reflex-phase="4"]{opacity:1}
+.reflex-animation.is-playing .reflex-impulse{animation:reflex-signal .8s linear infinite}
+@keyframes reflex-signal{to{stroke-dashoffset:-30}}
+.reflex-lungs,.reflex-diaphragm,.reflex-vessel-lumen,.glottis-left,.glottis-right{transition:transform .6s;transform-box:fill-box;transform-origin:center}
+[data-reflex-player="hering"][data-stage="0"] .reflex-lungs{transform:scale(1.08)}
+[data-reflex-player="hering"][data-stage="4"] .reflex-lungs{transform:scale(.92)}
+[data-reflex-player="hering"][data-stage="4"] .reflex-diaphragm{transform:translateY(-7px)}
+[data-reflex-player="cough"][data-stage="3"] .glottis-left,[data-reflex-player="cough"][data-stage="3"] .glottis-right{transform:scaleX(1.12)}
+[data-reflex-player="cough"][data-stage="4"] .glottis-left{transform:translateX(-12px)}
+[data-reflex-player="cough"][data-stage="4"] .glottis-right{transform:translateX(12px)}
+[data-reflex-player="diving"][data-stage="4"] .reflex-vessel-lumen{transform:scaleY(.38)}
+[data-reflex-player="diving"][data-stage="4"].is-playing .reflex-heart{animation:reflex-heartbeat 2s ease-in-out infinite;transform-origin:196px 233px}
+@keyframes reflex-heartbeat{0%,70%,100%{scale:1}78%{scale:1.06}}
+[data-reflex-player="chemo"][data-stage="4"].is-playing .reflex-lungs{animation:reflex-breathe .75s ease-in-out infinite alternate}
+@keyframes reflex-breathe{to{transform:scale(1.09)}}
+.reflex-controls,.reflex-step-list{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem;margin:.6rem 0}
+.reflex-controls button,.reflex-step-list button{border:1px solid #649d8e;color:#174b42;background:#fff;border-radius:.5rem;padding:.5rem .65rem;min-height:40px;font:inherit;font-size:.85rem;cursor:pointer}
+.reflex-controls [data-reflex-action="play"],.reflex-step-list [aria-pressed="true"]{background:#146450;color:#fff}
+.reflex-controls button:disabled{opacity:.45;cursor:default}
+.reflex-controls button:focus-visible,.reflex-step-list button:focus-visible{outline:3px solid #167d91;outline-offset:2px}
+.reflex-stage-text{min-height:5rem;background:#edf6f2;border-left:3px solid #247c67;padding:.7rem;border-radius:.35rem;font-size:.9rem}
+.reflex-stage-text p{margin:.3rem 0 0;line-height:1.45}
+.reflex-stage-text [hidden]{display:none!important}
+.reflex-source{font-size:.8rem;margin:.6rem 0;overflow-wrap:anywhere}
+.reflex-full-arc summary{cursor:pointer;font-weight:600;font-size:.9rem;color:#146450;margin:.6rem 0}
+@media(max-width:820px){.reflex-anatomy-layout{grid-template-columns:minmax(0,1fr)}.reflex-anatomy-figure img,.reflex-animation svg{max-height:310px}}
+@media(max-width:420px){.respiratory-reflex-infographics{padding:.45rem}.reflex-infographic-card{padding:.5rem}.reflex-anatomy-figure,.reflex-animation{padding:.5rem}.reflex-controls button,.reflex-step-list button{min-height:44px}}
+@media(prefers-reduced-motion:reduce){.reflex-animation *{animation:none!important;transition:none!important}}
+#main .reflex-infographic-grid{grid-template-columns:minmax(0,1fr)}
+.reflex-art{position:relative;isolation:isolate}
+.reflex-art>img{width:100%!important;max-width:none!important;max-height:none!important;aspect-ratio:766/340;object-fit:contain}
+.reflex-landmark-overlay{position:absolute;inset:0 0 auto;aspect-ratio:766/340;z-index:1;pointer-events:none}
+.reflex-landmark-overlay span{position:absolute;transform:translate(-50%,-50%);display:grid;place-items:center;width:22px;height:22px;border:1px solid #fff;border-radius:50%;background:#184f45;color:#fff;font-weight:750;font-size:12px;box-shadow:0 1px 4px #0005}
+.reflex-landmark-legend{font-size:.86rem;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.15rem .65rem;padding-left:1.2rem!important;margin:.6rem 0}
+.reflex-landmark-legend li{margin:.1rem 0}
+.reflex-anatomy-figure details{margin:.35rem 0 .55rem;font-size:.85rem}
+.reflex-anatomy-figure details summary{font-weight:600;cursor:pointer;color:#146450}
+@media(max-width:420px){.reflex-landmark-overlay span{width:18px;height:18px;font-size:10px}.reflex-landmark-legend{grid-template-columns:1fr}}

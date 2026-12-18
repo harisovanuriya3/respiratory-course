@@ -50,5 +50,5 @@ for(const [L,lang] of ['RU','EN','KZ'].entries()){
  assert.ok(moduleNineteen('interactive',L).includes('160'));
  assert.ok(moduleTwenty('interactive',L).includes('stroke-dasharray="5 4"'));assert.ok(exerciseGasStation(20,'interactive',L,lang).includes('max="25"'));
 }
-const home=readFileSync('public/app.js','utf8');for(const label of ['R6.1 · Контрольная версия 17.12.2026','R6.1 · Review checkpoint 17 Dec 2026','R6.1 · 17.12.2026 бақылау нұсқасы'])assert.ok(home.includes(label));
+const home=readFileSync('public/app.js','utf8');for(const label of ['R6.2 · Контрольная версия 18.12.2026','R6.2 · Review checkpoint 18 Dec 2026','R6.2 · 18.12.2026 бақылау нұсқасы'])assert.ok(home.includes(label));
 console.log('R6: 20 source-linked items; 20 preserved; 597 model tasks; finite domains, compensation gating, reflex continuity, calibrated graphs.');

@@ -324,6 +324,10 @@
     "passed": true
   },
   {
+    "file": "test-reflex-anatomy-r62.mjs",
+    "passed": true
+  },
+  {
     "file": "test-reflex-clinical-tasks.mjs",
     "passed": true
   },

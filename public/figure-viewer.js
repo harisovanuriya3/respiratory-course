@@ -50,7 +50,7 @@ function decorate(){
  const nav=main.querySelector('.sectionnav'),current=nav?.querySelector('[aria-current=page]');
  if(nav&&current&&nav.scrollWidth>nav.clientWidth){nav.scrollLeft=Math.max(0,current.offsetLeft-nav.offsetLeft-8);}
  for(const figure of main.querySelectorAll('img,svg[viewBox]')){
-  if(figure.dataset.figureReady||figure.closest('a,button,.clinical-anatomy,.clinical-portrait,.m2-atlas-viewport,.media-preview-link,.patient-case-visual,.study-progress,.figure-viewer-content')||figure.parentElement.closest('svg'))continue;
+  if(figure.dataset.figureReady||figure.closest('a,button,.clinical-anatomy,.clinical-portrait,.m2-atlas-viewport,.media-preview-link,.patient-case-visual,.study-progress,.figure-viewer-content,.reflex-animation')||figure.parentElement.closest('svg'))continue;
   const isSvg=figure.tagName.toLowerCase()==='svg',box=isSvg?figure.getAttribute('viewBox')?.split(/[ ,]+/).map(Number):null;
   if(isSvg&&(!box||box[2]<180||box[3]<70))continue;
   figure.dataset.figureReady='yes';figure.classList.add('study-visual');

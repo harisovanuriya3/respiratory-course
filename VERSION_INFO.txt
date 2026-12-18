@@ -1,6 +1,6 @@
-Respiratory course — R6.1 RESPONSIVE CONTROL checkpoint, 2026-12-17.
+Respiratory course — R6.2 REFLEX ATLAS CONTROL checkpoint, 2026-12-18.
 Repository: harisovanuriya3/respiratory-course.
-Verified remote R6 commit: e8d35014faadd88deb31fc5b9ca2a960b0828f49.
-Prior exact source checkpoint: respiratory-course_R6_CONTROL_20261217.zip.
-Review branch: review/respiratory-r61-responsive-20261217. No main merge or production deployment.
-Full source tree; no node_modules/dist/.git. Read docs/responsive-r61/REPORT_RU.md.
+Prior verified remote R6.1 commit: b9f2c95ff4e3a0d2517b2d004e092c6e717575a3.
+Prior exact source checkpoint: respiratory-course_R6.1_RESPONSIVE_20261217.zip.
+Review branch: review/respiratory-r62-reflex-20261218. No main merge or production deployment.
+Full source tree; no node_modules/dist/.git. Read docs/reflex-atlas-r62/REPORT_RU.md.

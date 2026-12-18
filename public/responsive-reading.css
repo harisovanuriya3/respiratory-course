@@ -36,7 +36,7 @@
 .hero h1{font-size:clamp(38px,4.2vw,61px);margin-bottom:14px}
 @media(max-width:900px){
  #main .mechanics-dashboard,#main .mechanics-charts{grid-template-columns:minmax(0,1fr)}
- #main .vent-controls,#main .calc-grid,#main .lab-controls,#main .reflex-infographic-grid,#main .breathing-controls{grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}
+ #main .vent-controls,#main .calc-grid,#main .lab-controls,#main .breathing-controls{grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}
  #main .m2-atlas-viewport{height:clamp(240px,47vw,400px)}
 }
 @media(max-width:760px){

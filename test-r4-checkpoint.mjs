@@ -52,7 +52,7 @@ for(const [L,lang] of ['RU','EN','KZ'].entries()){
  assert.ok(alveolarGasStation(10,'interactive',L,lang).includes('data-pao-full'));
 }
 const homepage=readFileSync('public/app.js','utf8');
-for(const label of ['Контрольная версия 17.12.2026','Review checkpoint 17 Dec 2026','17.12.2026 бақылау нұсқасы'])assert.ok(homepage.includes(label));
+for(const label of ['Контрольная версия 18.12.2026','Review checkpoint 18 Dec 2026','18.12.2026 бақылау нұсқасы'])assert.ok(homepage.includes(label));
 const css=readFileSync('public/ventilation-station.css','utf8');
 for(const attr of ['resistance','vc','rv','flux'])assert.ok(css.includes('[data-'+attr+'-bar]'));
 console.log('R4: 40 original tasks, 40 original calculations preserved, at most 641 model items after R4, five lab models and trilingual checkpoint verified.');
