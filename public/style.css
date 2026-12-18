@@ -159,3 +159,40 @@ body{padding-bottom:76px}
 .r66-result summary{cursor:pointer}
 .r66-result p{overflow-wrap:anywhere}
 @media(max-width:600px){.theory-link-row a,.r66-trainer button{min-height:44px}.r66-settings{grid-template-columns:1fr}.r66-question{padding:10px}}
+
+/* R6.7: compact optional lecturer portrait, shared browser speech engine. */
+.lecturer-avatar{padding:0;overflow:hidden;margin:14px 0}
+.lecturer-avatar>summary{display:flex;align-items:center;gap:14px;cursor:pointer;list-style:none;padding:13px 16px;min-width:0}
+.lecturer-avatar>summary::-webkit-details-marker{display:none}
+.lecturer-portrait{display:block;flex:0 0 76px;width:76px;height:95px;border:2px solid #cfdfd5;border-radius:14px;overflow:hidden;box-sizing:border-box;background:#e6e8dd}
+.lecturer-portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 32%}
+.lecturer-title{display:flex;flex-direction:column;gap:3px;min-width:0;flex:1;line-height:1.35;overflow-wrap:anywhere;color:#19453f}
+.lecturer-title strong{font-size:1.09rem}
+.lecturer-title small{font-size:.8rem;color:#526a64}
+.lecturer-chevron{font-size:1.45rem;color:#28574d}
+.lecturer-avatar[open] .lecturer-chevron{transform:rotate(180deg)}
+.lecturer-avatar[data-avatar-state=reading] .lecturer-portrait{border-color:#198167;box-shadow:0 0 0 4px #d6eee5;animation:lecturer-reading 1.7s ease-in-out infinite}
+@keyframes lecturer-reading{50%{box-shadow:0 0 0 7px #e4f4ee}}
+@media(prefers-reduced-motion:reduce){.lecturer-avatar[data-avatar-state=reading] .lecturer-portrait{animation:none}}
+.lecturer-panel{padding:0 16px 18px;min-width:0}
+.lecturer-disclosure{font-size:.81rem;color:#52665e;margin:0 0 12px;line-height:1.5}
+.lecturer-lesson{display:flex;flex-wrap:wrap;align-items:flex-start;gap:14px}
+.lecturer-explanation{flex:1 1 370px;min-width:0}
+.lecturer-topic{font-weight:650;margin:0 0 7px;color:#214d45}
+.lecturer-progress{display:flex;align-items:center;gap:12px;font-size:.82rem}
+.lecturer-progress progress{flex:1;max-width:260px;min-width:40px;accent-color:#287c68}
+.lecturer-caption{margin:9px 0;padding:12px 14px;background:#f1f7f4;border-left:3px solid #38796a;border-radius:0 8px 8px 0;line-height:1.55;overflow-wrap:anywhere;min-height:3em}
+.lecturer-controls{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin:9px 0}
+.lecturer-controls button{font-size:.85rem;min-height:40px;white-space:normal;max-width:100%}
+.lecturer-controls label{display:flex;align-items:center;gap:5px;font-size:.82rem}
+.lecturer-controls select{max-width:100%}
+.lecturer-figure{flex:0 1 220px;margin:0;min-width:0;max-width:100%}
+.lecturer-figure img{display:block;width:100%;max-height:170px;object-fit:contain;background:#f4f8f7;border:1px solid #dbe6e1;border-radius:9px}
+.lecturer-figure figcaption{font-size:.78rem;line-height:1.4;margin:5px 0;color:#47645e}
+.lecturer-transcript{margin:9px 0}
+.lecturer-transcript li{padding:2px 0;line-height:1.5}
+.lecturer-links{display:flex;flex-wrap:wrap;gap:8px 15px;font-size:.86rem;margin-top:9px}
+[data-avatar-status]{font-size:.82rem;color:#365f55;min-height:0}
+[data-avatar-status]:empty{display:none}
+@media(max-width:600px){.lecturer-avatar>summary{padding:9px 10px;gap:9px}.lecturer-portrait{flex-basis:54px;width:54px;height:68px;border-radius:10px}.lecturer-title strong{font-size:1rem}.lecturer-title small{font-size:.76rem}.lecturer-panel{padding:0 10px 12px}.lecturer-lesson{display:block}.lecturer-figure{margin-top:10px;max-width:220px}.lecturer-controls button{min-height:44px}.lecturer-caption{padding:10px}.lecturer-progress{font-size:.8rem}}
+@media(min-width:601px){.lecturer-avatar[open] .lecturer-portrait{flex-basis:102px;width:102px;height:128px}}

@@ -176,6 +176,10 @@
     "passed": true
   },
   {
+    "file": "test-lecturer-avatar-r67.mjs",
+    "passed": true
+  },
+  {
     "file": "test-lesson-localization.mjs",
     "passed": true
   },

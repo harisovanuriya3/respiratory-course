@@ -225,4 +225,5 @@ export function academicMasterChapter(moduleId, subsection, language) {
  const caveat=['Физиологические значения зависят от возраста, условий измерения и состояния пациента. Схематические модели не являются индивидуальным клиническим прогнозом.','Physiological values depend on age, measurement conditions and patient state. Schematic models are not individual clinical predictions.','Физиологиялық мәндер жасқа, өлшеу жағдайына және науқастың күйіне тәуелді. Сызбалық модельдер жеке клиникалық болжам емес.'][language];
  return `<section class="academic-master" aria-label="${clean(headings[0])}"><h3>${clean(headings[0])}</h3><p>${clean(topic[language])}</p><h4>${clean(headings[1])}</h4><p>${clean(task[language])}</p><p><strong>${clean(headings[2])}:</strong> ${clean(caveat)}</p></section>`;
 }
+export function academicTopicText(moduleId,language){return data.topics[String(moduleId)]?.[language]||'';}
 export const academicMasterCoverage = {modules:Object.keys(data.topics).length, subsections:Object.keys(data.activities).length, languages:3};

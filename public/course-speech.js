@@ -1,3 +1,4 @@
+import {initLecturerAvatar} from './lecturer-avatar-r67.js';
 const T=(L,ru,en,kk)=>[ru,en,kk][L];
 export function speechLocale(L){return ['ru-RU','en-US','kk-KZ'][L]||'ru-RU';}
 // Do not silently truncate long lessons. Break at word boundaries where possible.
@@ -33,21 +34,21 @@ export function initCourseSpeech(){
  rate.oninput=()=>$('[data-speech-rate-label]').textContent=Number(rate.value).toFixed(1)+'×';
  const synth=window.speechSynthesis,hasSpeech=Boolean(synth&&window.SpeechSynthesisUtterance),Recognition=window.SpeechRecognition||window.webkitSpeechRecognition;
  const visible=node=>!!node?.getClientRects().length&&!node.closest('[hidden],[aria-hidden="true"],details:not([open])')&&getComputedStyle(node).visibility!=='hidden';
- const excluded='[data-course-speech],.speech-field-tools,.learning-workspace,[data-lab-notebook],[data-student-table],[data-mechanics-history],nav,textarea,button,script,style';
+ const excluded='[data-course-speech],[data-lecturer-avatar],.speech-field-tools,.learning-workspace,[data-lab-notebook],[data-student-table],[data-mechanics-history],nav,textarea,button,script,style';
  const textFrom=node=>{if(!node)return '';return [...node.querySelectorAll('h1,h2,h3,h4,h5,p,legend,li,dt,dd,figcaption,th,td,label,caption')].filter(el=>!el.closest(excluded)&&visible(el)&&!el.querySelector('h1,h2,h3,h4,h5,p,li,legend,dt,dd,th,td,label')).map(el=>el.innerText?.trim()||el.textContent.trim()).filter(Boolean).join('. ');};
- let session=0,utterance=null,recognition=null,activeButton=null,activeFieldStatus=null,activeSpeechStatus=null;
+ let session=0,utterance=null,recognition=null,activeButton=null,activeFieldStatus=null,activeSpeechStatus=null,activeHooks=null;
  const setStatus=(message,local=null)=>{status.textContent=message;if(local)local.textContent=message;};
  const dictateLabel=t('Диктовать','Dictate','Диктант'),stopLabel=t('Завершить диктовку','End dictation','Диктантты аяқтау');
  const resetButton=()=>{if(activeButton){activeButton.textContent=dictateLabel;activeButton.setAttribute('aria-pressed','false');}activeButton=null;activeFieldStatus=null;};
- const stop=()=>{session++;if(hasSpeech)synth.cancel();utterance=null;activeSpeechStatus=null;if(recognition){const old=recognition;recognition=null;try{old.abort();}catch{}}resetButton();};
- const speak=(txt,role=0,local=null)=>{
-  stop();if(!hasSpeech){setStatus(t('Озвучивание недоступно в этом браузере.','Read aloud is unavailable in this browser.','Бұл браузерде дыбыстау қолжетімсіз.'),local);return;}
-  if(!txt.trim()){setStatus(t('Нет открытого текста для озвучивания.','No visible text to read.','Дыбыстайтын ашық мәтін жоқ.'),local);return;}
-  activeSpeechStatus=local;const chunks=speechChunks(txt),id=session,voices=synth.getVoices().filter(v=>v.lang.toLowerCase().startsWith(speechLocale(L).slice(0,2)));
-  const next=index=>{if(id!==session)return;if(index>=chunks.length){utterance=null;activeSpeechStatus=null;setStatus(t('Озвучивание завершено.','Reading completed.','Дыбыстау аяқталды.'),local);return;}
-   utterance=new window.SpeechSynthesisUtterance(chunks[index]);utterance.lang=speechLocale(L);utterance.volume=Number(volume.value);utterance.rate=Number(rate.value);if(voices.length)utterance.voice=voices[Math.min(role,voices.length-1)];utterance.onend=()=>next(index+1);
-   utterance.onerror=()=>{if(id===session){utterance=null;activeSpeechStatus=null;setStatus(t('Голос недоступен. Проверьте язык и голос в настройках устройства.','Voice unavailable. Check language and voice settings.','Дауыс қолжетімсіз. Тіл және дауыс баптауын тексеріңіз.'),local);}};
-   setStatus(t('Читаю…','Reading…','Оқып жатыр…'),local);synth.speak(utterance);
+ const stop=()=>{session++;const previous=activeHooks;activeHooks=null;if(hasSpeech)synth.cancel();utterance=null;activeSpeechStatus=null;previous?.state?.('stopped');if(recognition){const old=recognition;recognition=null;try{old.abort();}catch{}}resetButton();};
+ const speak=(txt,role=0,local=null,hooks=null)=>{
+  stop();if(!hasSpeech){setStatus(t('Озвучивание недоступно в этом браузере.','Read aloud is unavailable in this browser.','Бұл браузерде дыбыстау қолжетімсіз.'),local);hooks?.state?.('error');return;}
+  if(!txt.trim()){setStatus(t('Нет открытого текста для озвучивания.','No visible text to read.','Дыбыстайтын ашық мәтін жоқ.'),local);hooks?.state?.('error');return;}
+  activeSpeechStatus=local;activeHooks=hooks;const chunks=speechChunks(txt),id=session,voices=synth.getVoices().filter(v=>v.lang.toLowerCase().startsWith(speechLocale(L).slice(0,2)));
+  const next=index=>{if(id!==session)return;if(index>=chunks.length){utterance=null;activeSpeechStatus=null;activeHooks=null;setStatus(t('Озвучивание завершено.','Reading completed.','Дыбыстау аяқталды.'),local);hooks?.state?.('finished');hooks?.done?.();return;}
+   utterance=new window.SpeechSynthesisUtterance(chunks[index]);utterance.lang=speechLocale(L);utterance.volume=Number(volume.value);utterance.rate=hooks?.rate??Number(rate.value);if(voices.length)utterance.voice=voices[Math.min(role,voices.length-1)];utterance.onend=()=>next(index+1);
+   utterance.onerror=()=>{if(id===session){utterance=null;activeSpeechStatus=null;activeHooks=null;setStatus(t('Голос недоступен. Проверьте язык и голос в настройках устройства.','Voice unavailable. Check language and voice settings.','Дауыс қолжетімсіз. Тіл және дауыс баптауын тексеріңіз.'),local);hooks?.state?.('error');}};
+   setStatus(t('Читаю…','Reading…','Оқып жатыр…'),local);hooks?.state?.('reading');try{synth.speak(utterance);}catch{utterance=null;activeSpeechStatus=null;activeHooks=null;setStatus(t('Голос недоступен.','Voice unavailable.','Дауыс қолжетімсіз.'),local);hooks?.state?.('error');}
   };next(0);
  };
  const patientSelector='.advanced-stage,[data-m3-patient],[data-m2-patient-stage],.patient-investigation';
@@ -56,8 +57,11 @@ export function initCourseSpeech(){
  $('[data-speech-selection]').onclick=()=>speak(selection);
  $('[data-speech-patient]').onclick=()=>speak((()=>{const node=[...main.querySelectorAll(patientSelector)].find(visible);return [textFrom(node),...Array.from(node?.querySelectorAll('.patient-options button')||[]).filter(visible).map(e=>e.textContent.trim())].filter(Boolean).join('. ');})());
  $('[data-speech-mentor]').onclick=()=>speak([...main.querySelectorAll('.patient-feedback,[data-m3-patient-feedback],[data-m2-patient-feedback],.m4-feedback,.m5-feedback')].filter(visible).map(x=>x.textContent.trim()).join('. '),1);
- $('[data-speech-stop]').onclick=()=>{const local=activeFieldStatus||activeSpeechStatus;stop();setStatus(t('Остановлено.','Stopped.','Тоқтатылды.'),local);};
- $('[data-speech-pause]').onclick=()=>{if(!hasSpeech||!utterance)return;if(synth.paused){synth.resume();setStatus(t('Читаю…','Reading…','Оқып жатыр…'));}else{synth.pause();setStatus(t('Пауза.','Paused.','Кідіртілді.'));}};
+ const stopReading=(local=activeFieldStatus||activeSpeechStatus)=>{stop();setStatus(t('Остановлено.','Stopped.','Тоқтатылды.'),local);};
+ const pauseReading=(local=activeSpeechStatus)=>{if(!hasSpeech||!utterance)return;if(synth.paused){synth.resume();setStatus(t('Читаю…','Reading…','Оқып жатыр…'),local);activeHooks?.state?.('reading');}else{synth.pause();setStatus(t('Пауза.','Paused.','Кідіртілді.'),local);activeHooks?.state?.('paused');}};
+ $('[data-speech-stop]').onclick=()=>stopReading();
+ $('[data-speech-pause]').onclick=()=>pauseReading();
+ initLecturerAvatar(main.querySelector('[data-lecturer-avatar]'),{available:hasSpeech,speak:(txt,local,hooks)=>speak(txt,0,local,hooks),stop:stopReading,pause:pauseReading});
  $('[data-speech-read-draft]').onclick=()=>speak(draft.value);
  const startDictation=(field,button,local=null)=>{
   if(!Recognition||field.disabled||field.readOnly)return;
