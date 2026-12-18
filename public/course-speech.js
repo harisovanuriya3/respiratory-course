@@ -2,6 +2,23 @@ import {initLecturerVideos,stopLecturerVideos} from './lecturer-video-r69.js';
 import {initLecturerAvatar} from './lecturer-avatar-r67.js';
 const T=(L,ru,en,kk)=>[ru,en,kk][L];
 export function speechLocale(L){return ['ru-RU','en-US','kk-KZ'][L]||'ru-RU';}
+// The utterance language tag alone does not guarantee a matching installed voice.
+export const voiceKey=v=>String(v?.voiceURI||v?.name||'');
+const normalizedLocale=v=>String(v||'').replace(/_/g,'-').toLowerCase();
+export function matchingSpeechVoices(voices,L){
+ const locale=normalizedLocale(speechLocale(L)),primary=locale.split('-')[0];
+ const compatible=Array.from(voices||[]).filter(v=>normalizedLocale(v.lang).split('-')[0]===primary);
+ if(L!==2)return compatible;
+ const score=v=>{
+  const n=String(v.name||'')+' '+voiceKey(v);
+  return (/aigul|айг[үу]л/i.test(n)?1000:0)+(/daulet|дәулет|даулет/i.test(n)?500:0)+(/neural|natural|online/i.test(n)?100:0)+(normalizedLocale(v.lang)===locale?20:0)+(v.default?1:0);
+ };
+ return compatible.sort((a,b)=>score(b)-score(a)||String(a.name).localeCompare(String(b.name)));
+}
+export function chooseSpeechVoice(voices,L,preferred='',role=0){
+ const matching=matchingSpeechVoices(voices,L);
+ return matching.find(v=>preferred&&voiceKey(v)===preferred)||matching[Math.min(Math.max(0,role),matching.length-1)]||null;
+}
 // Do not silently truncate long lessons. Break at word boundaries where possible.
 export function speechChunks(text){
  const words=String(text).replace(/\s+/g,' ').trim().split(' '),chunks=[];let chunk='';
@@ -23,6 +40,7 @@ export function initCourseSpeech(){
  root.innerHTML=`<summary>${t('Озвучивание и голосовой ввод','Read aloud and voice input','Дыбыстау және дауыстық енгізу')}</summary>
  <p class="speech-help">${t('Язык речи соответствует языку страницы. Голоса и распознавание зависят от браузера и установленных языков. Микрофон включается только по вашей кнопке; распознавание может использовать внешний сервис браузера. Проверьте распознанный текст перед отправкой.','Speech follows the page language. Voices and recognition depend on the browser and installed languages. The microphone starts only when requested; recognition may use the browser’s external service. Check the transcript before submitting.','Сөйлеу тілі бет тіліне сәйкес. Дауыс пен тану браузерге және орнатылған тілдерге тәуелді. Микрофон батырманы басқанда ғана қосылады; тану браузердің сыртқы сервисін қолдануы мүмкін. Жібермес бұрын танылған мәтінді тексеріңіз.')}</p>
  <div class="speech-actions"><button type="button" data-speech-read>${t('Читать материал','Read material','Материалды оқу')}</button><button type="button" data-speech-selection>${t('Читать выделенное','Read selection','Белгіленгенді оқу')}</button><button type="button" data-speech-pause>${t('Пауза / продолжить','Pause / resume','Кідірту / жалғастыру')}</button><button type="button" data-speech-stop>${t('Остановить','Stop','Тоқтату')}</button></div>
+ <div class="speech-voice-settings"><label for="speech-device-voice">${t('Голос для чтения','Reading voice','Оқу дауысы')}</label><div class="speech-voice-row"><select id="speech-device-voice" data-speech-voice aria-label="${t('Голос для чтения','Reading voice','Оқу дауысы')}"></select><button type="button" data-speech-test-voice>${t('Проверить голос','Test voice','Дауысты тексеру')}</button></div><p class="speech-help" data-speech-voice-info></p>${L===2?'<p class="speech-help"><a href="/modules/18/theory?lang=KZ#lecturer-recorded-sneeze">Мақұлданған қазақша дыбыс үлгісі</a> · <a target="_blank" rel="noopener noreferrer" href="https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support?tabs=text-to-speech">Aigul / Daulet (Microsoft)</a></p>':''}</div>
  <div class="speech-actions speech-settings"><label>${t('Скорость','Speed','Жылдамдық')} <input data-speech-rate type="range" min="0.6" max="1.4" step="0.1" value="1"> <output data-speech-rate-label>1×</output></label><label>${t('Громкость','Volume','Дыбыс деңгейі')} <input data-speech-volume type="range" min="0" max="1" step="0.1" value="1"> <output data-speech-volume-label>100%</output></label></div>
  <div class="speech-actions" data-speech-patient-controls hidden><button type="button" data-speech-patient>${t('Реплика пациента','Patient statement','Пациент сөзі')}</button><button type="button" data-speech-mentor>${t('Объяснение наставника','Mentor explanation','Тәлімгер түсіндірмесі')}</button></div>
  <label class="speech-draft-label">${t('Свободный устный или письменный ответ','Your spoken or typed response','Ауызша не жазбаша жауабыңыз')}<textarea data-speech-draft rows="3" maxlength="12000"></textarea></label>
@@ -34,6 +52,25 @@ export function initCourseSpeech(){
  volume.oninput=()=>$('[data-speech-volume-label]').textContent=Math.round(+volume.value*100)+'%';
  rate.oninput=()=>$('[data-speech-rate-label]').textContent=Number(rate.value).toFixed(1)+'×';
  const synth=window.speechSynthesis,hasSpeech=Boolean(synth&&window.SpeechSynthesisUtterance),Recognition=window.SpeechRecognition||window.webkitSpeechRecognition;
+ const voiceSelect=$('[data-speech-voice]'),voiceInfo=$('[data-speech-voice-info]'),voiceTest=$('[data-speech-test-voice]'),voiceStorage='respiratory-voice-preference:'+lang;
+ let preference='';try{preference=localStorage.getItem(voiceStorage)||'';}catch{}
+ const deviceVoices=()=>{try{return hasSpeech?synth.getVoices():[];}catch{return [];}};
+ const noKazakhVoice='Қазақша дауыс табылмады. Құрылғыда қазақша дауысты қосыңыз немесе сақталған дыбыс үлгісін тыңдаңыз.';
+ function refreshVoices(){
+  const candidates=matchingSpeechVoices(deviceVoices(),L);
+  const auto=document.createElement('option');auto.value='';auto.textContent=t('Автоматический выбор','Automatic selection','Автоматты таңдау')+(candidates[0]?' · '+candidates[0].name:'');
+  const options=candidates.map(v=>{const o=document.createElement('option');o.value=voiceKey(v);o.textContent=v.name+' · '+v.lang;return o;});
+  voiceSelect.replaceChildren(auto,...options);
+  voiceSelect.value=candidates.some(v=>voiceKey(v)===preference)?preference:'';
+  voiceSelect.disabled=!hasSpeech||!candidates.length;
+  voiceTest.disabled=!hasSpeech;
+  voiceInfo.textContent=L===2?
+   (candidates.length?'Қазақша дауыс таңдалады. Дауысты осы жерде тексеріңіз. Aigul қолжетімді болса, автоматты түрде бірінші ұсынылады.':noKazakhVoice+' Aigul немесе Daulet дауысы браузердің тізімінде болса, осы жерден таңдауға болады.'):
+   (candidates.length?t('Выбор сохраняется в этом браузере.','Selection is saved in this browser.','Таңдау осы браузерде сақталады.'):t('Голос зависит от настроек устройства.','The voice depends on your device settings.','Дауыс құрылғы баптауларына тәуелді.'));
+ }
+ voiceSelect.onchange=()=>{preference=voiceSelect.value;try{localStorage.setItem(voiceStorage,preference);}catch{}};
+ if(hasSpeech)synth.addEventListener?.('voiceschanged',refreshVoices);
+ refreshVoices();
  const visible=node=>!!node?.getClientRects().length&&!node.closest('[hidden],[aria-hidden="true"],details:not([open])')&&getComputedStyle(node).visibility!=='hidden';
  const excluded='[data-course-speech],[data-lecturer-avatar],[data-lecturer-welcome],.speech-field-tools,.learning-workspace,[data-lab-notebook],[data-student-table],[data-mechanics-history],nav,textarea,button,script,style';
  const textFrom=node=>{if(!node)return '';return [...node.querySelectorAll('h1,h2,h3,h4,h5,p,legend,li,dt,dd,figcaption,th,td,label,caption')].filter(el=>!el.closest(excluded)&&visible(el)&&!el.querySelector('h1,h2,h3,h4,h5,p,li,legend,dt,dd,th,td,label')).map(el=>el.innerText?.trim()||el.textContent.trim()).filter(Boolean).join('. ');};
@@ -45,13 +82,16 @@ export function initCourseSpeech(){
  const speak=(txt,role=0,local=null,hooks=null)=>{
   stopLecturerVideos(main);stop();if(!hasSpeech){setStatus(t('Озвучивание недоступно в этом браузере.','Read aloud is unavailable in this browser.','Бұл браузерде дыбыстау қолжетімсіз.'),local);hooks?.state?.('error');return;}
   if(!txt.trim()){setStatus(t('Нет открытого текста для озвучивания.','No visible text to read.','Дыбыстайтын ашық мәтін жоқ.'),local);hooks?.state?.('error');return;}
-  activeSpeechStatus=local;activeHooks=hooks;const chunks=speechChunks(txt),id=session,voices=synth.getVoices().filter(v=>v.lang.toLowerCase().startsWith(speechLocale(L).slice(0,2)));
+  const chosen=chooseSpeechVoice(deviceVoices(),L,voiceSelect.value,L===2?0:role);
+  if(L===2&&!chosen){refreshVoices();setStatus(noKazakhVoice,local);root.open=true;hooks?.state?.('error');return;}
+  activeSpeechStatus=local;activeHooks=hooks;const chunks=speechChunks(txt),id=session;
   const next=index=>{if(id!==session)return;if(index>=chunks.length){utterance=null;activeSpeechStatus=null;activeHooks=null;setStatus(t('Озвучивание завершено.','Reading completed.','Дыбыстау аяқталды.'),local);hooks?.state?.('finished');hooks?.done?.();return;}
-   utterance=new window.SpeechSynthesisUtterance(chunks[index]);utterance.lang=speechLocale(L);utterance.volume=Number(volume.value);utterance.rate=hooks?.rate??Number(rate.value);if(voices.length)utterance.voice=voices[Math.min(role,voices.length-1)];utterance.onend=()=>next(index+1);
+   utterance=new window.SpeechSynthesisUtterance(chunks[index]);utterance.lang=speechLocale(L);utterance.volume=Number(volume.value);utterance.rate=hooks?.rate??Number(rate.value);if(chosen){utterance.voice=chosen;utterance.lang=chosen.lang;}utterance.onend=()=>next(index+1);
    utterance.onerror=()=>{if(id===session){utterance=null;activeSpeechStatus=null;activeHooks=null;setStatus(t('Голос недоступен. Проверьте язык и голос в настройках устройства.','Voice unavailable. Check language and voice settings.','Дауыс қолжетімсіз. Тіл және дауыс баптауын тексеріңіз.'),local);hooks?.state?.('error');}};
    setStatus(t('Читаю…','Reading…','Оқып жатыр…'),local);hooks?.state?.('reading');try{synth.speak(utterance);}catch{utterance=null;activeSpeechStatus=null;activeHooks=null;setStatus(t('Голос недоступен.','Voice unavailable.','Дауыс қолжетімсіз.'),local);hooks?.state?.('error');}
   };next(0);
  };
+ voiceTest.onclick=()=>speak(t('Дыхательная система обеспечивает газообмен между организмом и окружающей средой.','The respiratory system enables gas exchange between the body and the environment.','Түшкіру рефлексі — ағзаның қорғаныш реакциясы. Мұрынның шырышты қабығындағы рецепторлар тітіркенгенде, сигнал үшкіл жүйке арқылы ми бағанына беріледі.'));
  const patientSelector='.advanced-stage,[data-m3-patient],[data-m2-patient-stage],.patient-investigation';
  $('[data-speech-read]').onclick=()=>speak(textFrom(main));
  let selection='';document.addEventListener('selectionchange',()=>{const current=window.getSelection();if(current?.toString().trim()&&main.contains(current.anchorNode)&&main.contains(current.focusNode))selection=current.toString();});
@@ -63,6 +103,9 @@ export function initCourseSpeech(){
  $('[data-speech-stop]').onclick=()=>stopReading();
  $('[data-speech-pause]').onclick=()=>pauseReading();
  initLecturerVideos(main,stop);
+ function openRecordedAnchor(){if(location.hash==='#lecturer-recorded-sneeze'){const recording=main.querySelector('#lecturer-recorded-sneeze');const lecturer=recording?.closest('[data-lecturer-avatar]');if(lecturer)lecturer.open=true;recording?.scrollIntoView({block:'start'});}}
+ openRecordedAnchor();window.addEventListener('hashchange',openRecordedAnchor);
+
  initLecturerAvatar(main.querySelector('[data-lecturer-avatar]'),{available:hasSpeech,speak:(txt,local,hooks)=>speak(txt,0,local,hooks),stop:stopReading,pause:pauseReading});
  $('[data-speech-read-draft]').onclick=()=>speak(draft.value);
  const startDictation=(field,button,local=null)=>{

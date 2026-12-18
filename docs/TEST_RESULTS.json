@@ -168,6 +168,10 @@
     "passed": true
   },
   {
+    "file": "test-kazakh-voice-r611.mjs",
+    "passed": true
+  },
+  {
     "file": "test-learning-workspace.mjs",
     "passed": true
   },

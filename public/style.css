@@ -245,3 +245,14 @@ body{padding-bottom:76px}
 .lecturer-reflex-select{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:9px 11px;background:#eef6f3;border:1px solid #bfd7ce;border-radius:9px;margin-bottom:12px;font-size:.85rem}
 .lecturer-reflex-select label{display:flex;align-items:center;flex-wrap:wrap;gap:6px;min-width:0;max-width:100%;color:#214d45;font-weight:600}
 .lecturer-reflex-select select{max-width:100%;min-width:0;border:1px solid #8ba89e;border-radius:7px;padding:7px;color:#214d45;background:#fff}
+
+/* R6.11: device-language voice selection and reviewed prerecorded narration. */
+.speech-voice-settings{margin:12px 0;padding:10px 12px;border:1px solid #c6d8d1;border-radius:10px;min-width:0}
+.speech-voice-settings>label{font-weight:600;font-size:.9rem}
+.speech-voice-row{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.speech-voice-row select{max-width:100%;min-width:0;flex:1 1 200px;padding:8px;color:#173f35;font:inherit}
+.lecturer-recorded-speech{border:1px solid #c6d8d1;background:#f1f8f3;border-radius:12px;padding:12px;margin:12px 0;color:#174b3e;min-width:0}
+.lecturer-recorded-speech p{font-size:.88rem;margin:5px 0 10px}
+.lecturer-recorded-speech audio{display:block;max-width:100%;width:100%;height:46px}
+.lecturer-recorded-speech details{font-size:.88rem;margin-top:6px}
+@media(max-width:600px){.speech-voice-row button{width:100%}.speech-voice-row select{width:100%}.lecturer-recorded-speech{padding:10px}}

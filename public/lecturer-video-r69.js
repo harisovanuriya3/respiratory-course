@@ -14,13 +14,13 @@ export function lecturerWelcome(L){
  return '<details class="lesson-card lecturer-welcome" data-lecturer-welcome><summary>'+t('Видеоаватар автора учебника','Textbook author’s video avatar','Оқулық авторының бейнеаватары')+'</summary><div class="lecturer-welcome-body">'+lecturerVideo(L,'full')+'<div><h3>'+t('Харисова Нурия Мансуровна','Nuriya Mansurovna Kharissova','Харисова Нурия Мансуровна')+'</h3><p>'+t('В разделах теории доступен компактный видеоаватар и отдельное чтение объяснений средствами браузера.','A compact video avatar and separate browser-based narration are available in the theory sections.','Теория бөлімдерінде ықшам бейнеаватар және браузер арқылы жеке дыбыстау қолжетімді.')+'</p></div></div></details>';
 }
 export function stopLecturerVideos(root){
- for(const video of root.querySelectorAll('[data-lecturer-video]')){if(!video.paused)video.pause();}
+ for(const video of root.querySelectorAll('[data-lecturer-video],[data-lecturer-audio]')){if(!video.paused)video.pause();}
 }
 export function initLecturerVideos(root,onPlay){
- for(const video of root.querySelectorAll('[data-lecturer-video]')){
+ for(const video of root.querySelectorAll('[data-lecturer-video],[data-lecturer-audio]')){
   if(video.dataset.lecturerVideoReady)continue;
   video.dataset.lecturerVideoReady='true';
-  video.addEventListener('play',()=>{for(const other of root.querySelectorAll('[data-lecturer-video]'))if(other!==video&&!other.paused)other.pause();onPlay?.();});
+  video.addEventListener('play',()=>{for(const other of root.querySelectorAll('[data-lecturer-video],[data-lecturer-audio]'))if(other!==video&&!other.paused)other.pause();onPlay?.();});
   const parent=video.closest('details');
   parent?.addEventListener('toggle',()=>{if(!parent.open&&!video.paused)video.pause();});
  }
