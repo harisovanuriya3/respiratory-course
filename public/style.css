@@ -136,3 +136,26 @@ body{padding-bottom:76px}
 @media(max-width:600px){.course-speech{padding:10px}.speech-field-tools button,.course-speech button{min-height:44px}.speech-settings label{width:100%}.speech-actions button{max-width:100%}}
 .speech-question-button{font-size:.82rem;min-height:36px;margin:4px 0 8px}
 @media(max-width:600px){.speech-question-button{min-height:44px}}
+
+/* R6.6 — compact source navigation and optional assessment trainer */
+.theory-topic-links{margin:12px 0 18px}
+.theory-topic-links ul{padding-left:1.3rem}
+.theory-topic-links li{margin:7px 0;overflow-wrap:anywhere}
+.source-type{font-size:.75rem;color:#315f59;border:1px solid #adc9c3;border-radius:5px;padding:2px 5px;font-weight:600}
+.topic-evidence-note,.r66-note{color:#455e58;font-size:.85rem}
+.theory-link-row{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.theory-link-row a{padding:7px 10px;border:1px solid #aac6c0;border-radius:7px;font-weight:600;text-decoration:none;overflow-wrap:anywhere}
+.media-grid article[id],#media-catalog article[id]{scroll-margin-top:90px}
+.r66-trainer{min-width:0;border:1px solid #93b9b0}
+.r66-settings{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(190px,100%),1fr));gap:12px;margin:12px 0}
+.r66-settings label,.r66-rubric label{min-width:0;display:flex;flex-direction:column;gap:5px;font-size:.88rem;font-weight:600}
+.r66-settings select,.r66-rubric select{width:100%;min-width:0;box-sizing:border-box;min-height:42px}
+.r66-question{margin:14px 0 0;min-width:0}
+.r66-question textarea{width:100%;box-sizing:border-box;font:inherit}
+.r66-rubric{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(160px,100%),1fr));margin:12px 0}
+.r66-rubric h5{grid-column:1/-1;margin:0}
+.r66-topic-links{overflow-wrap:anywhere}
+.r66-result details{border-top:1px solid #cadad5;padding:8px 0}
+.r66-result summary{cursor:pointer}
+.r66-result p{overflow-wrap:anywhere}
+@media(max-width:600px){.theory-link-row a,.r66-trainer button{min-height:44px}.r66-settings{grid-template-columns:1fr}.r66-question{padding:10px}}
