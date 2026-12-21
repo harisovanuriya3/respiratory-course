@@ -272,3 +272,10 @@ body{padding-bottom:76px}
 .lecturer-lipsync-description{flex:1 1 220px;min-width:0}
 .lecturer-audio-label{display:block;font-size:.85rem;font-weight:600;margin-top:8px}
 @media(max-width:600px){.lecturer-lipsync-preview{flex:0 1 140px;margin-inline:auto}.lecturer-lipsync-preview video{max-height:250px}.lecturer-lipsync-description{flex-basis:100%}.lecturer-lipsync-layout{gap:10px}}
+
+/* R7.3: explicit touch-friendly user activation with direct media fallback. */
+.lecturer-sound-actions{display:grid;gap:6px;margin:8px 0;min-width:0;font-size:.83rem;line-height:1.4}
+.lecturer-sound-actions button{min-height:44px;display:block;width:100%;padding:8px;border:1px solid #126553;background:#126553;color:white;border-radius:7px;font-weight:600;white-space:normal}
+.lecturer-sound-actions a{color:#075d72;text-decoration:underline;overflow-wrap:anywhere}
+.lecturer-sound-actions [role="status"]:empty{display:none}
+.lecturer-sound-actions [role="status"]{color:#315b50}

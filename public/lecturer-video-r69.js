@@ -11,13 +11,18 @@ export const lecturerVideoAssets={
  full:{...variants.neutral,height:640},
  theory:{...variants.neutral,height:640}
 };
+export function lecturerSoundControls(L,src,kind='video'){
+ const t=(...a)=>localized(L,...a);
+ const play=kind==='audio'?t('▶ Слушать аудио','▶ Play audio','▶ Аудионы тыңдау'):t('▶ Воспроизвести со звуком','▶ Play with sound','▶ Дыбыспен ойнату');
+ return '<div class="lecturer-sound-actions"><button type="button" data-lecturer-sound-play>'+play+'</button><a data-lecturer-media-direct href="'+src+'" target="_blank" rel="noopener">'+t('Открыть файл отдельно','Open media separately','Файлды бөлек ашу')+'</a><span data-lecturer-sound-status role="status" aria-live="polite" data-loading="'+t('Загрузка…','Loading…','Жүктелуде…')+'" data-playing="'+t('Звук включён. Отрегулируйте громкость мультимедиа на устройстве.','Sound is enabled. Adjust media volume on your device.','Дыбыс қосулы. Құрылғының мультимедиа дыбысын реттеңіз.')+'" data-error="'+t('Не удалось воспроизвести. Откройте файл отдельно.','Unable to play. Open the media separately.','Ойнату мүмкін болмады. Файлды бөлек ашыңыз.')+'"></span></div>';
+}
 export function lecturerVideo(L,kind='theory'){
  const t=(...a)=>localized(L,...a),asset=lecturerVideoAssets[kind];
  const label=t('Видеоаватар автора · 10 секунд','Author’s video avatar · 10 seconds','Автордың бейнеаватары · 10 секунд');
  const note=t('Демонстрационный видеоролик, предоставленный автором. Сохранён исходный звук ролика; это не объяснение текущей темы и не синхронизация с текстом учебника.','Demonstration clip supplied by the author. The clip retains its original audio; it is not a topic-specific explanation or synchronized textbook narration.','Автор ұсынған көрсетілім бейнесі. Бейненің бастапқы дыбысы сақталған; бұл ағымдағы тақырыптың түсіндірмесі емес және оқулық мәтінімен синхрондалмаған.');
  const keys=['neutral','green','checker',kind==='full'?'legacyFull':'legacyTheory'];
  const select='<label class="lecturer-video-select">'+t('Вариант видеоаватара','Video avatar version','Бейнеаватар нұсқасы')+' <select data-lecturer-video-select>'+keys.map(key=>'<option value="'+key+'">'+variants[key].label[L]+'</option>').join('')+'</select></label>';
- return '<figure class="lecturer-video lecturer-video--'+kind+'" data-lecturer-video-wrap><video data-lecturer-video controls playsinline muted preload="none" width="360" height="'+asset.height+'" poster="'+asset.poster+'" aria-label="'+label+'"><source src="'+asset.src+'" type="video/mp4">'+t('Браузер не поддерживает видео.','Video is not supported by this browser.','Браузер бейнені қолдамайды.')+'</video><figcaption><strong>'+label+'</strong>'+select+'<span>'+note+'</span></figcaption></figure>';
+ return '<figure class="lecturer-video lecturer-video--'+kind+'" data-lecturer-video-wrap data-lecturer-sound-wrap><video data-lecturer-video controls playsinline preload="none" width="360" height="'+asset.height+'" poster="'+asset.poster+'" aria-label="'+label+'"><source src="'+asset.src+'" type="video/mp4">'+t('Браузер не поддерживает видео.','Video is not supported by this browser.','Браузер бейнені қолдамайды.')+'</video><figcaption><strong>'+label+'</strong>'+lecturerSoundControls(L,asset.src)+select+'<span>'+note+'</span></figcaption></figure>';
 }
 export function lecturerPhotoGallery(L){
  const t=(...a)=>localized(L,...a);
@@ -35,9 +40,23 @@ export function initLecturerVideos(root,onPlay){
   if(video.dataset.lecturerVideoReady)continue;
   video.dataset.lecturerVideoReady='true';
   const wrap=video.closest('[data-lecturer-video-wrap]'),select=wrap?.querySelector?.('[data-lecturer-video-select]');
+  const sound=video.closest('[data-lecturer-sound-wrap]'),button=sound?.querySelector?.('[data-lecturer-sound-play]'),direct=sound?.querySelector?.('[data-lecturer-media-direct]'),status=sound?.querySelector?.('[data-lecturer-sound-status]');
+  // Mobile browsers require a real user gesture for audible media. Do not await anything before play().
+  if(button?.addEventListener)button.addEventListener('click',()=>{
+   video.muted=false;video.defaultMuted=false;try{video.volume=1;}catch{}
+   if(status)status.textContent=status.dataset.loading;
+   try{const playback=video.play();playback?.catch?.(()=>{if(status)status.textContent=status.dataset.error;});}
+   catch{if(status)status.textContent=status.dataset.error;}
+  });
+  if(status?.dataset){
+   video.addEventListener('playing',()=>{status.textContent=status.dataset.playing;});
+   video.addEventListener('error',()=>{status.textContent=status.dataset.error;});
+   video.addEventListener('pause',()=>{status.textContent='';});
+  }
+
   if(select)select.addEventListener('change',()=>{
    const asset=variants[select.value];if(!asset)return;
-   video.pause();video.poster=asset.poster;video.src=asset.src;video.load();
+   video.pause();video.poster=asset.poster;video.src=asset.src;video.muted=false;video.defaultMuted=false;if(direct)direct.href=asset.src;video.load();
   });
   video.addEventListener('play',()=>{for(const other of root.querySelectorAll('[data-lecturer-video],[data-lecturer-audio]'))if(other!==video&&!other.paused)other.pause();onPlay?.();});
   const parent=video.closest('details');

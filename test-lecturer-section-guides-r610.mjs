@@ -14,7 +14,7 @@ for(let L=0;L<3;L++)for(const m of modules)for(const [section,...titles] of sect
  assert.ok(joined.includes(m.title[L])&&joined.includes(titles[L]),'route-specific header');
  assert.ok(!unique.has(lang+'|'+joined),'duplicate guide');unique.add(lang+'|'+joined);
  const html=lecturerAvatarCard(m.id,L,lang,section);
- for(const x of ['data-avatar-section="'+section+'"','data-avatar-portrait="video"','data-avatar-play','data-avatar-caption','data-lecturer-video','controls playsinline muted preload="none"','lecturer-transcript',lecturerVideoPortrait])assert.ok(html.includes(x),x);
+ for(const x of ['data-avatar-section="'+section+'"','data-avatar-portrait="video"','data-avatar-play','data-avatar-caption','data-lecturer-video','controls playsinline preload="none"','lecturer-transcript',lecturerVideoPortrait])assert.ok(html.includes(x),x);
  assert.ok(!html.includes('autoplay'));
  if(section==='theory')for(const p of lectureParts(m.id,L))assert.ok(joined.includes(p),'prior theory retained');
  if(['pretest','tests','cases','virtual-patient'].includes(section)){

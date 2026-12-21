@@ -16,7 +16,7 @@ for(let L=0;L<3;L++){
   const html=lecturerVideo(L,kind);
   assert.ok(html.includes(lecturerVideoAssets[kind].src));
   for(const id of ['neutral','green','checker'])assert.ok(html.includes('value="'+id+'"'));
-  assert.ok(html.includes('controls playsinline muted preload="none"'));
+  assert.ok(html.includes('controls playsinline preload="none"'));
   assert.ok(!html.includes('autoplay'));
  }
  const welcome=lecturerWelcome(L);

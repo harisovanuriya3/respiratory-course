@@ -11,12 +11,12 @@ for(const asset of Object.values(lecturerVideoAssets)){
 for(let L=0;L<3;L++){
  const welcome=lecturerWelcome(L);
  assert.ok(welcome.includes(lecturerVideoAssets.full.src));
- assert.ok(welcome.includes('controls playsinline muted preload="none"'));
+ assert.ok(welcome.includes('controls playsinline preload="none"'));
  assert.ok(!welcome.includes('autoplay'));
  for(let m=1;m<=25;m++){
   const html=lecturerAvatarCard(m,L,['RU','EN','KZ'][L]);
   assert.ok(html.includes(lecturerVideoAssets.theory.src));
-  assert.ok(html.includes('controls playsinline muted preload="none"'));
+  assert.ok(html.includes('controls playsinline preload="none"'));
   assert.ok(html.includes('data-avatar-play'));
   assert.ok(!html.includes('autoplay'));
   assert.ok(lectureParts(m,L).length>0);
