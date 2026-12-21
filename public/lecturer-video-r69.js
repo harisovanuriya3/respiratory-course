@@ -1,3 +1,4 @@
+import {authorWelcome} from './author-welcome-r711.js';
 const localized=(L,...items)=>items[L]??items[0];
 const variants={
  neutral:{src:'/assets/lecturer/kharissova-avatar-neutral-mobile-r74.mp4',audio:'/assets/lecturer/kharissova-original-voice-neutral-r74.mp3',poster:'/assets/lecturer/kharissova-avatar-neutral-r71.webp',label:['Нейтральный фон · усиленный звук','Neutral background · louder audio','Бейтарап фон · күшейтілген дыбыс']},
@@ -51,10 +52,7 @@ export function lecturerPhotoGallery(L){
  ];
  return '<details class="lecturer-photo-gallery"><summary>'+t('Фотографии автора (5)','Author photographs (5)','Автордың фотосуреттері (5)')+'</summary><div class="lecturer-photo-grid">'+photos.map(p=>'<figure><a href="'+p.src+'" target="_blank" rel="noopener" aria-label="'+t('Открыть фото','Open photo','Фотосуретті ашу')+' — '+p.label[L]+'"><img loading="lazy" decoding="async" width="'+p.width+'" height="'+p.height+'" src="'+p.src+'" alt="'+p.label[L]+'"></a><figcaption>'+p.label[L]+'</figcaption></figure>').join('')+'</div></details>';
 }
-export function lecturerWelcome(L){
- const t=(...a)=>localized(L,...a);
- return '<details class="lesson-card lecturer-welcome" data-lecturer-welcome><summary>'+t('Видеоаватар автора учебника','Textbook author’s video avatar','Оқулық авторының бейнеаватары')+'</summary><div class="lecturer-welcome-body">'+lecturerLanguageSample(L)+'<div><h3>'+t('Харисова Нурия Мансуровна','Nuriya Mansurovna Kharissova','Харисова Нурия Мансуровна')+'</h3><p>'+t('В разделах теории доступен компактный видеоаватар и отдельное чтение объяснений средствами браузера.','A compact video avatar and separate browser-based narration are available in the theory sections.','Теория бөлімдерінде ықшам бейнеаватар және браузер арқылы жеке дыбыстау қолжетімді.')+'</p>'+lecturerOriginalDemo(L,'full')+lecturerPhotoGallery(L)+'</div></div></details>';
-}
+export function lecturerWelcome(L){return authorWelcome(L,lecturerPhotoGallery(L),lecturerVideo(L,'full'));}
 export function stopLecturerVideos(root){
  for(const video of root.querySelectorAll('[data-lecturer-video],[data-lecturer-audio]')){if(!video.paused)video.pause();}
 }
