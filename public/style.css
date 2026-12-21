@@ -279,3 +279,18 @@ body{padding-bottom:76px}
 .lecturer-sound-actions a{color:#075d72;text-decoration:underline;overflow-wrap:anywhere}
 .lecturer-sound-actions [role="status"]:empty{display:none}
 .lecturer-sound-actions [role="status"]{color:#315b50}
+
+/* R7.4: original author photos, compact portrait selection and responsive gallery. */
+.lecturer-avatar[data-avatar-portrait=office-a] .lecturer-portrait{background-image:url('/assets/lecturer/kharissova-office-portrait-a-r74.webp')}
+.lecturer-avatar[data-avatar-portrait=office-b] .lecturer-portrait{background-image:url('/assets/lecturer/kharissova-office-portrait-b-r74.webp')}
+.lecturer-avatar[data-avatar-portrait=office-c] .lecturer-portrait{background-image:url('/assets/lecturer/kharissova-office-portrait-c-r74.jpeg')}
+.lecturer-avatar[data-avatar-portrait^=office-] .lecturer-portrait{background-size:165% auto;background-position:50% 33%;animation:none}
+.lecturer-photo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(135px,100%),1fr));gap:12px;align-items:start}
+.lecturer-photo-grid figure{margin:0;min-width:0}
+.lecturer-photo-grid figure>a{display:flex;align-items:center;justify-content:center;background:#edf4ef;border-radius:9px;min-height:145px}
+.lecturer-photo-grid figure img{display:block;width:100%;height:clamp(130px,22vw,180px);max-height:180px;object-fit:contain}
+.lecturer-photo-grid figcaption{font-size:.78rem;line-height:1.4;padding:5px 2px;color:#315b50}
+@media(max-width:600px){.lecturer-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.lecturer-photo-grid figure>a{min-height:128px}.lecturer-photo-grid figure img{height:132px}}
+
+.lecturer-original-audio{margin:10px 0;padding:8px;border:1px solid #c6d8d1;border-radius:8px;font-size:.8rem;line-height:1.4;background:#f1f8f3;min-width:0}
+.lecturer-original-audio audio{width:100%;min-width:0;max-width:100%;display:block;height:44px;margin-top:5px}

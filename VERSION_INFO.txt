@@ -1,5 +1,5 @@
-Respiratory course — R7.3 mobile media sound correction, 2026-12-21.
-Based on complete R7.2 checkpoint 10d092efec97e61e8d109c0b20f8fc0ac77d062f.
-No existing media or narration replaced.
-Report: docs/integration-r73/REPORT_RU.md.
+Respiratory course — R7.4 author portrait gallery, 2026-12-21.
+Based on complete R7.3 checkpoint cb2167dd09fb0cc3ed13c419db6257a4a87b8fd1.
+Three new original photographs, five unique photos in gallery; original voice amplified +6 dB for mobile (MP4 and separate MP3); all previous files and voices preserved.
+Report: docs/integration-r74/REPORT_RU.md.
 No main merge or production overwrite. Preview only.

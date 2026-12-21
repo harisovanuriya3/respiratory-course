@@ -1,10 +1,11 @@
 const localized=(L,...items)=>items[L]??items[0];
 const variants={
- neutral:{src:'/assets/lecturer/kharissova-avatar-neutral-r71.mp4',poster:'/assets/lecturer/kharissova-avatar-neutral-r71.webp',label:['Нейтральный фон','Neutral background','Бейтарап фон']},
- green:{src:'/assets/lecturer/kharissova-avatar-green-r71.mp4',poster:'/assets/lecturer/kharissova-avatar-green-r71.webp',label:['Зелёный фон','Green background','Жасыл фон']},
- checker:{src:'/assets/lecturer/kharissova-avatar-checker-r71.mp4',poster:'/assets/lecturer/kharissova-avatar-checker-r71.webp',label:['Шахматный фон','Checkerboard background','Торлы фон']},
- legacyFull:{src:'/assets/lecturer/kharissova-video-full-r69.mp4',poster:'/assets/lecturer/kharissova-video-full-r69.webp',label:['Предыдущий аватар','Earlier avatar','Алдыңғы аватар']},
- legacyTheory:{src:'/assets/lecturer/kharissova-video-theory-r69.mp4',poster:'/assets/lecturer/kharissova-video-theory-r69.webp',label:['Предыдущий аватар','Earlier avatar','Алдыңғы аватар']}
+ neutral:{src:'/assets/lecturer/kharissova-avatar-neutral-mobile-r74.mp4',audio:'/assets/lecturer/kharissova-original-voice-neutral-r74.mp3',poster:'/assets/lecturer/kharissova-avatar-neutral-r71.webp',label:['Нейтральный фон · усиленный звук','Neutral background · louder audio','Бейтарап фон · күшейтілген дыбыс']},
+ originalNeutral:{src:'/assets/lecturer/kharissova-avatar-neutral-r71.mp4',audio:'/assets/lecturer/kharissova-original-voice-neutral-r74.mp3',poster:'/assets/lecturer/kharissova-avatar-neutral-r71.webp',label:['Нейтральный фон · исходный звук','Neutral background · original audio','Бейтарап фон · бастапқы дыбыс']},
+ green:{src:'/assets/lecturer/kharissova-avatar-green-r71.mp4',audio:'/assets/lecturer/kharissova-original-voice-green-r74.mp3',poster:'/assets/lecturer/kharissova-avatar-green-r71.webp',label:['Зелёный фон','Green background','Жасыл фон']},
+ checker:{src:'/assets/lecturer/kharissova-avatar-checker-r71.mp4',audio:'/assets/lecturer/kharissova-original-voice-checker-r74.mp3',poster:'/assets/lecturer/kharissova-avatar-checker-r71.webp',label:['Шахматный фон','Checkerboard background','Торлы фон']},
+ legacyFull:{src:'/assets/lecturer/kharissova-video-full-r69.mp4',audio:'/assets/lecturer/kharissova-original-voice-legacy-r74.mp3',poster:'/assets/lecturer/kharissova-video-full-r69.webp',label:['Предыдущий аватар','Earlier avatar','Алдыңғы аватар']},
+ legacyTheory:{src:'/assets/lecturer/kharissova-video-theory-r69.mp4',audio:'/assets/lecturer/kharissova-original-voice-legacy-r74.mp3',poster:'/assets/lecturer/kharissova-video-theory-r69.webp',label:['Предыдущий аватар','Earlier avatar','Алдыңғы аватар']}
 };
 export const lecturerVideoVariants=variants;
 export const lecturerVideoAssets={
@@ -19,14 +20,25 @@ export function lecturerSoundControls(L,src,kind='video'){
 export function lecturerVideo(L,kind='theory'){
  const t=(...a)=>localized(L,...a),asset=lecturerVideoAssets[kind];
  const label=t('Видеоаватар автора · 10 секунд','Author’s video avatar · 10 seconds','Автордың бейнеаватары · 10 секунд');
- const note=t('Демонстрационный видеоролик, предоставленный автором. Сохранён исходный звук ролика; это не объяснение текущей темы и не синхронизация с текстом учебника.','Demonstration clip supplied by the author. The clip retains its original audio; it is not a topic-specific explanation or synchronized textbook narration.','Автор ұсынған көрсетілім бейнесі. Бейненің бастапқы дыбысы сақталған; бұл ағымдағы тақырыптың түсіндірмесі емес және оқулық мәтінімен синхрондалмаған.');
- const keys=['neutral','green','checker',kind==='full'?'legacyFull':'legacyTheory'];
+ const note=t('Демонстрационный видеоролик, предоставленный автором. Сохранён голос автора; в мобильной версии громкость увеличена на 6 дБ. Это не объяснение текущей темы и не синхронизация с текстом учебника.','Demonstration clip supplied by the author. The author’s voice is unchanged; mobile audio is amplified by 6 dB. It is not a topic-specific explanation or synchronized textbook narration.','Автор ұсынған көрсетілім бейнесі. Автордың дауысы өзгермеген; мобильді нұсқада дыбыс 6 дБ күшейтілді. Бұл ағымдағы тақырыптың түсіндірмесі емес және оқулық мәтінімен синхрондалмаған.');
+ const keys=['neutral','originalNeutral','green','checker',kind==='full'?'legacyFull':'legacyTheory'];
  const select='<label class="lecturer-video-select">'+t('Вариант видеоаватара','Video avatar version','Бейнеаватар нұсқасы')+' <select data-lecturer-video-select>'+keys.map(key=>'<option value="'+key+'">'+variants[key].label[L]+'</option>').join('')+'</select></label>';
- return '<figure class="lecturer-video lecturer-video--'+kind+'" data-lecturer-video-wrap data-lecturer-sound-wrap><video data-lecturer-video controls playsinline preload="none" width="360" height="'+asset.height+'" poster="'+asset.poster+'" aria-label="'+label+'"><source src="'+asset.src+'" type="video/mp4">'+t('Браузер не поддерживает видео.','Video is not supported by this browser.','Браузер бейнені қолдамайды.')+'</video><figcaption><strong>'+label+'</strong>'+lecturerSoundControls(L,asset.src)+select+'<span>'+note+'</span></figcaption></figure>';
+ const originalAudio='<div class="lecturer-original-audio" data-lecturer-sound-wrap><strong>'+t('Исходный голос автора (отдельная запись, громче)','Author’s original voice (separate recording, louder)','Автордың бастапқы дауысы (жеке, күшейтілген жазба)')+'</strong><audio data-lecturer-audio data-lecturer-original-audio controls preload="none" src="'+asset.audio+'" aria-label="'+t('Исходный голос автора','Author’s original voice','Автордың бастапқы дауысы')+'"></audio>'+lecturerSoundControls(L,asset.audio,'audio')+'</div>';
+
+ return '<figure class="lecturer-video lecturer-video--'+kind+'" data-lecturer-video-wrap data-lecturer-sound-wrap><video data-lecturer-video controls playsinline preload="none" width="360" height="'+asset.height+'" poster="'+asset.poster+'" aria-label="'+label+'"><source src="'+asset.src+'" type="video/mp4">'+t('Браузер не поддерживает видео.','Video is not supported by this browser.','Браузер бейнені қолдамайды.')+'</video><figcaption><strong>'+label+'</strong>'+lecturerSoundControls(L,asset.src)+select+originalAudio+'<span>'+note+'</span></figcaption></figure>';
 }
+export const lecturerOfficePortraits=[
+ {id:'office-a',src:'/assets/lecturer/kharissova-office-portrait-a-r74.webp',label:['Портрет в кабинете — у книжного шкафа','Office portrait — beside the bookcase','Кабинеттегі портрет — кітап шкафының жанында']},
+ {id:'office-b',src:'/assets/lecturer/kharissova-office-portrait-b-r74.webp',label:['Портрет в кабинете — второй ракурс','Office portrait — alternate angle','Кабинеттегі портрет — екінші ракурс']},
+ {id:'office-c',src:'/assets/lecturer/kharissova-office-portrait-c-r74.jpeg',label:['Портрет за столом','Portrait at the desk','Үстел басындағы портрет']}
+];
 export function lecturerPhotoGallery(L){
  const t=(...a)=>localized(L,...a);
- return '<details class="lecturer-photo-gallery"><summary>'+t('Дополнительные фотографии автора','Additional author photos','Автордың қосымша фотосуреттері')+'</summary><div class="lecturer-photo-grid"><img loading="lazy" width="360" height="640" src="/assets/lecturer/kharissova-full-photo-r71.webp" alt="'+t('Портрет автора в полный рост','Full-length portrait of the author','Автордың толық бойлы портреті')+'"><img loading="lazy" src="/assets/lecturer/kharissova-expressions-r71.webp" alt="'+t('Четыре варианта мимики автора','Four facial expressions of the author','Автордың төрт мимика нұсқасы')+'"></div></details>';
+ const photos=[...lecturerOfficePortraits.map(x=>({...x,width:720,height:960})),
+  {src:'/assets/lecturer/kharissova-full-photo-r71.webp',width:360,height:640,label:['Портрет в полный рост','Full-length portrait','Толық бойлы портрет']},
+  {src:'/assets/lecturer/kharissova-expressions-r71.webp',width:640,height:640,label:['Четыре варианта мимики','Four facial expressions','Төрт мимика нұсқасы']}
+ ];
+ return '<details class="lecturer-photo-gallery"><summary>'+t('Фотографии автора (5)','Author photographs (5)','Автордың фотосуреттері (5)')+'</summary><div class="lecturer-photo-grid">'+photos.map(p=>'<figure><a href="'+p.src+'" target="_blank" rel="noopener" aria-label="'+t('Открыть фото','Open photo','Фотосуретті ашу')+' — '+p.label[L]+'"><img loading="lazy" decoding="async" width="'+p.width+'" height="'+p.height+'" src="'+p.src+'" alt="'+p.label[L]+'"></a><figcaption>'+p.label[L]+'</figcaption></figure>').join('')+'</div></details>';
 }
 export function lecturerWelcome(L){
  const t=(...a)=>localized(L,...a);
@@ -39,7 +51,7 @@ export function initLecturerVideos(root,onPlay){
  for(const video of root.querySelectorAll('[data-lecturer-video],[data-lecturer-audio]')){
   if(video.dataset.lecturerVideoReady)continue;
   video.dataset.lecturerVideoReady='true';
-  const wrap=video.closest('[data-lecturer-video-wrap]'),select=wrap?.querySelector?.('[data-lecturer-video-select]');
+  const wrap=video.tagName==='AUDIO'?null:video.closest('[data-lecturer-video-wrap]'),select=wrap?.querySelector?.('[data-lecturer-video-select]');
   const sound=video.closest('[data-lecturer-sound-wrap]'),button=sound?.querySelector?.('[data-lecturer-sound-play]'),direct=sound?.querySelector?.('[data-lecturer-media-direct]'),status=sound?.querySelector?.('[data-lecturer-sound-status]');
   // Mobile browsers require a real user gesture for audible media. Do not await anything before play().
   if(button?.addEventListener)button.addEventListener('click',()=>{
@@ -57,6 +69,7 @@ export function initLecturerVideos(root,onPlay){
   if(select)select.addEventListener('change',()=>{
    const asset=variants[select.value];if(!asset)return;
    video.pause();video.poster=asset.poster;video.src=asset.src;video.muted=false;video.defaultMuted=false;if(direct)direct.href=asset.src;video.load();
+   const audio=wrap?.querySelector?.('[data-lecturer-original-audio]');if(audio?.tagName==='AUDIO'){audio.pause();audio.src=asset.audio;const audioLink=audio.closest('[data-lecturer-sound-wrap]')?.querySelector('[data-lecturer-media-direct]');if(audioLink)audioLink.href=asset.audio;audio.load();}
   });
   video.addEventListener('play',()=>{for(const other of root.querySelectorAll('[data-lecturer-video],[data-lecturer-audio]'))if(other!==video&&!other.paused)other.pause();onPlay?.();});
   const parent=video.closest('details');
