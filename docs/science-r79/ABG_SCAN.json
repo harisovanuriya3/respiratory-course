@@ -1,0 +1,656 @@
+{
+  "scope": "Bounded JS string literals with a stated pH in 7.x and neighboring numeric PaCO2/HCO3; not an exhaustive parser or clinical tolerance.",
+  "threshold": 0.025,
+  "checked": 72,
+  "candidates": [],
+  "rows": [
+    {
+      "file": "academic-cases-v63.js",
+      "ph": 7.25,
+      "pco2": 25,
+      "hco3": 11,
+      "calculated": 7.266331421766525,
+      "delta": -0.01633142176652491,
+      "context": "Газы артериальной крови: pH 7,25, PaCO₂ 25 мм рт. ст., HCO₃⁻ 11 ммоль/л. При метаболическом ацидозе ожидаемый PaCO₂ по формуле Уинтера: 1,5 × HCO₃⁻ + 8 ± 2."
+    },
+    {
+      "file": "academic-cases-v63.js",
+      "ph": 7.25,
+      "pco2": 25,
+      "hco3": 11,
+      "calculated": 7.266331421766525,
+      "delta": -0.01633142176652491,
+      "context": "Arterial blood gases: pH 7.25, PaCO₂ 25 mmHg, HCO₃⁻ 11 mmol/L. In metabolic acidosis, expected PaCO₂ by Winter’s formula is 1.5 × HCO₃⁻ + 8 ± 2."
+    },
+    {
+      "file": "academic-cases-v63.js",
+      "ph": 7.25,
+      "pco2": 25,
+      "hco3": 11,
+      "calculated": 7.266331421766525,
+      "delta": -0.01633142176652491,
+      "context": "Артериялық қан газдары: pH 7,25, PaCO₂ 25 мм сын.бағ., HCO₃⁻ 11 ммоль/л. Метаболизмдік ацидозда Уинтер формуласы бойынша күтілетін PaCO₂: 1,5 × HCO₃⁻ + 8 ± 2."
+    },
+    {
+      "file": "academic-core-units.js",
+      "ph": 7.25,
+      "pco2": 27,
+      "hco3": 12,
+      "calculated": 7.270696227168974,
+      "delta": -0.020696227168974346,
+      "context": "Задача: pH = 7,25, HCO₃⁻ = 12 ммоль/л, PaCO₂ = 27 мм рт. ст. Определите первичное нарушение и оцените компенсацию по формуле Уинтера."
+    },
+    {
+      "file": "academic-core-units.js",
+      "ph": 7.25,
+      "pco2": 27,
+      "hco3": 12,
+      "calculated": 7.270696227168974,
+      "delta": -0.020696227168974346,
+      "context": "Exercise: pH = 7.25, HCO₃⁻ = 12 mmol/L, PaCO₂ = 27 mmHg. Identify the primary disorder and evaluate compensation with Winter’s formula."
+    },
+    {
+      "file": "academic-core-units.js",
+      "ph": 7.25,
+      "pco2": 27,
+      "hco3": 12,
+      "calculated": 7.270696227168974,
+      "delta": -0.020696227168974346,
+      "context": "Есеп: pH = 7,25, HCO₃⁻ = 12 ммоль/л, PaCO₂ = 27 мм сын. бағ. Бастапқы бұзылысты анықтап, Уинтер формуласы арқылы компенсацияны бағалаңыз."
+    },
+    {
+      "file": "academic-v56.js",
+      "ph": 7.29,
+      "pco2": 26,
+      "hco3": 12,
+      "calculated": 7.287086643357144,
+      "delta": 0.0029133566428560798,
+      "context": "pH = 7,29; HCO₃⁻ = 12 ммоль/л; PaCO₂ = 26 мм рт. ст. Соответствует ли PaCO₂ ожидаемой компенсации?"
+    },
+    {
+      "file": "academic-v56.js",
+      "ph": 7.29,
+      "pco2": 26,
+      "hco3": 12,
+      "calculated": 7.287086643357144,
+      "delta": 0.0029133566428560798,
+      "context": "pH = 7.29; HCO₃⁻ = 12 mmol/L; PaCO₂ = 26 mmHg. Is PaCO₂ consistent with expected compensation?"
+    },
+    {
+      "file": "academic-v56.js",
+      "ph": 7.29,
+      "pco2": 26,
+      "hco3": 12,
+      "calculated": 7.287086643357144,
+      "delta": 0.0029133566428560798,
+      "context": "pH = 7,29; HCO₃⁻ = 12 ммоль/л; PaCO₂ = 26 мм сын. бағ. PaCO₂ күтілетін компенсацияға сай келе ме?"
+    },
+    {
+      "file": "academic-v58.js",
+      "ph": 7.32,
+      "pco2": 24,
+      "hco3": 12,
+      "calculated": 7.321848749616356,
+      "delta": -0.001848749616355505,
+      "context": "pH 7,32, HCO₃⁻ 12 ммоль/л, PaCO₂ 24 мм рт. ст., Na⁺ 140, Cl⁻ 104 ммоль/л. Оцените первичное нарушение, компенсацию и AG."
+    },
+    {
+      "file": "academic-v58.js",
+      "ph": 7.32,
+      "pco2": 24,
+      "hco3": 12,
+      "calculated": 7.321848749616356,
+      "delta": -0.001848749616355505,
+      "context": "pH 7.32, HCO₃⁻ 12 mmol/L, PaCO₂ 24 mmHg, Na⁺ 140 and Cl⁻ 104 mmol/L. Identify the primary disorder, expected compensation, and anion gap."
+    },
+    {
+      "file": "academic-v58.js",
+      "ph": 7.32,
+      "pco2": 24,
+      "hco3": 12,
+      "calculated": 7.321848749616356,
+      "delta": -0.001848749616355505,
+      "context": "pH 7,32, HCO₃⁻ 12 ммоль/л, PaCO₂ 24 мм сын. бағ., Na⁺ 140, Cl⁻ 104 ммоль/л. Негізгі бұзылысты, компенсацияны және AG анықтаңыз."
+    },
+    {
+      "file": "academic-v67.js",
+      "ph": 7.1,
+      "pco2": 40,
+      "hco3": 12,
+      "calculated": 7.1,
+      "delta": 0,
+      "context": "pH 7,10; HCO₃⁻ 12 ммоль/л; PaCO₂ 40 мм рт. ст. Определите ожидаемое PaCO₂ и смешанное нарушение."
+    },
+    {
+      "file": "academic-v67.js",
+      "ph": 7.1,
+      "pco2": 40,
+      "hco3": 12,
+      "calculated": 7.1,
+      "delta": 0,
+      "context": "pH 7.10; HCO₃⁻ 12 mmol/L; PaCO₂ 40 mmHg. Calculate expected PaCO₂ and identify a mixed disorder."
+    },
+    {
+      "file": "academic-v67.js",
+      "ph": 7.1,
+      "pco2": 40,
+      "hco3": 12,
+      "calculated": 7.1,
+      "delta": 0,
+      "context": "pH 7,10; HCO₃⁻ 12 ммоль/л; PaCO₂ 40 мм сын. бағ. Күтілетін PaCO₂ мен аралас бұзылысты анықтаңыз."
+    },
+    {
+      "file": "additional-clinical-readings.js",
+      "ph": 7.18,
+      "pco2": 22,
+      "hco3": 8,
+      "calculated": 7.183546051450074,
+      "delta": -0.003546051450074472,
+      "context": " дыхание</h4><section><h3>Виртуальный пациент: последовательный анализ газов крови</h3><h4>1. Пациент 22 лет с диабетом, тахипноэ и жаждой: pH 7,18, PaCO₂ 22 мм рт. ст., HCO₃⁻ 8 ммоль/л, Na⁺ 136, Cl⁻ 99. Определите первичное нарушение.</h4><p></p><p>Низкий pH и резко сниженный HCO₃⁻ указывают на первичный метаболиче"
+    },
+    {
+      "file": "additional-clinical-readings.js",
+      "ph": 7.18,
+      "pco2": 22,
+      "hco3": 8,
+      "calculated": 7.183546051450074,
+      "delta": -0.003546051450074472,
+      "context": "e and respiration</h4><section><h3>Virtual patient: stepwise blood-gas analysis</h3><h4>1. 22-year-old with diabetes, tachypnea and thirst: pH 7.18, PaCO₂ 22, HCO₃⁻ 8, Na 136, Cl 99. Identify primary disorder.</h4><p></p><p>Low pH and markedly low bicarbonate indicate primary metabolic acidosis.</p><h4>2. Calculate "
+    },
+    {
+      "file": "additional-clinical-readings.js",
+      "ph": 7.18,
+      "pco2": 22,
+      "hco3": 8,
+      "calculated": 7.183546051450074,
+      "delta": -0.003546051450074472,
+      "context": "Қышқыл-негіз күйі және тыныс алу</h4><section><h3>Виртуалды пациент: қан газдарын кезеңмен талдау</h3><h4>1. 22 жастағы диабеті бар науқас: pH 7,18, PaCO₂ 22, HCO₃⁻ 8, Na 136, Cl 99. Бастапқы бұзылысты анықтаңыз.</h4><p></p><p>pH және HCO₃⁻ төмен болуы метаболизмдік ацидозды көрсетеді.</p><h4>2. Уинтер бойынша PaCO₂"
+    },
+    {
+      "file": "additional-clinical-readings.js",
+      "ph": 7.25,
+      "pco2": 65,
+      "hco3": 28,
+      "calculated": 7.257123419979701,
+      "delta": -0.007123419979700785,
+      "context": "операционная гиповентиляция</h3><p>Пациент 67 лет после операции получает опиоидный анальгетик и кислород. Частота дыхания 7/мин, SpO₂ 96%, pH 7,25, PaCO₂ 65 мм рт. ст., HCO₃⁻ 28 ммоль/л.</p><details><summary>Этап 1: объясните механизм</summary><p>Вероятно, опиоидное угнетение вентиляции вызывает острую гиперкапнию."
+    },
+    {
+      "file": "additional-clinical-readings.js",
+      "ph": 7.25,
+      "pco2": 65,
+      "hco3": 28,
+      "calculated": 7.257123419979701,
+      "delta": -0.007123419979700785,
+      "context": "ve hypoventilation</h3><p>A 67-year-old postoperative patient receives an opioid and supplemental oxygen. Respiratory rate 7/min, SpO₂ 96%, pH 7.25, PaCO₂ 65 mmHg, HCO₃⁻ 28 mmol/L.</p><details><summary>Stage 1: identify mechanism</summary><p>Opioid-induced ventilatory depression likely causes acute hypercapnia. Norm"
+    },
+    {
+      "file": "additional-clinical-readings.js",
+      "ph": 7.25,
+      "pco2": 65,
+      "hco3": 28,
+      "calculated": 7.257123419979701,
+      "delta": -0.007123419979700785,
+      "context": "нт: операциядан кейінгі гиповентиляция</h3><p>Операциядан кейінгі 67 жастағы науқас опиоид пен оттегі алады. Тыныс жиілігі 7/мин, SpO₂ 96%, pH 7,25, PaCO₂ 65 мм сын.бағ., HCO₃⁻ 28 ммоль/л.</p><details><summary>1-кезең: механизмді түсіндіріңіз</summary><p>Опиоид әсерінен желдету тежеліп, жедел гиперкапния туындауы мү"
+    },
+    {
+      "file": "advanced-patients.js",
+      "ph": 7.27,
+      "pco2": 60,
+      "hco3": 26,
+      "calculated": 7.259700842867511,
+      "delta": 0.01029915713248819,
+      "context": "После операции: сонливость, частота дыхания 8/мин, PaCO₂ 60 мм рт. ст., pH 7,27, HCO₃⁻ 26 ммоль/л. Какое первичное нарушение?"
+    },
+    {
+      "file": "advanced-patients.js",
+      "ph": 7.27,
+      "pco2": 60,
+      "hco3": 26,
+      "calculated": 7.259700842867511,
+      "delta": 0.01029915713248819,
+      "context": "After surgery: drowsiness, respiratory rate 8/min, PaCO₂ 60 mmHg, pH 7.27, HCO₃⁻ 26 mmol/L. What is the primary disturbance?"
+    },
+    {
+      "file": "advanced-patients.js",
+      "ph": 7.27,
+      "pco2": 60,
+      "hco3": 26,
+      "calculated": 7.259700842867511,
+      "delta": 0.01029915713248819,
+      "context": "Операциядан кейін: ұйқышылдық, тыныс жиілігі 8/мин, PaCO₂ 60 мм сын. бағ., pH 7,27, HCO₃⁻ 26 ммоль/л. Негізгі бұзылыс қандай?"
+    },
+    {
+      "file": "advanced-patients.js",
+      "ph": 7.22,
+      "pco2": 60,
+      "hco3": 24,
+      "calculated": 7.2249387366082995,
+      "delta": -0.0049387366082997985,
+      "context": "При PaCO₂ 60 и HCO₃⁻ 24 pH≈7,22 по Хендерсону–Хассельбальху (упрощённая оценка)."
+    },
+    {
+      "file": "advanced-patients.js",
+      "ph": 7.22,
+      "pco2": 60,
+      "hco3": 24,
+      "calculated": 7.2249387366082995,
+      "delta": -0.0049387366082997985,
+      "context": "With PaCO₂ 60 and HCO₃⁻ 24, pH≈7.22 by Henderson–Hasselbalch (simplified)."
+    },
+    {
+      "file": "advanced-patients.js",
+      "ph": 7.22,
+      "pco2": 60,
+      "hco3": 24,
+      "calculated": 7.2249387366082995,
+      "delta": -0.0049387366082997985,
+      "context": "PaCO₂ 60 және HCO₃⁻ 24 болса, Хендерсон–Хассельбальх бойынша pH≈7,22."
+    },
+    {
+      "file": "course-assessment-core.js",
+      "ph": 7.24,
+      "pco2": 60,
+      "hco3": 25,
+      "calculated": 7.242667503568732,
+      "delta": -0.0026675035687313553,
+      "context": "pH 7,24; PaCO₂ 60 мм рт. ст.; HCO₃⁻ 25 ммоль/л. Какое первичное нарушение?"
+    },
+    {
+      "file": "course-assessment-core.js",
+      "ph": 7.24,
+      "pco2": 60,
+      "hco3": 25,
+      "calculated": 7.242667503568732,
+      "delta": -0.0026675035687313553,
+      "context": "pH 7.24; PaCO₂ 60 mmHg; HCO₃⁻ 25 mmol/L. Primary disorder?"
+    },
+    {
+      "file": "course-assessment-core.js",
+      "ph": 7.24,
+      "pco2": 60,
+      "hco3": 25,
+      "calculated": 7.242667503568732,
+      "delta": -0.0026675035687313553,
+      "context": "pH 7,24; PaCO₂ 60; HCO₃⁻ 25. Бастапқы бұзылыс?"
+    },
+    {
+      "file": "course-assessment-core.js",
+      "ph": 7.54,
+      "pco2": 28,
+      "hco3": 23,
+      "calculated": 7.537448549955711,
+      "delta": 0.0025514500442893606,
+      "context": "pH 7,54; PaCO₂ 28; HCO₃⁻ 23. Что вероятнее?"
+    },
+    {
+      "file": "course-assessment-core.js",
+      "ph": 7.54,
+      "pco2": 28,
+      "hco3": 23,
+      "calculated": 7.537448549955711,
+      "delta": 0.0025514500442893606,
+      "context": "pH 7,54; PaCO₂ 28; HCO₃⁻ 23. Не ықтимал?"
+    },
+    {
+      "file": "deep-clinical-lessons.js",
+      "ph": 7.29,
+      "pco2": 26,
+      "hco3": 12,
+      "calculated": 7.287086643357144,
+      "delta": 0.0029133566428560798,
+      "context": "pH = 7,29, HCO₃⁻ = 12 ммоль/л, PaCO₂ = 26 мм рт. ст. Рассчитайте ожидаемый PaCO₂ по Уинтеру и оцените компенсацию."
+    },
+    {
+      "file": "deep-clinical-lessons.js",
+      "ph": 7.29,
+      "pco2": 26,
+      "hco3": 12,
+      "calculated": 7.287086643357144,
+      "delta": 0.0029133566428560798,
+      "context": "pH = 7.29, HCO₃⁻ = 12 mmol/L, PaCO₂ = 26 mmHg. Calculate expected PaCO₂ using Winter’s formula and assess compensation."
+    },
+    {
+      "file": "deep-clinical-lessons.js",
+      "ph": 7.29,
+      "pco2": 26,
+      "hco3": 12,
+      "calculated": 7.287086643357144,
+      "delta": 0.0029133566428560798,
+      "context": "pH = 7,29, HCO₃⁻ = 12 ммоль/л, PaCO₂ = 26 мм сын.бағ. Уинтер формуласы бойынша күтілетін PaCO₂-ні есептеп, компенсацияны бағалаңыз."
+    },
+    {
+      "file": "exam-cases-v91.js",
+      "ph": 7.29,
+      "pco2": 26,
+      "hco3": 12,
+      "calculated": 7.287086643357144,
+      "delta": 0.0029133566428560798,
+      "context": "pH=7,29, HCO₃⁻=12 ммоль/л, PaCO₂=26 мм рт. ст. Как оценить дыхательную компенсацию метаболического ацидоза по формуле Уинтера?"
+    },
+    {
+      "file": "exam-cases-v91.js",
+      "ph": 7.29,
+      "pco2": 26,
+      "hco3": 12,
+      "calculated": 7.287086643357144,
+      "delta": 0.0029133566428560798,
+      "context": "pH=7.29, HCO₃⁻=12 mmol/L, PaCO₂=26 mmHg. Assess respiratory compensation of metabolic acidosis using Winter’s formula."
+    },
+    {
+      "file": "exam-cases-v91.js",
+      "ph": 7.29,
+      "pco2": 26,
+      "hco3": 12,
+      "calculated": 7.287086643357144,
+      "delta": 0.0029133566428560798,
+      "context": "pH=7,29, HCO₃⁻=12 ммоль/л, PaCO₂=26 мм сын.бағ. Уинтер формуласы бойынша метаболикалық ацидоздың тыныстық компенсациясын бағалаңыз."
+    },
+    {
+      "file": "exam-center.js",
+      "ph": 7.28,
+      "pco2": 60,
+      "hco3": 27,
+      "calculated": 7.276091259055681,
+      "delta": 0.0039087409443192556,
+      "context": "pH 7,28, PaCO₂ 60 мм рт. ст., HCO₃⁻ 27 ммоль/л: первичное нарушение?"
+    },
+    {
+      "file": "exam-center.js",
+      "ph": 7.28,
+      "pco2": 60,
+      "hco3": 27,
+      "calculated": 7.276091259055681,
+      "delta": 0.0039087409443192556,
+      "context": "pH 7.28, PaCO₂ 60 mmHg, HCO₃⁻ 27 mmol/L: primary disorder?"
+    },
+    {
+      "file": "exam-center.js",
+      "ph": 7.28,
+      "pco2": 60,
+      "hco3": 27,
+      "calculated": 7.276091259055681,
+      "delta": 0.0039087409443192556,
+      "context": "pH 7,28, PaCO₂ 60 мм сын. бағ., HCO₃⁻ 27 ммоль/л: бастапқы бұзылыс?"
+    },
+    {
+      "file": "exam-center.js",
+      "ph": 7.25,
+      "pco2": 27,
+      "hco3": 12,
+      "calculated": 7.270696227168974,
+      "delta": -0.020696227168974346,
+      "context": "У пациента pH 7,25, HCO₃⁻ 12 ммоль/л, PaCO₂ 27 мм рт. ст. Ожидаемое PaCO₂ по формуле Уинтера приблизительно 26±2. Какой вывод наиболее обоснован?"
+    },
+    {
+      "file": "exam-center.js",
+      "ph": 7.25,
+      "pco2": 27,
+      "hco3": 12,
+      "calculated": 7.270696227168974,
+      "delta": -0.020696227168974346,
+      "context": "Patient pH 7.25, HCO₃⁻ 12 mmol/L, PaCO₂ 27 mmHg. Winter’s predicted PaCO₂ is about 26±2. What is the best interpretation?"
+    },
+    {
+      "file": "exam-center.js",
+      "ph": 7.25,
+      "pco2": 27,
+      "hco3": 12,
+      "calculated": 7.270696227168974,
+      "delta": -0.020696227168974346,
+      "context": "Науқаста pH 7,25, HCO₃⁻ 12 ммоль/л, PaCO₂ 27 мм сын.бағ. Уинтер формуласы бойынша күтілетіні 26±2. Ең дұрыс түсіндірме қандай?"
+    },
+    {
+      "file": "exam-reasoning-bank.js",
+      "ph": 7.25,
+      "pco2": 60,
+      "hco3": 26,
+      "calculated": 7.259700842867511,
+      "delta": -0.009700842867511383,
+      "context": "pH=7,25, PaCO₂=60 мм рт. ст., HCO₃⁻≈26 ммоль/л в остром случае. Какой первичный процесс соответствует направлению изменений?"
+    },
+    {
+      "file": "exam-reasoning-bank.js",
+      "ph": 7.25,
+      "pco2": 60,
+      "hco3": 26,
+      "calculated": 7.259700842867511,
+      "delta": -0.009700842867511383,
+      "context": "In an acute case pH=7.25, PaCO₂=60 mmHg and HCO₃⁻≈26 mmol/L. Which primary process fits?"
+    },
+    {
+      "file": "exam-reasoning-bank.js",
+      "ph": 7.25,
+      "pco2": 60,
+      "hco3": 26,
+      "calculated": 7.259700842867511,
+      "delta": -0.009700842867511383,
+      "context": "Жедел жағдайда pH=7,25, PaCO₂=60 мм сын.бағ., HCO₃⁻≈26 ммоль/л. Өзгеріс бағытына қай үдеріс сәйкес?"
+    },
+    {
+      "file": "integrated-labs.js",
+      "ph": 7.401,
+      "pco2": 40,
+      "hco3": 24,
+      "calculated": 7.401029995663981,
+      "delta": -0.00002999566398109721,
+      "context": "pH=6,1+log₁₀[HCO₃⁻/(0,03·PaCO₂)]. HCO₃⁻=24 кезінде PaCO₂ 40-тан 60-қа артса pH 7,401-ден 7,225-ке төмендейді. Кейін HCO₃⁻ арттырып, компенсация бағытын түсіндіріңіз. Теңдеу тепе-теңдікті сипаттайды; бүйректік компенсацияның уақыт ағымы мен аралас бұзылыс"
+    },
+    {
+      "file": "lecture-chemoreceptor-cases.js",
+      "ph": 7.31,
+      "pco2": 29,
+      "hco3": 14,
+      "calculated": 7.30660878305962,
+      "delta": 0.0033912169403800263,
+      "context": "pH 7,31; HCO₃⁻ 14 ммоль/л; PaCO₂ 29 мм рт. ст."
+    },
+    {
+      "file": "lecture-chemoreceptor-cases.js",
+      "ph": 7.31,
+      "pco2": 29,
+      "hco3": 14,
+      "calculated": 7.30660878305962,
+      "delta": 0.0033912169403800263,
+      "context": "pH 7.31; HCO₃⁻ 14 mmol/L; PaCO₂ 29 mmHg"
+    },
+    {
+      "file": "lecture-chemoreceptor-cases.js",
+      "ph": 7.31,
+      "pco2": 29,
+      "hco3": 14,
+      "calculated": 7.30660878305962,
+      "delta": 0.0033912169403800263,
+      "context": "pH 7,31; HCO₃⁻ 14 ммоль/л; PaCO₂ 29 мм сын.бағ."
+    },
+    {
+      "file": "module-fifteen.js",
+      "ph": 7.4,
+      "pco2": 40,
+      "hco3": 24,
+      "calculated": 7.401029995663981,
+      "delta": -0.001029995663980543,
+      "context": "стемы при 37 °C pH ≈ 6,1 + log₁₀([HCO₃⁻]/(0,03 × PaCO₂)), где бикарбонат в ммоль/л, PaCO₂ в мм рт. ст. При HCO₃⁻ = 24 и PaCO₂ = 40 получаем pH ≈ 7,40. Уравнение описывает отношение буферных компонентов, но само по себе не устанавливает причину нарушения."
+    },
+    {
+      "file": "module-nineteen.js",
+      "ph": 7.25,
+      "pco2": 65,
+      "hco3": 28,
+      "calculated": 7.257123419979701,
+      "delta": -0.007123419979700785,
+      "context": "иповентиляция'))}</h3><p>${tr(l,T('Пациент 67 лет после операции получает опиоидный анальгетик и кислород. Частота дыхания 7/мин, SpO₂ 96%, pH 7,25, PaCO₂ 65 мм рт. ст., HCO₃⁻ 28 ммоль/л.','A 67-year-old postoperative patient receives an opioid and supplemental oxygen. Respiratory rate 7/min, SpO₂ 96%, pH 7.25, PaCO"
+    },
+    {
+      "file": "module-nineteen.js",
+      "ph": 7.25,
+      "pco2": 65,
+      "hco3": 28,
+      "calculated": 7.257123419979701,
+      "delta": -0.007123419979700785,
+      "context": " ст., HCO₃⁻ 28 ммоль/л.','A 67-year-old postoperative patient receives an opioid and supplemental oxygen. Respiratory rate 7/min, SpO₂ 96%, pH 7.25, PaCO₂ 65 mmHg, HCO₃⁻ 28 mmol/L.','Операциядан кейінгі 67 жастағы науқас опиоид пен оттегі алады. Тыныс жиілігі 7/мин, SpO₂ 96%, pH 7,25, PaCO₂ 65 мм сын.бағ., HCO₃⁻ 28 "
+    },
+    {
+      "file": "module-nineteen.js",
+      "ph": 7.25,
+      "pco2": 65,
+      "hco3": 28,
+      "calculated": 7.257123419979701,
+      "delta": -0.007123419979700785,
+      "context": "%, pH 7.25, PaCO₂ 65 mmHg, HCO₃⁻ 28 mmol/L.','Операциядан кейінгі 67 жастағы науқас опиоид пен оттегі алады. Тыныс жиілігі 7/мин, SpO₂ 96%, pH 7,25, PaCO₂ 65 мм сын.бағ., HCO₃⁻ 28 ммоль/л.'))}</p><details><summary>${tr(l,T('Этап 1: объясните механизм','Stage 1: identify mechanism','1-кезең: механизмді түсіндіріңіз')"
+    },
+    {
+      "file": "module-sixteen.js",
+      "ph": 7.24,
+      "pco2": 60,
+      "hco3": 25,
+      "calculated": 7.242667503568732,
+      "delta": -0.0026675035687313553,
+      "context": "pH 7,24; PaCO₂ 60 мм рт. ст.; HCO₃⁻ 25 ммоль/л. Какое первичное нарушение?"
+    },
+    {
+      "file": "module-sixteen.js",
+      "ph": 7.24,
+      "pco2": 60,
+      "hco3": 25,
+      "calculated": 7.242667503568732,
+      "delta": -0.0026675035687313553,
+      "context": "pH 7.24; PaCO₂ 60 mmHg; HCO₃⁻ 25 mmol/L. Primary disorder?"
+    },
+    {
+      "file": "module-sixteen.js",
+      "ph": 7.24,
+      "pco2": 60,
+      "hco3": 25,
+      "calculated": 7.242667503568732,
+      "delta": -0.0026675035687313553,
+      "context": "pH 7,24; PaCO₂ 60; HCO₃⁻ 25. Бастапқы бұзылыс?"
+    },
+    {
+      "file": "module-sixteen.js",
+      "ph": 7.54,
+      "pco2": 28,
+      "hco3": 23,
+      "calculated": 7.537448549955711,
+      "delta": 0.0025514500442893606,
+      "context": "pH 7,54; PaCO₂ 28; HCO₃⁻ 23. Что вероятнее?"
+    },
+    {
+      "file": "module-sixteen.js",
+      "ph": 7.54,
+      "pco2": 28,
+      "hco3": 23,
+      "calculated": 7.537448549955711,
+      "delta": 0.0025514500442893606,
+      "context": "pH 7,54; PaCO₂ 28; HCO₃⁻ 23. Не ықтимал?"
+    },
+    {
+      "file": "module-sixteen.js",
+      "ph": 7.18,
+      "pco2": 22,
+      "hco3": 8,
+      "calculated": 7.183546051450074,
+      "delta": -0.003546051450074472,
+      "context": "Пациент 22 лет с диабетом, тахипноэ и жаждой: pH 7,18, PaCO₂ 22 мм рт. ст., HCO₃⁻ 8 ммоль/л, Na⁺ 136, Cl⁻ 99. Определите первичное нарушение."
+    },
+    {
+      "file": "module-sixteen.js",
+      "ph": 7.18,
+      "pco2": 22,
+      "hco3": 8,
+      "calculated": 7.183546051450074,
+      "delta": -0.003546051450074472,
+      "context": "22-year-old with diabetes, tachypnea and thirst: pH 7.18, PaCO₂ 22, HCO₃⁻ 8, Na 136, Cl 99. Identify primary disorder."
+    },
+    {
+      "file": "module-sixteen.js",
+      "ph": 7.18,
+      "pco2": 22,
+      "hco3": 8,
+      "calculated": 7.183546051450074,
+      "delta": -0.003546051450074472,
+      "context": "22 жастағы диабеті бар науқас: pH 7,18, PaCO₂ 22, HCO₃⁻ 8, Na 136, Cl 99. Бастапқы бұзылысты анықтаңыз."
+    },
+    {
+      "file": "substantive-v95.js",
+      "ph": 7.2,
+      "pco2": 32,
+      "hco3": 12,
+      "calculated": 7.196910013008056,
+      "delta": 0.0030899869919442935,
+      "context": "У пациента pH=7,20, HCO₃⁻=12 ммоль/л, PaCO₂=32 мм рт. ст. Сопоставьте PaCO₂ с ожидаемыми 24–28 мм рт. ст. и объясните, почему вероятен дополнительный респираторный ацидоз. Не определяйте п"
+    },
+    {
+      "file": "substantive-v95.js",
+      "ph": 7.2,
+      "pco2": 32,
+      "hco3": 12,
+      "calculated": 7.196910013008056,
+      "delta": 0.0030899869919442935,
+      "context": "A patient has pH 7.20, HCO₃⁻ 12 mmol/L and PaCO₂ 32 mmHg. Compare PaCO₂ with the expected 24–28 mmHg and explain why an additional respiratory acidosis is likely. Do not infer its cause witho"
+    },
+    {
+      "file": "substantive-v95.js",
+      "ph": 7.2,
+      "pco2": 32,
+      "hco3": 12,
+      "calculated": 7.196910013008056,
+      "delta": 0.0030899869919442935,
+      "context": "Науқаста pH=7,20, HCO₃⁻=12 ммоль/л, PaCO₂=32 мм сын.бағ. PaCO₂-ні күтілетін 24–28 мм сын.бағ. аралығымен салыстырып, қосымша респираторлық ацидоздың ықтималдығын түсіндіріңіз. Себебін кл"
+    },
+    {
+      "file": "virtual-encounter-data.js",
+      "ph": 7.46,
+      "pco2": 32,
+      "hco3": 22,
+      "calculated": 7.460151447782637,
+      "delta": -0.0001514477826374261,
+      "context": "Исходная учебная проба: pH 7,46; PaCO₂ 32; HCO₃⁻ 22 ммоль/л; PaO₂ 58 мм рт. ст. Это снимок исходного состояния, а не текущая проба после помощи.|Baseline teaching sample: pH 7.46, PaCO₂ 32, HCO₃⁻ 22 mm"
+    },
+    {
+      "file": "virtual-encounter-data.js",
+      "ph": 7.46,
+      "pco2": 32,
+      "hco3": 22,
+      "calculated": 7.460151447782637,
+      "delta": -0.0001514477826374261,
+      "context": "; PaCO₂ 32; HCO₃⁻ 22 ммоль/л; PaO₂ 58 мм рт. ст. Это снимок исходного состояния, а не текущая проба после помощи.|Baseline teaching sample: pH 7.46, PaCO₂ 32, HCO₃⁻ 22 mmol/L, PaO₂ 58 mmHg. This is the initial sample, not a repeat after support.|Бастапқы оқу сынамасы: pH 7,46; PaCO₂ 32; HCO₃⁻ 22 ммоль/л; PaO₂ 58 мм "
+    },
+    {
+      "file": "virtual-encounter-data.js",
+      "ph": 7.46,
+      "pco2": 32,
+      "hco3": 22,
+      "calculated": 7.460151447782637,
+      "delta": -0.0001514477826374261,
+      "context": "ng sample: pH 7.46, PaCO₂ 32, HCO₃⁻ 22 mmol/L, PaO₂ 58 mmHg. This is the initial sample, not a repeat after support.|Бастапқы оқу сынамасы: pH 7,46; PaCO₂ 32; HCO₃⁻ 22 ммоль/л; PaO₂ 58 мм сын. бағ. Бұл көмектен кейінгі емес, бастапқы сынама."
+    },
+    {
+      "file": "virtual-encounter-data.js",
+      "ph": 7.24,
+      "pco2": 68,
+      "hco3": 28,
+      "calculated": 7.23752786391632,
+      "delta": 0.002472136083680354,
+      "context": "Исходная проба: PaCO₂ 68 мм рт. ст., HCO₃⁻ 28 ммоль/л, pH≈7,24. Установлена задержка CO₂; это исходная проба, а не измерение после помощи.|Initial sample: PaCO₂ 68 mmHg, HCO₃⁻ 28 mmol/L, pH≈7.24. CO₂ retention is present; these are "
+    },
+    {
+      "file": "virtual-encounter-data.js",
+      "ph": 7.24,
+      "pco2": 68,
+      "hco3": 28,
+      "calculated": 7.23752786391632,
+      "delta": 0.002472136083680354,
+      "context": "моль/л, pH≈7,24. Установлена задержка CO₂; это исходная проба, а не измерение после помощи.|Initial sample: PaCO₂ 68 mmHg, HCO₃⁻ 28 mmol/L, pH≈7.24. CO₂ retention is present; these are baseline results, not post-support measurements.|Бастапқы сынама: PaCO₂ 68 мм сын. бағ., HCO₃⁻ 28 ммоль/л, pH≈7,24. CO₂ іркілуі бар;"
+    },
+    {
+      "file": "virtual-encounter-data.js",
+      "ph": 7.24,
+      "pco2": 68,
+      "hco3": 28,
+      "calculated": 7.23752786391632,
+      "delta": 0.002472136083680354,
+      "context": " retention is present; these are baseline results, not post-support measurements.|Бастапқы сынама: PaCO₂ 68 мм сын. бағ., HCO₃⁻ 28 ммоль/л, pH≈7,24. CO₂ іркілуі бар; бұл көмектен кейінгі емес, бастапқы нәтиже."
+    }
+  ]
+}

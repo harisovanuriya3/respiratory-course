@@ -1,0 +1,544 @@
+[
+  {
+    "id": "R79-01",
+    "module": 24,
+    "location": "coreAssessmentBank[24][3]",
+    "before": {
+      "q": [
+        "Какой показатель необходим для оценки воздушной ловушки?",
+        "Which measurement helps assess air trapping?",
+        "Ауа тұтылуын бағалауға қандай көрсеткіш қажет?"
+      ],
+      "options": [
+        [
+          "RV/TLC",
+          "DLCO",
+          "DLCO"
+        ],
+        [
+          "Только FEV₁/FVC",
+          "FEV₁/FVC only",
+          "Тек FEV₁/FVC"
+        ],
+        [
+          "Только SpO₂",
+          "SpO₂ only",
+          "Тек SpO₂"
+        ],
+        [
+          "Только частота дыхания",
+          "Breathing frequency only",
+          "Тек тыныс жиілігі"
+        ]
+      ],
+      "answer": 0,
+      "explain": [
+        "Повышение доли остаточного объёма RV/TLC поддерживает наличие воздушной ловушки.",
+        "An increased RV/TLC fraction supports air trapping.",
+        "RV/TLC үлесінің жоғарылауы ауа тұтылуын көрсетеді."
+      ]
+    },
+    "after": {
+      "q": [
+        "Какой показатель необходим для оценки воздушной ловушки?",
+        "Which measurement helps assess air trapping?",
+        "Ауа тұтылуын бағалауға қандай көрсеткіш қажет?"
+      ],
+      "options": [
+        [
+          "RV/TLC",
+          "RV/TLC",
+          "RV/TLC"
+        ],
+        [
+          "Только FEV₁/FVC",
+          "FEV₁/FVC only",
+          "Тек FEV₁/FVC"
+        ],
+        [
+          "Только SpO₂",
+          "SpO₂ only",
+          "Тек SpO₂"
+        ],
+        [
+          "Только частота дыхания",
+          "Breathing frequency only",
+          "Тек тыныс жиілігі"
+        ]
+      ],
+      "answer": 0,
+      "explain": [
+        "Повышение RV/TLC выше верхней границы нормы (ULN) может поддерживать наличие воздушной ловушки. DLCO оценивает перенос CO через альвеолярно-капиллярную систему и не заменяет измерение лёгочных объёмов. Учитывайте качество измерения и клинический контекст.",
+        "RV/TLC above the upper limit of normal (ULN) can support air trapping. DLCO assesses CO transfer across the alveolar–capillary system and does not replace lung-volume measurement. Consider measurement quality and clinical context.",
+        "RV/TLC қалыптың жоғарғы шегінен (ULN) жоғары болса, ауа тұтылуын көрсетуі мүмкін. DLCO альвеола–қылтамыр жүйесіндегі CO тасымалын бағалайды және өкпе көлемдерін өлшеуді алмастырмайды. Өлшеу сапасы мен клиникалық жағдайды ескеріңіз."
+      ]
+    },
+    "source": "https://doi.org/10.1183/13993003.01499-2021",
+    "decision": "Correct localized keyed option: RV/TLC retained on RU, restored on EN/KZ; distinguish ULN and CO transfer."
+  },
+  {
+    "id": "R79-02",
+    "module": 2,
+    "path": "public/module-two.js",
+    "before": "By Fick’s principle, flux is inversely proportional to diffusion-barrier thickness.",
+    "after": "By Fick’s law of diffusion, flux is inversely proportional to diffusion-barrier thickness.",
+    "source": "https://doi.org/10.1152/advan.00044.2025"
+  },
+  {
+    "id": "R79-02",
+    "module": 2,
+    "path": "public/course-assessment-core.js",
+    "item": 2,
+    "before": "By Fick’s principle, flux is inversely proportional to diffusion-barrier thickness.",
+    "after": "By Fick’s law of diffusion, flux is inversely proportional to diffusion-barrier thickness.",
+    "source": "https://doi.org/10.1152/advan.00044.2025"
+  },
+  {
+    "id": "R79-03",
+    "module": 12,
+    "path": "public/module-twelve.js",
+    "before": "Рекрутирование и дистензия уменьшают рост сопротивления при увеличении потока.",
+    "after": "Рекрутирование и расширение лёгочных сосудов обычно уменьшают PVR при нагрузке и ограничивают рост давления при увеличении кровотока. При этом абсолютное давление в лёгочной артерии может повышаться; PVR не следует отождествлять с давлением.",
+    "source": "https://doi.org/10.1152/ajplung.00098.2019"
+  },
+  {
+    "id": "R79-03",
+    "module": 12,
+    "path": "public/module-twelve.js",
+    "before": "Recruitment and distension limit the rise in resistance as flow increases.",
+    "after": "Recruitment and distension usually lower PVR during exercise and limit the pressure rise as flow increases. Pulmonary artery pressure can still rise; pressure and vascular resistance are distinct.",
+    "source": "https://doi.org/10.1152/ajplung.00098.2019"
+  },
+  {
+    "id": "R79-03",
+    "module": 12,
+    "path": "public/module-twelve.js",
+    "before": "Рекрутмент пен кеңею ағын артқанда кедергінің өсуін шектейді.",
+    "after": "Рекрутмент пен өкпе тамырларының кеңеюі жүктемеде әдетте PVR-ды азайтып, қан ағымы артқанда қысымның өсуін шектейді. Өкпе артериясындағы қысым бәрібір өсуі мүмкін; қысым мен тамырлық кедергі бір көрсеткіш емес.",
+    "source": "https://doi.org/10.1152/ajplung.00098.2019"
+  },
+  {
+    "id": "R79-03",
+    "module": 12,
+    "path": "public/course-assessment-core.js",
+    "item": 1,
+    "before": [
+      "Рекрутирование и дистензия уменьшают рост сопротивления при увеличении потока.",
+      "Recruitment and distension limit the rise in resistance as flow increases.",
+      "Рекрутмент пен кеңею ағын артқанда кедергінің өсуін шектейді."
+    ],
+    "after": [
+      "Рекрутирование и расширение лёгочных сосудов обычно уменьшают PVR при нагрузке и ограничивают рост давления при увеличении кровотока. При этом абсолютное давление в лёгочной артерии может повышаться; PVR не следует отождествлять с давлением.",
+      "Recruitment and distension usually lower PVR during exercise and limit the pressure rise as flow increases. Pulmonary artery pressure can still rise; pressure and vascular resistance are distinct.",
+      "Рекрутмент пен өкпе тамырларының кеңеюі жүктемеде әдетте PVR-ды азайтып, қан ағымы артқанда қысымның өсуін шектейді. Өкпе артериясындағы қысым бәрібір өсуі мүмкін; қысым мен тамырлық кедергі бір көрсеткіш емес."
+    ],
+    "source": "https://doi.org/10.1152/ajplung.00098.2019"
+  },
+  {
+    "id": "R79-04",
+    "module": 19,
+    "path": "public/module-nineteen.js",
+    "before": "Снижение вдыхаемого PO₂ активирует каротидные тельца; респираторный алкалоз частично противодействует ответу.",
+    "after": "Снижение вдыхаемого PO₂ на высоте уменьшает альвеолярное, затем артериальное PO₂. Каротидные тельца воспринимают снижение PaO₂, а не состав наружного воздуха напрямую. Возникающий дыхательный алкалоз частично сдерживает гипоксический вентиляционный ответ.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/1374973/"
+  },
+  {
+    "id": "R79-04",
+    "module": 19,
+    "path": "public/module-nineteen.js",
+    "before": "Lower inspired PO₂ activates carotid bodies; respiratory alkalosis partially opposes the response.",
+    "after": "Lower inspired PO₂ at altitude reduces alveolar and then arterial PO₂. Carotid bodies sense the fall in PaO₂, not ambient inspired gas directly. The resulting respiratory alkalosis partially restrains the hypoxic ventilatory response.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/1374973/"
+  },
+  {
+    "id": "R79-04",
+    "module": 19,
+    "path": "public/module-nineteen.js",
+    "before": "Кіретін PO₂ төмендеуі каротид денешіктерін белсендіреді; тыныстық алкалоз жауапты ішінара тежейді.",
+    "after": "Биіктікте деммен кіретін PO₂ төмендегенде альвеолалық, кейін артериялық PO₂ азаяды. Каротид денешіктері сыртқы ауаны тікелей емес, PaO₂ төмендеуін сезеді. Тыныстық алкалоз гипоксиялық вентиляциялық жауапты ішінара тежейді.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/1374973/"
+  },
+  {
+    "id": "R79-04",
+    "module": 19,
+    "path": "public/course-assessment-core.js",
+    "item": 4,
+    "before": [
+      "Снижение вдыхаемого PO₂ активирует каротидные тельца; респираторный алкалоз частично противодействует ответу.",
+      "Lower inspired PO₂ activates carotid bodies; respiratory alkalosis partially opposes the response.",
+      "Кіретін PO₂ төмендеуі каротид денешіктерін белсендіреді; тыныстық алкалоз жауапты ішінара тежейді."
+    ],
+    "after": [
+      "Снижение вдыхаемого PO₂ на высоте уменьшает альвеолярное, затем артериальное PO₂. Каротидные тельца воспринимают снижение PaO₂, а не состав наружного воздуха напрямую. Возникающий дыхательный алкалоз частично сдерживает гипоксический вентиляционный ответ.",
+      "Lower inspired PO₂ at altitude reduces alveolar and then arterial PO₂. Carotid bodies sense the fall in PaO₂, not ambient inspired gas directly. The resulting respiratory alkalosis partially restrains the hypoxic ventilatory response.",
+      "Биіктікте деммен кіретін PO₂ төмендегенде альвеолалық, кейін артериялық PO₂ азаяды. Каротид денешіктері сыртқы ауаны тікелей емес, PaO₂ төмендеуін сезеді. Тыныстық алкалоз гипоксиялық вентиляциялық жауапты ішінара тежейді."
+    ],
+    "source": "https://pubmed.ncbi.nlm.nih.gov/1374973/"
+  },
+  {
+    "id": "R79-01",
+    "module": 24,
+    "path": "public/module-twenty-four.js",
+    "before": "Какой показатель необходим для оценки воздушной ловушки?",
+    "after": "Какой показатель помогает оценить воздушную ловушку?",
+    "source": "https://doi.org/10.1183/13993003.01499-2021"
+  },
+  {
+    "id": "R79-01",
+    "module": 24,
+    "path": "public/module-twenty-four.js",
+    "before": "Ауа тұтылуын бағалауға қандай көрсеткіш қажет?",
+    "after": "Ауа тұтылуын бағалауға қай көрсеткіш көмектеседі?",
+    "source": "https://doi.org/10.1183/13993003.01499-2021"
+  },
+  {
+    "id": "R79-01",
+    "module": 24,
+    "path": "public/module-twenty-four.js",
+    "before": "Повышение доли остаточного объёма RV/TLC поддерживает наличие воздушной ловушки.",
+    "after": "Повышение RV/TLC выше верхней границы нормы (ULN) может поддерживать наличие воздушной ловушки. DLCO оценивает перенос CO через альвеолярно-капиллярную систему и не заменяет измерение лёгочных объёмов. Учитывайте качество измерения и клинический контекст.",
+    "source": "https://doi.org/10.1183/13993003.01499-2021"
+  },
+  {
+    "id": "R79-01",
+    "module": 24,
+    "path": "public/module-twenty-four.js",
+    "before": "An increased RV/TLC fraction supports air trapping.",
+    "after": "RV/TLC above the upper limit of normal (ULN) can support air trapping. DLCO assesses CO transfer across the alveolar–capillary system and does not replace lung-volume measurement. Consider measurement quality and clinical context.",
+    "source": "https://doi.org/10.1183/13993003.01499-2021"
+  },
+  {
+    "id": "R79-01",
+    "module": 24,
+    "path": "public/module-twenty-four.js",
+    "before": "RV/TLC үлесінің жоғарылауы ауа тұтылуын көрсетеді.",
+    "after": "RV/TLC қалыптың жоғарғы шегінен (ULN) жоғары болса, ауа тұтылуын көрсетуі мүмкін. DLCO альвеола–қылтамыр жүйесіндегі CO тасымалын бағалайды және өкпе көлемдерін өлшеуді алмастырмайды. Өлшеу сапасы мен клиникалық жағдайды ескеріңіз.",
+    "source": "https://doi.org/10.1183/13993003.01499-2021"
+  },
+  {
+    "id": "R79-02",
+    "module": 2,
+    "path": "public/module-two.js",
+    "before": "partial-pressure gradient (Fick’s principle)",
+    "after": "partial-pressure gradient (Fick’s law of diffusion)",
+    "source": "https://doi.org/10.1152/advan.00044.2025"
+  },
+  {
+    "id": "R79-02",
+    "module": 2,
+    "path": "public/module-two.js",
+    "before": "согласно принципу Фика",
+    "after": "согласно закону диффузии Фика",
+    "source": "https://doi.org/10.1152/advan.00044.2025"
+  },
+  {
+    "id": "R79-02",
+    "module": 2,
+    "path": "public/module-two.js",
+    "before": "by Fick’s principle",
+    "after": "by Fick’s law of diffusion",
+    "source": "https://doi.org/10.1152/advan.00044.2025"
+  },
+  {
+    "id": "R79-02",
+    "module": 2,
+    "path": "public/module-two.js",
+    "before": "Фик қағидасына сай диффузия",
+    "after": "Фиктің диффузия заңына сай диффузия",
+    "source": "https://doi.org/10.1152/advan.00044.2025"
+  },
+  {
+    "id": "R79-02",
+    "module": [
+      2,
+      9,
+      11
+    ],
+    "path": "public/theory-question-bank-r66.js",
+    "before": "толщиной барьера (принцип Фика)",
+    "after": "толщиной барьера (закон диффузии Фика)",
+    "source": "https://doi.org/10.1152/advan.00044.2025"
+  },
+  {
+    "id": "R79-02",
+    "module": [
+      2,
+      9,
+      11
+    ],
+    "path": "public/theory-question-bank-r66.js",
+    "before": "barrier thickness (Fick principle)",
+    "after": "barrier thickness (Fick’s law of diffusion)",
+    "source": "https://doi.org/10.1152/advan.00044.2025"
+  },
+  {
+    "id": "R79-05",
+    "module": 24,
+    "path": "public/module-twenty-four.js",
+    "before": "Сопоставьте показатели с индивидуальными LLN, оцените качество спирометрии и объясните",
+    "after": "Оцените качество спирометрии; сравните FEV₁/FVC и DLCO с LLN, RV/TLC с ULN. Объясните",
+    "source": "https://doi.org/10.1183/13993003.01499-2021"
+  },
+  {
+    "id": "R79-05",
+    "module": 24,
+    "path": "public/module-twenty-four.js",
+    "before": "Compare with individual LLNs and quality; explain why",
+    "after": "Check maneuver quality and suitable reference limits: compare FEV₁/FVC and DLCO with LLN, and RV/TLC with ULN. Explain why",
+    "source": "https://doi.org/10.1183/13993003.01499-2021"
+  },
+  {
+    "id": "R79-05",
+    "module": 24,
+    "path": "public/module-twenty-four.js",
+    "before": "Жеке LLN және сынақ сапасымен салыстырып,",
+    "after": "Алдымен сынақ сапасын бағалаңыз: FEV₁/FVC мен DLCO-ны LLN-мен, RV/TLC-ны ULN-мен салыстырыңыз;",
+    "source": "https://doi.org/10.1183/13993003.01499-2021"
+  },
+  {
+    "id": "R79-06",
+    "module": 16,
+    "path": "public/exam-cases-v91.js",
+    "before": "pH=7,25",
+    "after": "pH=7,29",
+    "source": "https://openstax.org/books/chemistry-2e/pages/14-6-buffers",
+    "reason": "Numerical consistency with pH=6.1+log10(HCO3/(0.03*PaCO2)) at 37 C; fictional teaching data, not real patient records."
+  },
+  {
+    "id": "R79-06",
+    "module": 16,
+    "path": "public/exam-cases-v91.js",
+    "before": "pH=7.25",
+    "after": "pH=7.29",
+    "source": "https://openstax.org/books/chemistry-2e/pages/14-6-buffers",
+    "reason": "Numerical consistency with pH=6.1+log10(HCO3/(0.03*PaCO2)) at 37 C; fictional teaching data, not real patient records."
+  },
+  {
+    "id": "R79-06",
+    "module": 16,
+    "path": "public/exam-cases-v91.js",
+    "before": "pH=7,25",
+    "after": "pH=7,29",
+    "source": "https://openstax.org/books/chemistry-2e/pages/14-6-buffers",
+    "reason": "Numerical consistency with pH=6.1+log10(HCO3/(0.03*PaCO2)) at 37 C; fictional teaching data, not real patient records."
+  },
+  {
+    "id": "R79-06",
+    "module": 16,
+    "path": "public/deep-clinical-lessons.js",
+    "before": "pH = 7,25",
+    "after": "pH = 7,29",
+    "source": "https://openstax.org/books/chemistry-2e/pages/14-6-buffers",
+    "reason": "Numerical consistency with pH=6.1+log10(HCO3/(0.03*PaCO2)) at 37 C; fictional teaching data, not real patient records."
+  },
+  {
+    "id": "R79-06",
+    "module": 16,
+    "path": "public/deep-clinical-lessons.js",
+    "before": "pH = 7.25",
+    "after": "pH = 7.29",
+    "source": "https://openstax.org/books/chemistry-2e/pages/14-6-buffers",
+    "reason": "Numerical consistency with pH=6.1+log10(HCO3/(0.03*PaCO2)) at 37 C; fictional teaching data, not real patient records."
+  },
+  {
+    "id": "R79-06",
+    "module": 16,
+    "path": "public/deep-clinical-lessons.js",
+    "before": "pH = 7,25",
+    "after": "pH = 7,29",
+    "source": "https://openstax.org/books/chemistry-2e/pages/14-6-buffers",
+    "reason": "Numerical consistency with pH=6.1+log10(HCO3/(0.03*PaCO2)) at 37 C; fictional teaching data, not real patient records."
+  },
+  {
+    "id": "R79-06",
+    "module": 16,
+    "path": "public/academic-v56.js",
+    "before": "pH = 7,25",
+    "after": "pH = 7,29",
+    "source": "https://openstax.org/books/chemistry-2e/pages/14-6-buffers",
+    "reason": "Numerical consistency with pH=6.1+log10(HCO3/(0.03*PaCO2)) at 37 C; fictional teaching data, not real patient records."
+  },
+  {
+    "id": "R79-06",
+    "module": 16,
+    "path": "public/academic-v56.js",
+    "before": "pH = 7.25",
+    "after": "pH = 7.29",
+    "source": "https://openstax.org/books/chemistry-2e/pages/14-6-buffers",
+    "reason": "Numerical consistency with pH=6.1+log10(HCO3/(0.03*PaCO2)) at 37 C; fictional teaching data, not real patient records."
+  },
+  {
+    "id": "R79-06",
+    "module": 16,
+    "path": "public/academic-v56.js",
+    "before": "pH = 7,25",
+    "after": "pH = 7,29",
+    "source": "https://openstax.org/books/chemistry-2e/pages/14-6-buffers",
+    "reason": "Numerical consistency with pH=6.1+log10(HCO3/(0.03*PaCO2)) at 37 C; fictional teaching data, not real patient records."
+  },
+  {
+    "id": "R79-06",
+    "module": 19,
+    "path": "public/lecture-chemoreceptor-cases.js",
+    "before": "pH 7,25",
+    "after": "pH 7,31",
+    "source": "https://openstax.org/books/chemistry-2e/pages/14-6-buffers",
+    "reason": "Numerical consistency with pH=6.1+log10(HCO3/(0.03*PaCO2)) at 37 C; fictional teaching data, not real patient records."
+  },
+  {
+    "id": "R79-06",
+    "module": 19,
+    "path": "public/lecture-chemoreceptor-cases.js",
+    "before": "pH 7.25",
+    "after": "pH 7.31",
+    "source": "https://openstax.org/books/chemistry-2e/pages/14-6-buffers",
+    "reason": "Numerical consistency with pH=6.1+log10(HCO3/(0.03*PaCO2)) at 37 C; fictional teaching data, not real patient records."
+  },
+  {
+    "id": "R79-06",
+    "module": 19,
+    "path": "public/lecture-chemoreceptor-cases.js",
+    "before": "pH 7,25",
+    "after": "pH 7,31",
+    "source": "https://openstax.org/books/chemistry-2e/pages/14-6-buffers",
+    "reason": "Numerical consistency with pH=6.1+log10(HCO3/(0.03*PaCO2)) at 37 C; fictional teaching data, not real patient records."
+  },
+  {
+    "id": "R79-06",
+    "module": 16,
+    "path": "public/academic-v67.js",
+    "before": "pH 7,25",
+    "after": "pH 7,10",
+    "source": "https://openstax.org/books/chemistry-2e/pages/14-6-buffers",
+    "reason": "Numerical consistency with pH=6.1+log10(HCO3/(0.03*PaCO2)) at 37 C; fictional teaching data, not real patient records."
+  },
+  {
+    "id": "R79-06",
+    "module": 16,
+    "path": "public/academic-v67.js",
+    "before": "pH 7.25",
+    "after": "pH 7.10",
+    "source": "https://openstax.org/books/chemistry-2e/pages/14-6-buffers",
+    "reason": "Numerical consistency with pH=6.1+log10(HCO3/(0.03*PaCO2)) at 37 C; fictional teaching data, not real patient records."
+  },
+  {
+    "id": "R79-06",
+    "module": 16,
+    "path": "public/academic-v67.js",
+    "before": "pH 7,25",
+    "after": "pH 7,10",
+    "source": "https://openstax.org/books/chemistry-2e/pages/14-6-buffers",
+    "reason": "Numerical consistency with pH=6.1+log10(HCO3/(0.03*PaCO2)) at 37 C; fictional teaching data, not real patient records."
+  },
+  {
+    "id": "R79-06",
+    "module": 16,
+    "path": "public/academic-v58.js",
+    "before": "pH 7,25",
+    "after": "pH 7,32",
+    "source": "https://openstax.org/books/chemistry-2e/pages/14-6-buffers",
+    "reason": "Numerical consistency with pH=6.1+log10(HCO3/(0.03*PaCO2)) at 37 C; fictional teaching data, not real patient records."
+  },
+  {
+    "id": "R79-06",
+    "module": 16,
+    "path": "public/academic-v58.js",
+    "before": "pH 7.25",
+    "after": "pH 7.32",
+    "source": "https://openstax.org/books/chemistry-2e/pages/14-6-buffers",
+    "reason": "Numerical consistency with pH=6.1+log10(HCO3/(0.03*PaCO2)) at 37 C; fictional teaching data, not real patient records."
+  },
+  {
+    "id": "R79-06",
+    "module": 16,
+    "path": "public/academic-v58.js",
+    "before": "pH 7,25",
+    "after": "pH 7,32",
+    "source": "https://openstax.org/books/chemistry-2e/pages/14-6-buffers",
+    "reason": "Numerical consistency with pH=6.1+log10(HCO3/(0.03*PaCO2)) at 37 C; fictional teaching data, not real patient records."
+  },
+  {
+    "id": "R79-02",
+    "module": 9,
+    "path": "public/theory-question-bank-r66.js",
+    "before": "бөгет қалыңдығы артқанда азаяды (Фик қағидасы)",
+    "after": "бөгет қалыңдығы артқанда азаяды (Фиктің диффузия заңы)",
+    "source": "https://doi.org/10.1152/advan.00044.2025"
+  },
+  {
+    "id": "R79-04",
+    "module": 19,
+    "path": "public/module-nineteen.js",
+    "before": "Высота: падение вдыхаемого PO₂ стимулирует каротидные тельца, усиливает вентиляцию и снижает PaCO₂.",
+    "after": "Высота: падение вдыхаемого PO₂ снижает альвеолярное, затем артериальное PO₂. Снижение PaO₂ воспринимают каротидные тельца; вентиляция усиливается, PaCO₂ снижается.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/1374973/"
+  },
+  {
+    "id": "R79-04",
+    "module": 19,
+    "path": "public/module-nineteen.js",
+    "before": "Altitude lowers inspired PO₂, stimulating carotid bodies, increasing ventilation and lowering PaCO₂.",
+    "after": "Altitude lowers inspired, then alveolar and arterial PO₂. Carotid bodies sense the fall in PaO₂; ventilation increases and PaCO₂ falls.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/1374973/"
+  },
+  {
+    "id": "R79-04",
+    "module": 19,
+    "path": "public/module-nineteen.js",
+    "before": "Биіктікте деммен кіретін PO₂ азайып, каротид денешіктері белсенеді, желдету артып PaCO₂ төмендейді.",
+    "after": "Биіктікте деммен кіретін, одан кейін альвеолалық және артериялық PO₂ төмендейді. Каротид денешіктері PaO₂ төмендеуін сезеді; вентиляция күшейіп, PaCO₂ азаяды.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/1374973/"
+  },
+  {
+    "id": "R79-01",
+    "module": 24,
+    "path": "public/course-assessment-core.js",
+    "item": 3,
+    "field": "reference",
+    "before": null,
+    "after": {
+      "title": "Stanojevic et al. (2022): ERS/ATS interpretive strategies — lung volumes and gas transfer",
+      "url": "https://doi.org/10.1183/13993003.01499-2021"
+    },
+    "source": "https://doi.org/10.1183/13993003.01499-2021"
+  },
+  {
+    "id": "R79-02",
+    "module": 2,
+    "path": "public/course-assessment-core.js",
+    "item": 2,
+    "field": "reference",
+    "before": null,
+    "after": {
+      "title": "A Fick tool: connecting Fick’s law and principle in teaching pulmonary gas exchange (2025)",
+      "url": "https://doi.org/10.1152/advan.00044.2025"
+    },
+    "source": "https://doi.org/10.1152/advan.00044.2025"
+  },
+  {
+    "id": "R79-03",
+    "module": 12,
+    "path": "public/course-assessment-core.js",
+    "item": 1,
+    "field": "reference",
+    "before": null,
+    "after": {
+      "title": "Langleben et al. (2019): pulmonary capillary recruitment during exercise",
+      "url": "https://doi.org/10.1152/ajplung.00098.2019"
+    },
+    "source": "https://doi.org/10.1152/ajplung.00098.2019"
+  },
+  {
+    "id": "R79-04",
+    "module": 19,
+    "path": "public/course-assessment-core.js",
+    "item": 4,
+    "field": "reference",
+    "before": null,
+    "after": {
+      "title": "González et al. (1992): oxygen and acid chemoreception in the carotid body",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1374973/"
+    },
+    "source": "https://pubmed.ncbi.nlm.nih.gov/1374973/"
+  }
+]

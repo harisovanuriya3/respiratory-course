@@ -182,9 +182,9 @@ export const caseBasedItems = [
   {
     "module": 16,
     "q": [
-      "pH=7,25, HCO₃⁻=12 ммоль/л, PaCO₂=26 мм рт. ст. Как оценить дыхательную компенсацию метаболического ацидоза по формуле Уинтера?",
-      "pH=7.25, HCO₃⁻=12 mmol/L, PaCO₂=26 mmHg. Assess respiratory compensation of metabolic acidosis using Winter’s formula.",
-      "pH=7,25, HCO₃⁻=12 ммоль/л, PaCO₂=26 мм сын.бағ. Уинтер формуласы бойынша метаболикалық ацидоздың тыныстық компенсациясын бағалаңыз."
+      "pH=7,29, HCO₃⁻=12 ммоль/л, PaCO₂=26 мм рт. ст. Как оценить дыхательную компенсацию метаболического ацидоза по формуле Уинтера?",
+      "pH=7.29, HCO₃⁻=12 mmol/L, PaCO₂=26 mmHg. Assess respiratory compensation of metabolic acidosis using Winter’s formula.",
+      "pH=7,29, HCO₃⁻=12 ммоль/л, PaCO₂=26 мм сын.бағ. Уинтер формуласы бойынша метаболикалық ацидоздың тыныстық компенсациясын бағалаңыз."
     ],
     "options": [
       [

@@ -1,0 +1,430 @@
+{
+  "method": "Semantic review of EN concept prompt/key/explanation for the listed source banks; mathematical and translated-constant checks; not a blind external review or full native-language proofreading.",
+  "rows": [
+    {
+      "module": 1,
+      "title": [
+        "Введение в физиологию дыхания",
+        "Introduction to respiratory physiology",
+        "Тыныс алу физиологиясына кіріспе"
+      ],
+      "reviewed_base_concept_items": 20,
+      "reviewed_pretest_items": 5,
+      "reviewed_theory_trainer_items": 3,
+      "reviewed_reasoning_exam_items": 1,
+      "main_tests": 20,
+      "main_cases": 20,
+      "additional_tests": 2,
+      "additional_cases": 0,
+      "status": "Concept-key review completed; full prose and native-language review remain open."
+    },
+    {
+      "module": 2,
+      "title": [
+        "Функциональная организация дыхательной системы",
+        "Functional organization of the respiratory system",
+        "Тыныс алу жүйесінің қызметтік ұйымдасуы"
+      ],
+      "reviewed_base_concept_items": 12,
+      "reviewed_pretest_items": 0,
+      "reviewed_theory_trainer_items": 3,
+      "reviewed_reasoning_exam_items": 1,
+      "main_tests": 20,
+      "main_cases": 20,
+      "additional_tests": 4,
+      "additional_cases": 4,
+      "status": "Concept-key review completed; full prose and native-language review remain open."
+    },
+    {
+      "module": 3,
+      "title": [
+        "Дыхательные мышцы, грудная клетка и плевра",
+        "Respiratory muscles, thorax and pleura",
+        "Тыныс бұлшықеттері, кеуде қуысы және плевра"
+      ],
+      "reviewed_base_concept_items": 12,
+      "reviewed_pretest_items": 0,
+      "reviewed_theory_trainer_items": 3,
+      "reviewed_reasoning_exam_items": 1,
+      "main_tests": 20,
+      "main_cases": 20,
+      "additional_tests": 4,
+      "additional_cases": 4,
+      "status": "Concept-key review completed; full prose and native-language review remain open."
+    },
+    {
+      "module": 4,
+      "title": [
+        "Механика вдоха и выдоха",
+        "Mechanics of inspiration and expiration",
+        "Дем алу және дем шығару механикасы"
+      ],
+      "reviewed_base_concept_items": 6,
+      "reviewed_pretest_items": 0,
+      "reviewed_theory_trainer_items": 3,
+      "reviewed_reasoning_exam_items": 1,
+      "main_tests": 20,
+      "main_cases": 20,
+      "additional_tests": 4,
+      "additional_cases": 4,
+      "status": "Concept-key review completed; full prose and native-language review remain open."
+    },
+    {
+      "module": 5,
+      "title": [
+        "Эластические свойства лёгких и сурфактант",
+        "Elastic properties of the lungs and surfactant",
+        "Өкпенің серпімді қасиеттері және сурфактант"
+      ],
+      "reviewed_base_concept_items": 5,
+      "reviewed_pretest_items": 0,
+      "reviewed_theory_trainer_items": 3,
+      "reviewed_reasoning_exam_items": 1,
+      "main_tests": 20,
+      "main_cases": 20,
+      "additional_tests": 4,
+      "additional_cases": 4,
+      "status": "Concept-key review completed; full prose and native-language review remain open."
+    },
+    {
+      "module": 6,
+      "title": [
+        "Сопротивление дыхательных путей и работа дыхания",
+        "Airway resistance and work of breathing",
+        "Тыныс жолдарының кедергісі және тыныс жұмысы"
+      ],
+      "reviewed_base_concept_items": 5,
+      "reviewed_pretest_items": 0,
+      "reviewed_theory_trainer_items": 3,
+      "reviewed_reasoning_exam_items": 1,
+      "main_tests": 20,
+      "main_cases": 20,
+      "additional_tests": 4,
+      "additional_cases": 4,
+      "status": "Concept-key review completed; full prose and native-language review remain open."
+    },
+    {
+      "module": 7,
+      "title": [
+        "Лёгочные объёмы и ёмкости",
+        "Lung volumes and capacities",
+        "Өкпе көлемдері мен сыйымдылықтары"
+      ],
+      "reviewed_base_concept_items": 5,
+      "reviewed_pretest_items": 0,
+      "reviewed_theory_trainer_items": 3,
+      "reviewed_reasoning_exam_items": 1,
+      "main_tests": 20,
+      "main_cases": 20,
+      "additional_tests": 4,
+      "additional_cases": 4,
+      "status": "Concept-key review completed; full prose and native-language review remain open."
+    },
+    {
+      "module": 8,
+      "title": [
+        "Лёгочная и альвеолярная вентиляция",
+        "Pulmonary and alveolar ventilation",
+        "Өкпелік және альвеолалық вентиляция"
+      ],
+      "reviewed_base_concept_items": 5,
+      "reviewed_pretest_items": 0,
+      "reviewed_theory_trainer_items": 3,
+      "reviewed_reasoning_exam_items": 1,
+      "main_tests": 20,
+      "main_cases": 20,
+      "additional_tests": 4,
+      "additional_cases": 4,
+      "status": "Concept-key review completed; full prose and native-language review remain open."
+    },
+    {
+      "module": 9,
+      "title": [
+        "Диффузия газов: физические закономерности",
+        "Gas diffusion: physical principles",
+        "Газдар диффузиясы: физикалық заңдылықтар"
+      ],
+      "reviewed_base_concept_items": 4,
+      "reviewed_pretest_items": 0,
+      "reviewed_theory_trainer_items": 3,
+      "reviewed_reasoning_exam_items": 1,
+      "main_tests": 20,
+      "main_cases": 20,
+      "additional_tests": 4,
+      "additional_cases": 4,
+      "status": "Concept-key review completed; full prose and native-language review remain open."
+    },
+    {
+      "module": 10,
+      "title": [
+        "Газовый состав воздуха и парциальные давления",
+        "Air composition and partial pressures",
+        "Ауаның газдық құрамы және парциалдық қысымдар"
+      ],
+      "reviewed_base_concept_items": 8,
+      "reviewed_pretest_items": 0,
+      "reviewed_theory_trainer_items": 3,
+      "reviewed_reasoning_exam_items": 1,
+      "main_tests": 20,
+      "main_cases": 20,
+      "additional_tests": 4,
+      "additional_cases": 4,
+      "status": "Concept-key review completed; full prose and native-language review remain open."
+    },
+    {
+      "module": 11,
+      "title": [
+        "Диффузия газов через аэрогематический барьер",
+        "Gas diffusion across the blood–air barrier",
+        "Ауа-қан тосқауылы арқылы газдар диффузиясы"
+      ],
+      "reviewed_base_concept_items": 5,
+      "reviewed_pretest_items": 0,
+      "reviewed_theory_trainer_items": 3,
+      "reviewed_reasoning_exam_items": 1,
+      "main_tests": 20,
+      "main_cases": 20,
+      "additional_tests": 3,
+      "additional_cases": 3,
+      "status": "Concept-key review completed; full prose and native-language review remain open."
+    },
+    {
+      "module": 12,
+      "title": [
+        "Лёгочное кровообращение",
+        "Pulmonary circulation",
+        "Өкпелік қанайналым"
+      ],
+      "reviewed_base_concept_items": 6,
+      "reviewed_pretest_items": 0,
+      "reviewed_theory_trainer_items": 3,
+      "reviewed_reasoning_exam_items": 1,
+      "main_tests": 20,
+      "main_cases": 20,
+      "additional_tests": 3,
+      "additional_cases": 3,
+      "status": "Concept-key review completed; full prose and native-language review remain open."
+    },
+    {
+      "module": 13,
+      "title": [
+        "Соотношение вентиляции и перфузии",
+        "Ventilation–perfusion relationships",
+        "Вентиляция мен перфузияның арақатынасы"
+      ],
+      "reviewed_base_concept_items": 8,
+      "reviewed_pretest_items": 0,
+      "reviewed_theory_trainer_items": 3,
+      "reviewed_reasoning_exam_items": 1,
+      "main_tests": 20,
+      "main_cases": 20,
+      "additional_tests": 3,
+      "additional_cases": 3,
+      "status": "Concept-key review completed; full prose and native-language review remain open."
+    },
+    {
+      "module": 14,
+      "title": [
+        "Транспорт кислорода кровью",
+        "Oxygen transport in blood",
+        "Оттегінің қанмен тасымалдануы"
+      ],
+      "reviewed_base_concept_items": 10,
+      "reviewed_pretest_items": 0,
+      "reviewed_theory_trainer_items": 3,
+      "reviewed_reasoning_exam_items": 1,
+      "main_tests": 20,
+      "main_cases": 20,
+      "additional_tests": 3,
+      "additional_cases": 3,
+      "status": "Concept-key review completed; full prose and native-language review remain open."
+    },
+    {
+      "module": 15,
+      "title": [
+        "Транспорт углекислого газа кровью",
+        "Carbon dioxide transport in blood",
+        "Көмірқышқыл газының қанмен тасымалдануы"
+      ],
+      "reviewed_base_concept_items": 8,
+      "reviewed_pretest_items": 0,
+      "reviewed_theory_trainer_items": 3,
+      "reviewed_reasoning_exam_items": 1,
+      "main_tests": 20,
+      "main_cases": 20,
+      "additional_tests": 3,
+      "additional_cases": 3,
+      "status": "Concept-key review completed; full prose and native-language review remain open."
+    },
+    {
+      "module": 16,
+      "title": [
+        "Кислотно-основное состояние и дыхание",
+        "Acid–base balance and breathing",
+        "Қышқыл-негіздік тепе-теңдік және тыныс алу"
+      ],
+      "reviewed_base_concept_items": 10,
+      "reviewed_pretest_items": 0,
+      "reviewed_theory_trainer_items": 3,
+      "reviewed_reasoning_exam_items": 1,
+      "main_tests": 20,
+      "main_cases": 20,
+      "additional_tests": 2,
+      "additional_cases": 2,
+      "status": "Concept-key review completed; full prose and native-language review remain open."
+    },
+    {
+      "module": 17,
+      "title": [
+        "Центральная регуляция дыхания",
+        "Central control of breathing",
+        "Тыныс алудың орталық реттелуі"
+      ],
+      "reviewed_base_concept_items": 20,
+      "reviewed_pretest_items": 0,
+      "reviewed_theory_trainer_items": 3,
+      "reviewed_reasoning_exam_items": 1,
+      "main_tests": 20,
+      "main_cases": 20,
+      "additional_tests": 2,
+      "additional_cases": 2,
+      "status": "Concept-key review completed; full prose and native-language review remain open."
+    },
+    {
+      "module": 18,
+      "title": [
+        "Нервная регуляция дыхания",
+        "Neural regulation of breathing",
+        "Тыныс алудың жүйкелік реттелуі"
+      ],
+      "reviewed_base_concept_items": 20,
+      "reviewed_pretest_items": 0,
+      "reviewed_theory_trainer_items": 3,
+      "reviewed_reasoning_exam_items": 1,
+      "main_tests": 20,
+      "main_cases": 20,
+      "additional_tests": 2,
+      "additional_cases": 2,
+      "status": "Concept-key review completed; full prose and native-language review remain open."
+    },
+    {
+      "module": 19,
+      "title": [
+        "Химическая регуляция дыхания",
+        "Chemical regulation of breathing",
+        "Тыныс алудың химиялық реттелуі"
+      ],
+      "reviewed_base_concept_items": 8,
+      "reviewed_pretest_items": 0,
+      "reviewed_theory_trainer_items": 3,
+      "reviewed_reasoning_exam_items": 1,
+      "main_tests": 20,
+      "main_cases": 20,
+      "additional_tests": 2,
+      "additional_cases": 2,
+      "status": "Concept-key review completed; full prose and native-language review remain open."
+    },
+    {
+      "module": 20,
+      "title": [
+        "Дыхание при физической нагрузке",
+        "Breathing during exercise",
+        "Дене жүктемесі кезіндегі тыныс алу механизмдері"
+      ],
+      "reviewed_base_concept_items": 10,
+      "reviewed_pretest_items": 0,
+      "reviewed_theory_trainer_items": 3,
+      "reviewed_reasoning_exam_items": 1,
+      "main_tests": 20,
+      "main_cases": 20,
+      "additional_tests": 2,
+      "additional_cases": 2,
+      "status": "Concept-key review completed; full prose and native-language review remain open."
+    },
+    {
+      "module": 21,
+      "title": [
+        "Дыхание при гипоксии и в условиях высокогорья",
+        "Breathing in hypoxia and at high altitude",
+        "Гипоксия және биік таудағы тыныс алу"
+      ],
+      "reviewed_base_concept_items": 8,
+      "reviewed_pretest_items": 0,
+      "reviewed_theory_trainer_items": 3,
+      "reviewed_reasoning_exam_items": 1,
+      "main_tests": 20,
+      "main_cases": 20,
+      "additional_tests": 1,
+      "additional_cases": 1,
+      "status": "Concept-key review completed; full prose and native-language review remain open."
+    },
+    {
+      "module": 22,
+      "title": [
+        "Дыхание во сне и возрастные особенности",
+        "Breathing during sleep and age-related features",
+        "Ұйқы кезіндегі тыныс және жас ерекшеліктері"
+      ],
+      "reviewed_base_concept_items": 8,
+      "reviewed_pretest_items": 0,
+      "reviewed_theory_trainer_items": 3,
+      "reviewed_reasoning_exam_items": 1,
+      "main_tests": 20,
+      "main_cases": 20,
+      "additional_tests": 1,
+      "additional_cases": 1,
+      "status": "Concept-key review completed; full prose and native-language review remain open."
+    },
+    {
+      "module": 23,
+      "title": [
+        "Дыхание в изменённых условиях среды",
+        "Breathing in altered environments",
+        "Өзгерген орта жағдайларындағы тыныс"
+      ],
+      "reviewed_base_concept_items": 8,
+      "reviewed_pretest_items": 0,
+      "reviewed_theory_trainer_items": 3,
+      "reviewed_reasoning_exam_items": 1,
+      "main_tests": 20,
+      "main_cases": 20,
+      "additional_tests": 1,
+      "additional_cases": 1,
+      "status": "Concept-key review completed; full prose and native-language review remain open."
+    },
+    {
+      "module": 24,
+      "title": [
+        "Методы исследования функций внешнего дыхания",
+        "Pulmonary function testing",
+        "Сыртқы тыныс алу қызметін зерттеу әдістері"
+      ],
+      "reviewed_base_concept_items": 6,
+      "reviewed_pretest_items": 0,
+      "reviewed_theory_trainer_items": 3,
+      "reviewed_reasoning_exam_items": 1,
+      "main_tests": 20,
+      "main_cases": 20,
+      "additional_tests": 1,
+      "additional_cases": 1,
+      "status": "Concept-key review completed; full prose and native-language review remain open."
+    },
+    {
+      "module": 25,
+      "title": [
+        "Гипоксия и дыхательная недостаточность",
+        "Hypoxia and respiratory failure",
+        "Гипоксия және тыныс жеткіліксіздігі"
+      ],
+      "reviewed_base_concept_items": 8,
+      "reviewed_pretest_items": 0,
+      "reviewed_theory_trainer_items": 3,
+      "reviewed_reasoning_exam_items": 1,
+      "main_tests": 20,
+      "main_cases": 20,
+      "additional_tests": 1,
+      "additional_cases": 1,
+      "status": "Concept-key review completed; full prose and native-language review remain open."
+    }
+  ]
+}
