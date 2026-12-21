@@ -1,6 +1,8 @@
-Respiratory course — R7.7 laboratory and multidisciplinary audit checkpoint, 2026-12-21.
-Based on exact R7.6 remote 3296fc3d5ed9c14386d525d1cbfdb1a5e602bf96.
-25 pre-lab theory and prediction briefs in RU/EN/KZ, specific scientific background, feedback and suggested manual rubric.
-Interactive section narration reads each mechanism and prediction; real author photo frames animate during existing narration (not lip synchronization).
-Existing synchronized sneeze clips, photos, voices, media, numerical tasks and R7.6 corrections preserved.
-Preview only; production unchanged. Report: docs/integration-r77/REPORT_RU.md.
+Respiratory course — R7.8 pre-publication audit candidate, 2026-12-21.
+Baseline R7.7 remote: d8adf3f02f20dfd14292f029399f666b387db737; all 795 source files matched the supplied ZIP.
+Earlier R7 science, R6.11 and five interactive patients were already included. No rollback performed.
+Russian glossary corrections M6/M10; equal-pressure-point clarification; calibrated M7 time/volume axes; retained supplementary library grading/localization fixes.
+Existing video avatars, original voice recordings, synchronized RU/EN/KZ clips, all 104 media assets and patient banks preserved byte-for-byte.
+128/128 automated suites passed; 1275 localized module-section pages checked. Browser and portable ZIP checks recorded in docs/release-r78/REPORT_RU.md.
+This is a review candidate, not an independently certified final edition. See the report for outstanding scientific, translation, external-media and physical-device reviews.
+Preview only; main and production unchanged. source-revision.txt identifies the exact exported Git commit in git archive ZIPs.
