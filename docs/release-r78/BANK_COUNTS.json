@@ -1,0 +1,302 @@
+[
+  {
+    "module": 1,
+    "title": [
+      "Введение в физиологию дыхания",
+      "Introduction to respiratory physiology",
+      "Тыныс алу физиологиясына кіріспе"
+    ],
+    "tests": 20,
+    "cases": 20,
+    "additionalTests": 2,
+    "additionalCases": 0
+  },
+  {
+    "module": 2,
+    "title": [
+      "Функциональная организация дыхательной системы",
+      "Functional organization of the respiratory system",
+      "Тыныс алу жүйесінің қызметтік ұйымдасуы"
+    ],
+    "tests": 20,
+    "cases": 20,
+    "additionalTests": 4,
+    "additionalCases": 4
+  },
+  {
+    "module": 3,
+    "title": [
+      "Дыхательные мышцы, грудная клетка и плевра",
+      "Respiratory muscles, thorax and pleura",
+      "Тыныс бұлшықеттері, кеуде қуысы және плевра"
+    ],
+    "tests": 20,
+    "cases": 20,
+    "additionalTests": 4,
+    "additionalCases": 4
+  },
+  {
+    "module": 4,
+    "title": [
+      "Механика вдоха и выдоха",
+      "Mechanics of inspiration and expiration",
+      "Дем алу және дем шығару механикасы"
+    ],
+    "tests": 20,
+    "cases": 20,
+    "additionalTests": 4,
+    "additionalCases": 4
+  },
+  {
+    "module": 5,
+    "title": [
+      "Эластические свойства лёгких и сурфактант",
+      "Elastic properties of the lungs and surfactant",
+      "Өкпенің серпімді қасиеттері және сурфактант"
+    ],
+    "tests": 20,
+    "cases": 20,
+    "additionalTests": 4,
+    "additionalCases": 4
+  },
+  {
+    "module": 6,
+    "title": [
+      "Сопротивление дыхательных путей и работа дыхания",
+      "Airway resistance and work of breathing",
+      "Тыныс жолдарының кедергісі және тыныс жұмысы"
+    ],
+    "tests": 20,
+    "cases": 20,
+    "additionalTests": 4,
+    "additionalCases": 4
+  },
+  {
+    "module": 7,
+    "title": [
+      "Лёгочные объёмы и ёмкости",
+      "Lung volumes and capacities",
+      "Өкпе көлемдері мен сыйымдылықтары"
+    ],
+    "tests": 20,
+    "cases": 20,
+    "additionalTests": 4,
+    "additionalCases": 4
+  },
+  {
+    "module": 8,
+    "title": [
+      "Лёгочная и альвеолярная вентиляция",
+      "Pulmonary and alveolar ventilation",
+      "Өкпелік және альвеолалық вентиляция"
+    ],
+    "tests": 20,
+    "cases": 20,
+    "additionalTests": 4,
+    "additionalCases": 4
+  },
+  {
+    "module": 9,
+    "title": [
+      "Диффузия газов: физические закономерности",
+      "Gas diffusion: physical principles",
+      "Газдар диффузиясы: физикалық заңдылықтар"
+    ],
+    "tests": 20,
+    "cases": 20,
+    "additionalTests": 4,
+    "additionalCases": 4
+  },
+  {
+    "module": 10,
+    "title": [
+      "Газовый состав воздуха и парциальные давления",
+      "Air composition and partial pressures",
+      "Ауаның газдық құрамы және парциалдық қысымдар"
+    ],
+    "tests": 20,
+    "cases": 20,
+    "additionalTests": 4,
+    "additionalCases": 4
+  },
+  {
+    "module": 11,
+    "title": [
+      "Диффузия газов через аэрогематический барьер",
+      "Gas diffusion across the blood–air barrier",
+      "Ауа-қан тосқауылы арқылы газдар диффузиясы"
+    ],
+    "tests": 20,
+    "cases": 20,
+    "additionalTests": 3,
+    "additionalCases": 3
+  },
+  {
+    "module": 12,
+    "title": [
+      "Лёгочное кровообращение",
+      "Pulmonary circulation",
+      "Өкпелік қанайналым"
+    ],
+    "tests": 20,
+    "cases": 20,
+    "additionalTests": 3,
+    "additionalCases": 3
+  },
+  {
+    "module": 13,
+    "title": [
+      "Соотношение вентиляции и перфузии",
+      "Ventilation–perfusion relationships",
+      "Вентиляция мен перфузияның арақатынасы"
+    ],
+    "tests": 20,
+    "cases": 20,
+    "additionalTests": 3,
+    "additionalCases": 3
+  },
+  {
+    "module": 14,
+    "title": [
+      "Транспорт кислорода кровью",
+      "Oxygen transport in blood",
+      "Оттегінің қанмен тасымалдануы"
+    ],
+    "tests": 20,
+    "cases": 20,
+    "additionalTests": 3,
+    "additionalCases": 3
+  },
+  {
+    "module": 15,
+    "title": [
+      "Транспорт углекислого газа кровью",
+      "Carbon dioxide transport in blood",
+      "Көмірқышқыл газының қанмен тасымалдануы"
+    ],
+    "tests": 20,
+    "cases": 20,
+    "additionalTests": 3,
+    "additionalCases": 3
+  },
+  {
+    "module": 16,
+    "title": [
+      "Кислотно-основное состояние и дыхание",
+      "Acid–base balance and breathing",
+      "Қышқыл-негіздік тепе-теңдік және тыныс алу"
+    ],
+    "tests": 20,
+    "cases": 20,
+    "additionalTests": 2,
+    "additionalCases": 2
+  },
+  {
+    "module": 17,
+    "title": [
+      "Центральная регуляция дыхания",
+      "Central control of breathing",
+      "Тыныс алудың орталық реттелуі"
+    ],
+    "tests": 20,
+    "cases": 20,
+    "additionalTests": 2,
+    "additionalCases": 2
+  },
+  {
+    "module": 18,
+    "title": [
+      "Нервная регуляция дыхания",
+      "Neural regulation of breathing",
+      "Тыныс алудың жүйкелік реттелуі"
+    ],
+    "tests": 20,
+    "cases": 20,
+    "additionalTests": 2,
+    "additionalCases": 2
+  },
+  {
+    "module": 19,
+    "title": [
+      "Химическая регуляция дыхания",
+      "Chemical regulation of breathing",
+      "Тыныс алудың химиялық реттелуі"
+    ],
+    "tests": 20,
+    "cases": 20,
+    "additionalTests": 2,
+    "additionalCases": 2
+  },
+  {
+    "module": 20,
+    "title": [
+      "Дыхание при физической нагрузке",
+      "Breathing during exercise",
+      "Дене жүктемесі кезіндегі тыныс алу механизмдері"
+    ],
+    "tests": 20,
+    "cases": 20,
+    "additionalTests": 2,
+    "additionalCases": 2
+  },
+  {
+    "module": 21,
+    "title": [
+      "Дыхание при гипоксии и в условиях высокогорья",
+      "Breathing in hypoxia and at high altitude",
+      "Гипоксия және биік таудағы тыныс алу"
+    ],
+    "tests": 20,
+    "cases": 20,
+    "additionalTests": 1,
+    "additionalCases": 1
+  },
+  {
+    "module": 22,
+    "title": [
+      "Дыхание во сне и возрастные особенности",
+      "Breathing during sleep and age-related features",
+      "Ұйқы кезіндегі тыныс және жас ерекшеліктері"
+    ],
+    "tests": 20,
+    "cases": 20,
+    "additionalTests": 1,
+    "additionalCases": 1
+  },
+  {
+    "module": 23,
+    "title": [
+      "Дыхание в изменённых условиях среды",
+      "Breathing in altered environments",
+      "Өзгерген орта жағдайларындағы тыныс"
+    ],
+    "tests": 20,
+    "cases": 20,
+    "additionalTests": 1,
+    "additionalCases": 1
+  },
+  {
+    "module": 24,
+    "title": [
+      "Методы исследования функций внешнего дыхания",
+      "Pulmonary function testing",
+      "Сыртқы тыныс алу қызметін зерттеу әдістері"
+    ],
+    "tests": 20,
+    "cases": 20,
+    "additionalTests": 1,
+    "additionalCases": 1
+  },
+  {
+    "module": 25,
+    "title": [
+      "Гипоксия и дыхательная недостаточность",
+      "Hypoxia and respiratory failure",
+      "Гипоксия және тыныс жеткіліксіздігі"
+    ],
+    "tests": 20,
+    "cases": 20,
+    "additionalTests": 1,
+    "additionalCases": 1
+  }
+]

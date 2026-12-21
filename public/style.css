@@ -327,3 +327,6 @@ body{padding-bottom:76px}
 .lab-brief-speak{min-height:44px;background:#206b56;color:white;border:1px solid #206b56;border-radius:8px;padding:7px 12px;font:inherit;font-weight:650;cursor:pointer;max-width:100%;white-space:normal;text-align:left}
 
 .lab-brief-rubric{margin:8px 0 12px;font-size:.85rem}.lab-brief-rubric summary{cursor:pointer;color:#245d50;font-weight:600;padding:4px 0}.lab-brief-rubric li{margin:5px 0}
+
+/* R7.8 supplementary numeric chart axes */
+.phys-plot{margin:1rem 0;min-width:0}.phys-plot .phys-svg{display:block;max-height:none;height:auto;aspect-ratio:500/260;color:#123d50}.phys-plot figcaption{font-weight:600}
