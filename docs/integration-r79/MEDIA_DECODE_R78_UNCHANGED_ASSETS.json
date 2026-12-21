@@ -1,0 +1,355 @@
+[
+  {
+    "path": "public/assets/lecturer/kharissova-avatar-neutral-mobile-r74.mp4",
+    "duration": "10.005000",
+    "streams": [
+      {
+        "type": "video",
+        "codec": "h264",
+        "duration": "10.000000",
+        "sample_rate": null,
+        "channels": null,
+        "width": 360,
+        "height": 640
+      },
+      {
+        "type": "audio",
+        "codec": "aac",
+        "duration": "10.005000",
+        "sample_rate": "48000",
+        "channels": 1,
+        "width": null,
+        "height": null
+      }
+    ],
+    "decode_ok": true,
+    "error": null
+  },
+  {
+    "path": "public/assets/lecturer/sneeze-approved-kz-r611.mp3",
+    "duration": "11.650612",
+    "streams": [
+      {
+        "type": "audio",
+        "codec": "mp3",
+        "duration": "11.650612",
+        "sample_rate": "44100",
+        "channels": 1,
+        "width": null,
+        "height": null
+      }
+    ],
+    "decode_ok": true,
+    "error": null
+  },
+  {
+    "path": "public/assets/lecturer/sneeze-lipsync-ru-r72.mp4",
+    "duration": "10.400000",
+    "streams": [
+      {
+        "type": "video",
+        "codec": "h264",
+        "duration": "10.400000",
+        "sample_rate": null,
+        "channels": null,
+        "width": 360,
+        "height": 640
+      },
+      {
+        "type": "audio",
+        "codec": "aac",
+        "duration": "10.400000",
+        "sample_rate": "44100",
+        "channels": 1,
+        "width": null,
+        "height": null
+      }
+    ],
+    "decode_ok": true,
+    "error": null
+  },
+  {
+    "path": "public/assets/lecturer/kharissova-original-voice-checker-r74.mp3",
+    "duration": "10.057143",
+    "streams": [
+      {
+        "type": "audio",
+        "codec": "mp3",
+        "duration": "10.057143",
+        "sample_rate": "44100",
+        "channels": 1,
+        "width": null,
+        "height": null
+      }
+    ],
+    "decode_ok": true,
+    "error": null
+  },
+  {
+    "path": "public/assets/lecturer/kharissova-original-voice-neutral-r74.mp3",
+    "duration": "10.057143",
+    "streams": [
+      {
+        "type": "audio",
+        "codec": "mp3",
+        "duration": "10.057143",
+        "sample_rate": "44100",
+        "channels": 1,
+        "width": null,
+        "height": null
+      }
+    ],
+    "decode_ok": true,
+    "error": null
+  },
+  {
+    "path": "public/assets/lecturer/kharissova-video-full-r69.mp4",
+    "duration": "10.000000",
+    "streams": [
+      {
+        "type": "video",
+        "codec": "h264",
+        "duration": "10.000000",
+        "sample_rate": null,
+        "channels": null,
+        "width": 360,
+        "height": 640
+      },
+      {
+        "type": "audio",
+        "codec": "aac",
+        "duration": "9.984000",
+        "sample_rate": "48000",
+        "channels": 2,
+        "width": null,
+        "height": null
+      }
+    ],
+    "decode_ok": true,
+    "error": null
+  },
+  {
+    "path": "public/assets/lecturer/kharissova-avatar-green-r71.mp4",
+    "duration": "10.026000",
+    "streams": [
+      {
+        "type": "video",
+        "codec": "h264",
+        "duration": "10.000000",
+        "sample_rate": null,
+        "channels": null,
+        "width": 360,
+        "height": 640
+      },
+      {
+        "type": "audio",
+        "codec": "aac",
+        "duration": "10.026000",
+        "sample_rate": "48000",
+        "channels": 2,
+        "width": null,
+        "height": null
+      }
+    ],
+    "decode_ok": true,
+    "error": null
+  },
+  {
+    "path": "public/assets/lecturer/kharissova-video-theory-r69.mp4",
+    "duration": "10.000000",
+    "streams": [
+      {
+        "type": "video",
+        "codec": "h264",
+        "duration": "10.000000",
+        "sample_rate": null,
+        "channels": null,
+        "width": 360,
+        "height": 480
+      },
+      {
+        "type": "audio",
+        "codec": "aac",
+        "duration": "9.984000",
+        "sample_rate": "48000",
+        "channels": 2,
+        "width": null,
+        "height": null
+      }
+    ],
+    "decode_ok": true,
+    "error": null
+  },
+  {
+    "path": "public/assets/lecturer/kharissova-avatar-checker-r71.mp4",
+    "duration": "10.026000",
+    "streams": [
+      {
+        "type": "video",
+        "codec": "h264",
+        "duration": "10.000000",
+        "sample_rate": null,
+        "channels": null,
+        "width": 360,
+        "height": 640
+      },
+      {
+        "type": "audio",
+        "codec": "aac",
+        "duration": "10.026000",
+        "sample_rate": "48000",
+        "channels": 2,
+        "width": null,
+        "height": null
+      }
+    ],
+    "decode_ok": true,
+    "error": null
+  },
+  {
+    "path": "public/assets/lecturer/sneeze-lipsync-en-r72.mp4",
+    "duration": "10.720000",
+    "streams": [
+      {
+        "type": "video",
+        "codec": "h264",
+        "duration": "10.720000",
+        "sample_rate": null,
+        "channels": null,
+        "width": 360,
+        "height": 640
+      },
+      {
+        "type": "audio",
+        "codec": "aac",
+        "duration": "10.720000",
+        "sample_rate": "44100",
+        "channels": 1,
+        "width": null,
+        "height": null
+      }
+    ],
+    "decode_ok": true,
+    "error": null
+  },
+  {
+    "path": "public/assets/lecturer/kharissova-original-voice-legacy-r74.mp3",
+    "duration": "10.031020",
+    "streams": [
+      {
+        "type": "audio",
+        "codec": "mp3",
+        "duration": "10.031020",
+        "sample_rate": "44100",
+        "channels": 1,
+        "width": null,
+        "height": null
+      }
+    ],
+    "decode_ok": true,
+    "error": null
+  },
+  {
+    "path": "public/assets/lecturer/kharissova-avatar-neutral-r71.mp4",
+    "duration": "10.000000",
+    "streams": [
+      {
+        "type": "video",
+        "codec": "h264",
+        "duration": "10.000000",
+        "sample_rate": null,
+        "channels": null,
+        "width": 360,
+        "height": 640
+      },
+      {
+        "type": "audio",
+        "codec": "aac",
+        "duration": "10.000000",
+        "sample_rate": "48000",
+        "channels": 2,
+        "width": null,
+        "height": null
+      }
+    ],
+    "decode_ok": true,
+    "error": null
+  },
+  {
+    "path": "public/assets/lecturer/sneeze-lipsync-kz-r72.mp4",
+    "duration": "11.600000",
+    "streams": [
+      {
+        "type": "video",
+        "codec": "h264",
+        "duration": "11.600000",
+        "sample_rate": null,
+        "channels": null,
+        "width": 360,
+        "height": 640
+      },
+      {
+        "type": "audio",
+        "codec": "aac",
+        "duration": "11.600000",
+        "sample_rate": "44100",
+        "channels": 1,
+        "width": null,
+        "height": null
+      }
+    ],
+    "decode_ok": true,
+    "error": null
+  },
+  {
+    "path": "public/assets/lecturer/sneeze-approved-en-r611.mp3",
+    "duration": "10.762449",
+    "streams": [
+      {
+        "type": "audio",
+        "codec": "mp3",
+        "duration": "10.762449",
+        "sample_rate": "44100",
+        "channels": 1,
+        "width": null,
+        "height": null
+      }
+    ],
+    "decode_ok": true,
+    "error": null
+  },
+  {
+    "path": "public/assets/lecturer/kharissova-original-voice-green-r74.mp3",
+    "duration": "10.057143",
+    "streams": [
+      {
+        "type": "audio",
+        "codec": "mp3",
+        "duration": "10.057143",
+        "sample_rate": "44100",
+        "channels": 1,
+        "width": null,
+        "height": null
+      }
+    ],
+    "decode_ok": true,
+    "error": null
+  },
+  {
+    "path": "public/assets/lecturer/sneeze-approved-ru-r611.mp3",
+    "duration": "10.448980",
+    "streams": [
+      {
+        "type": "audio",
+        "codec": "mp3",
+        "duration": "10.448980",
+        "sample_rate": "44100",
+        "channels": 1,
+        "width": null,
+        "height": null
+      }
+    ],
+    "decode_ok": true,
+    "error": null
+  }
+]

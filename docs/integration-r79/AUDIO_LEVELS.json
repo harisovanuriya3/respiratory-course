@@ -1,0 +1,82 @@
+[
+  {
+    "name": "kharissova-avatar-checker-r71.mp4",
+    "mean_dbfs": -25.5,
+    "peak_dbfs": -7.9
+  },
+  {
+    "name": "kharissova-avatar-green-r71.mp4",
+    "mean_dbfs": -25.1,
+    "peak_dbfs": -8.1
+  },
+  {
+    "name": "kharissova-avatar-neutral-mobile-r74.mp4",
+    "mean_dbfs": -18.7,
+    "peak_dbfs": -1.5
+  },
+  {
+    "name": "kharissova-avatar-neutral-r71.mp4",
+    "mean_dbfs": -24.6,
+    "peak_dbfs": -7.5
+  },
+  {
+    "name": "kharissova-original-voice-checker-r74.mp3",
+    "mean_dbfs": -19.9,
+    "peak_dbfs": -2.3
+  },
+  {
+    "name": "kharissova-original-voice-green-r74.mp3",
+    "mean_dbfs": -19.5,
+    "peak_dbfs": -2.6
+  },
+  {
+    "name": "kharissova-original-voice-legacy-r74.mp3",
+    "mean_dbfs": -19.1,
+    "peak_dbfs": -1.9
+  },
+  {
+    "name": "kharissova-original-voice-neutral-r74.mp3",
+    "mean_dbfs": -19.1,
+    "peak_dbfs": -1.9
+  },
+  {
+    "name": "kharissova-video-full-r69.mp4",
+    "mean_dbfs": -24.6,
+    "peak_dbfs": -7.5
+  },
+  {
+    "name": "kharissova-video-theory-r69.mp4",
+    "mean_dbfs": -24.6,
+    "peak_dbfs": -7.5
+  },
+  {
+    "name": "sneeze-approved-en-r611.mp3",
+    "mean_dbfs": -23.3,
+    "peak_dbfs": -4.7
+  },
+  {
+    "name": "sneeze-approved-kz-r611.mp3",
+    "mean_dbfs": -22.2,
+    "peak_dbfs": -6.4
+  },
+  {
+    "name": "sneeze-approved-ru-r611.mp3",
+    "mean_dbfs": -21.5,
+    "peak_dbfs": -4.6
+  },
+  {
+    "name": "sneeze-lipsync-en-r72.mp4",
+    "mean_dbfs": -23.3,
+    "peak_dbfs": -4.7
+  },
+  {
+    "name": "sneeze-lipsync-kz-r72.mp4",
+    "mean_dbfs": -22.2,
+    "peak_dbfs": -6.4
+  },
+  {
+    "name": "sneeze-lipsync-ru-r72.mp4",
+    "mean_dbfs": -21.5,
+    "peak_dbfs": -4.6
+  }
+]

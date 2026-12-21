@@ -1,0 +1,6 @@
+duplicateIds 0 []
+missingLocalMedia 0 []
+imagesWithoutAlt 0 []
+localInternalLinkFailures 0 []
+labRows 75 [{"page":"1/interactive/RU","brief":true,"externalSources":3,"postCheck":true,"inputs":19,"selects":1,"anatomy":true},{"page":"2/interactive/RU","brief":true,"externalSources":2,"postCheck":true,"inputs":10,"selects":0,"anatomy":true},{"page":"3/interactive/RU","brief":true,"externalSources":2,"postCheck":true,"inputs":5,"selects":2,"anatomy":true},{"page":"4/interactive/RU","brief":true,"externalSources":2,"postCheck":true,"inputs":10,"selects":0,"anatomy":true},{"page":"5/interactive/RU","brief":true,"externalSources":2,"postCheck":true,"inputs":12,"selects":0,"anatomy":true},{"page":"6/interactive/RU","brief":true,"externalSources":2,"postCheck":true,"inputs":5,"selects":0,"anatomy":true},{"page":"7/interactive/RU","brief":true,"externalSources":3,"postCheck":true,"inputs":10,"selects":0,"anatomy":true},{"page":"8/interactive/RU","brief":true,"externalSources":2,"postCheck":true,"inputs":14,"selects":0,"anatomy":true}]
+pages 1275

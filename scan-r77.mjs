@@ -16,4 +16,4 @@ if(section==='interactive'){const b=h.match(/<section class="lesson-card lab-bri
 }
 }
 for(const k of Object.keys(result))if(Array.isArray(result[k]))console.log(k,result[k].length,JSON.stringify(result[k].slice(0,8)));
-writeFileSync('docs/integration-r77/STRUCTURAL_AUDIT.json',JSON.stringify(result,null,2));console.log('pages',result.pages);if(result.duplicateIds.length||result.missingLocalMedia.length||result.imagesWithoutAlt.length||result.localInternalLinkFailures.length||result.labRows.length!==75||result.labRows.some(x=>!x.brief||!x.postCheck||x.externalSources<2||x.inputs<1))process.exitCode=1;
+writeFileSync(process.env.STRUCTURAL_REPORT||'docs/integration-r77/STRUCTURAL_AUDIT.json',JSON.stringify(result,null,2));console.log('pages',result.pages);if(result.duplicateIds.length||result.missingLocalMedia.length||result.imagesWithoutAlt.length||result.localInternalLinkFailures.length||result.labRows.length!==75||result.labRows.some(x=>!x.brief||!x.postCheck||x.externalSources<2||x.inputs<1))process.exitCode=1;

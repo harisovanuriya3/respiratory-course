@@ -1,3 +1,4 @@
+import {r79CaseQuestions} from './r79-reasoning-cases.js';
 import {r7Questions} from './r7-reviewed-questions.js';
 import {r6Questions} from './r6-reviewed-questions.js';
 import {r5Questions} from './r5-reviewed-questions.js';
@@ -45,15 +46,20 @@ function revisedQuestions(mid,mode){
  if(indices.length!==newItems.length)throw Error('Review replacement count mismatch '+mid+'/'+mode);
  const items=[...original],displaced=indices.map(i=>original[i]);
  indices.forEach((i,j)=>{items[i]=newItems[j];});
+ if(mode==='cases' && r79CaseQuestions[mid]){
+  r79CaseQuestions[mid].forEach((q,i)=>{if(!items[i].meta)throw Error("Expected displaced model");displaced.push(items[i]);items[i]=q;});
+ }
  return {items,displaced};
 }
-export const supplementalQuestions=(mid,mode)=>revisedQuestions(mid,mode).displaced;
+const normalizeKz=s=>s.replaceAll('мм рт. ст.','мм сын. бағ.').replaceAll('событий/час','оқиға/сағ').replaceAll('событий/ч','оқиға/сағ').replaceAll('событий','оқиға');
+const localizeItem=item=>({...item,q:item.q.map((s,L)=>L===2?normalizeKz(s):s),options:item.options.map(o=>o.map((s,L)=>L===2?normalizeKz(s):s)),explain:item.explain.map((s,L)=>L===2?normalizeKz(s):s)});
+export const supplementalQuestions=(mid,mode)=>revisedQuestions(mid,mode).displaced.map(localizeItem);
 // One public assessment interface for all 25 modules. Module-specific source
 // banks are retained unchanged; this adapter checks a common contract.
 export function courseQuestions(mid,mode='tests'){
  if(!Number.isInteger(mid)||mid<1||mid>25)throw Error('Invalid respiratory module: '+mid);
  if(mode==='supplemental-tests'||mode==='supplemental-cases')return supplementalQuestions(mid,mode.slice('supplemental-'.length));
- const items=revisedQuestions(mid,mode).items;
+ const items=revisedQuestions(mid,mode).items.map(localizeItem);
  if(!['tests','cases'].includes(mode))return items;
  if(items.length!==20)throw Error('Module '+mid+' '+mode+': expected 20, received '+items.length);
  const seenPrompts=[new Set(),new Set(),new Set()];

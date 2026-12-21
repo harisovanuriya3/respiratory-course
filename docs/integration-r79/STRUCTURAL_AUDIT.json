@@ -1,0 +1,684 @@
+{
+  "pages": 1275,
+  "duplicateIds": [],
+  "missingLocalMedia": [],
+  "imagesWithoutAlt": [],
+  "localInternalLinkFailures": [],
+  "labRows": [
+    {
+      "page": "1/interactive/RU",
+      "brief": true,
+      "externalSources": 3,
+      "postCheck": true,
+      "inputs": 19,
+      "selects": 1,
+      "anatomy": true
+    },
+    {
+      "page": "2/interactive/RU",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 10,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "3/interactive/RU",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 5,
+      "selects": 2,
+      "anatomy": true
+    },
+    {
+      "page": "4/interactive/RU",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 10,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "5/interactive/RU",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 12,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "6/interactive/RU",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 5,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "7/interactive/RU",
+      "brief": true,
+      "externalSources": 3,
+      "postCheck": true,
+      "inputs": 10,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "8/interactive/RU",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 14,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "9/interactive/RU",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 14,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "10/interactive/RU",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 17,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "11/interactive/RU",
+      "brief": true,
+      "externalSources": 3,
+      "postCheck": true,
+      "inputs": 15,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "12/interactive/RU",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 10,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "13/interactive/RU",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 11,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "14/interactive/RU",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 16,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "15/interactive/RU",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 6,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "16/interactive/RU",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 11,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "17/interactive/RU",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 19,
+      "selects": 7,
+      "anatomy": true
+    },
+    {
+      "page": "18/interactive/RU",
+      "brief": true,
+      "externalSources": 3,
+      "postCheck": true,
+      "inputs": 5,
+      "selects": 3,
+      "anatomy": true
+    },
+    {
+      "page": "19/interactive/RU",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 8,
+      "selects": 2,
+      "anatomy": true
+    },
+    {
+      "page": "20/interactive/RU",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 11,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "21/interactive/RU",
+      "brief": true,
+      "externalSources": 3,
+      "postCheck": true,
+      "inputs": 9,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "22/interactive/RU",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 9,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "23/interactive/RU",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 6,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "24/interactive/RU",
+      "brief": true,
+      "externalSources": 3,
+      "postCheck": true,
+      "inputs": 9,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "25/interactive/RU",
+      "brief": true,
+      "externalSources": 3,
+      "postCheck": true,
+      "inputs": 10,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "1/interactive/EN",
+      "brief": true,
+      "externalSources": 3,
+      "postCheck": true,
+      "inputs": 19,
+      "selects": 1,
+      "anatomy": true
+    },
+    {
+      "page": "2/interactive/EN",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 10,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "3/interactive/EN",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 5,
+      "selects": 2,
+      "anatomy": true
+    },
+    {
+      "page": "4/interactive/EN",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 10,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "5/interactive/EN",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 12,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "6/interactive/EN",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 5,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "7/interactive/EN",
+      "brief": true,
+      "externalSources": 3,
+      "postCheck": true,
+      "inputs": 10,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "8/interactive/EN",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 14,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "9/interactive/EN",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 14,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "10/interactive/EN",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 17,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "11/interactive/EN",
+      "brief": true,
+      "externalSources": 3,
+      "postCheck": true,
+      "inputs": 15,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "12/interactive/EN",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 10,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "13/interactive/EN",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 11,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "14/interactive/EN",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 16,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "15/interactive/EN",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 6,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "16/interactive/EN",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 11,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "17/interactive/EN",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 19,
+      "selects": 7,
+      "anatomy": true
+    },
+    {
+      "page": "18/interactive/EN",
+      "brief": true,
+      "externalSources": 3,
+      "postCheck": true,
+      "inputs": 5,
+      "selects": 3,
+      "anatomy": true
+    },
+    {
+      "page": "19/interactive/EN",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 8,
+      "selects": 2,
+      "anatomy": true
+    },
+    {
+      "page": "20/interactive/EN",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 11,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "21/interactive/EN",
+      "brief": true,
+      "externalSources": 3,
+      "postCheck": true,
+      "inputs": 9,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "22/interactive/EN",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 9,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "23/interactive/EN",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 6,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "24/interactive/EN",
+      "brief": true,
+      "externalSources": 3,
+      "postCheck": true,
+      "inputs": 9,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "25/interactive/EN",
+      "brief": true,
+      "externalSources": 3,
+      "postCheck": true,
+      "inputs": 10,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "1/interactive/KZ",
+      "brief": true,
+      "externalSources": 3,
+      "postCheck": true,
+      "inputs": 19,
+      "selects": 1,
+      "anatomy": true
+    },
+    {
+      "page": "2/interactive/KZ",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 10,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "3/interactive/KZ",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 5,
+      "selects": 2,
+      "anatomy": true
+    },
+    {
+      "page": "4/interactive/KZ",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 10,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "5/interactive/KZ",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 12,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "6/interactive/KZ",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 5,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "7/interactive/KZ",
+      "brief": true,
+      "externalSources": 3,
+      "postCheck": true,
+      "inputs": 10,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "8/interactive/KZ",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 14,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "9/interactive/KZ",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 14,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "10/interactive/KZ",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 17,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "11/interactive/KZ",
+      "brief": true,
+      "externalSources": 3,
+      "postCheck": true,
+      "inputs": 15,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "12/interactive/KZ",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 10,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "13/interactive/KZ",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 11,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "14/interactive/KZ",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 16,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "15/interactive/KZ",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 6,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "16/interactive/KZ",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 11,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "17/interactive/KZ",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 19,
+      "selects": 7,
+      "anatomy": true
+    },
+    {
+      "page": "18/interactive/KZ",
+      "brief": true,
+      "externalSources": 3,
+      "postCheck": true,
+      "inputs": 5,
+      "selects": 3,
+      "anatomy": true
+    },
+    {
+      "page": "19/interactive/KZ",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 8,
+      "selects": 2,
+      "anatomy": true
+    },
+    {
+      "page": "20/interactive/KZ",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 11,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "21/interactive/KZ",
+      "brief": true,
+      "externalSources": 3,
+      "postCheck": true,
+      "inputs": 9,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "22/interactive/KZ",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 9,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "23/interactive/KZ",
+      "brief": true,
+      "externalSources": 2,
+      "postCheck": true,
+      "inputs": 6,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "24/interactive/KZ",
+      "brief": true,
+      "externalSources": 3,
+      "postCheck": true,
+      "inputs": 9,
+      "selects": 0,
+      "anatomy": true
+    },
+    {
+      "page": "25/interactive/KZ",
+      "brief": true,
+      "externalSources": 3,
+      "postCheck": true,
+      "inputs": 10,
+      "selects": 0,
+      "anatomy": true
+    }
+  ]
+}

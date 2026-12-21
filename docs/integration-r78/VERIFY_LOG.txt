@@ -1,0 +1,820 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> respiratory-course@0.1.0 verify
+> npm run build && npm run check && npm test && node test-release-integrity.mjs && npm run audit:content && npm run test:module2
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> respiratory-course@0.1.0 build
+> node build.mjs
+
+Built 459 pages: cover, 8 hubs, 25 module pages and 425 section pages, plus a 404 document.
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> respiratory-course@0.1.0 check
+> node check.mjs
+
+PASS: 425 section routes, 25 module routes, 5 hub routes, cover, 404, three languages; 223 JavaScript files checked for syntax, imports and build consistency.
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> respiratory-course@0.1.0 test
+> node run-tests.mjs
+
+PASS: explanations individualized and alveolar-gas prompts clarified
+PASS test-academic-v94.mjs
+Acid-base physiology numeric and trilingual integration assertions passed.
+PASS test-acid-base-station.mjs
+Six additional physiology self-checks validated in RU EN KZ.
+PASS test-additional-physiology-checks.mjs
+165 clinical reasoning placements across eleven modules verified.
+PASS test-advanced-reasoning-cases.mjs
+Airway resistance numeric and multilingual checks passed.
+PASS test-airway-resistance-station.mjs
+{
+  "modules": 25,
+  "checks": 50,
+  "report": [
+    {
+      "module": 1,
+      "mode": "tests",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 1,
+      "mode": "cases",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 2,
+      "mode": "tests",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 2,
+      "mode": "cases",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 3,
+      "mode": "tests",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 3,
+      "mode": "cases",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 4,
+      "mode": "tests",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 4,
+      "mode": "cases",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 5,
+      "mode": "tests",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 5,
+      "mode": "cases",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 6,
+      "mode": "tests",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 6,
+      "mode": "cases",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 7,
+      "mode": "tests",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 7,
+      "mode": "cases",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 8,
+      "mode": "tests",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 8,
+      "mode": "cases",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 9,
+      "mode": "tests",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 9,
+      "mode": "cases",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 10,
+      "mode": "tests",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 10,
+      "mode": "cases",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 11,
+      "mode": "tests",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 11,
+      "mode": "cases",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 12,
+      "mode": "tests",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 12,
+      "mode": "cases",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 13,
+      "mode": "tests",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 13,
+      "mode": "cases",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 14,
+      "mode": "tests",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 14,
+      "mode": "cases",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 15,
+      "mode": "tests",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 15,
+      "mode": "cases",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 16,
+      "mode": "tests",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 16,
+      "mode": "cases",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 17,
+      "mode": "tests",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 17,
+      "mode": "cases",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 18,
+      "mode": "tests",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 18,
+      "mode": "cases",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 19,
+      "mode": "tests",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 19,
+      "mode": "cases",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 20,
+      "mode": "tests",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 20,
+      "mode": "cases",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 21,
+      "mode": "tests",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 21,
+      "mode": "cases",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 22,
+      "mode": "tests",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 22,
+      "mode": "cases",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 23,
+      "mode": "tests",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 23,
+      "mode": "cases",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 24,
+      "mode": "tests",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 24,
+      "mode": "cases",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 25,
+      "mode": "tests",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "module": 25,
+      "mode": "cases",
+      "count": 20,
+      "uniquePrompts": [
+        20,
+        20,
+        20
+      ]
+    }
+  ]
+}
+PASS test-all-25-assessment-uniqueness.mjs
+Altitude model numerical and trilingual tests passed.
+PASS test-altitude-oxygen-station.mjs
+Altitude PIO2 calculator and thematic atlas figures verified in RU EN KZ.
+PASS test-altitude-pressure-lab.mjs
+Alveolar gas equation calculations and multilingual rendering passed.
+PASS test-alveolar-gas-station.mjs
+Asymmetric tidal spirogram and preserved anatomical controls verified.
+PASS test-asymmetric-spirogram.mjs
+Attributed 2021 respiratory lecture clinical case present in three language modes.
+PASS test-author-lecture-respiratory-case.mjs
+R7.4: three byte-identical source photos, five gallery images, portrait choices on all 1275 localized sections, original mobile audio and media fallback switching checked.
+PASS test-author-photos-mobile-audio-r74.mjs
+R7.5: home pilot respects locale, original Russian clip always collapsed and labelled, 1275 section localizations preserve topic-specific placement.
+PASS test-avatar-language-r75.mjs
+R7.1: 3 new video variants, 2 gallery photos, 1275 localized cards, safe default and switching without autoplay.
+PASS test-avatar-variants-r71.mjs
+Author lecture-based brainstem practicum and illustration rights inventory validated.
+PASS test-brainstem-lecture-integration.mjs
+Breathing mechanics laboratory values, scenarios and three-language placements passed.
+PASS test-breathing-mechanics-lab.mjs
+Version metadata verified for current Git revision and all languages.
+PASS test-build-version.mjs
+PASS: all 440 calculation items independently recomputed across 31 physiology families
+PASS test-calculated-bank.mjs
+Interactive volume and capacity exercise validated on RU EN KZ.
+PASS test-capacity-exercise.mjs
+Full lung capacity spirogram validated in three languages and existing anatomy preserved.
+PASS test-capacity-spirogram.mjs
+Central carotid and aortic chemoreceptor comparison verified in RU EN KZ.
+PASS test-chemoreceptor-comparison.mjs
+Three chemoreceptor clinical questions and varied answer order validated RU EN KZ.
+PASS test-chemoreceptor-practice.mjs
+Four interactive patient scenarios validated in RU EN KZ.
+PASS test-clinical-decision-extension.mjs
+Clinical spirometry LLN patterns and trilingual exercise validated.
+PASS test-clinical-spirometry-interpretation.mjs
+Compliance calculation and trilingual placement checks passed.
+PASS test-compliance-station.mjs
+Consolidated bibliography routes and all source links verified.
+PASS test-consolidated-bibliography.mjs
+{
+  "modules": 25,
+  "subsections": 425,
+  "missing": 0,
+  "short_under_250_chars": 64,
+  "coverage": "Curated academic supplements; length is not an academic completeness score"
+}
+PASS test-content-quality.mjs
+PASS 1000 questions × RU/EN/KZ, exactly 4 distinct options and one key; 587 numerical problems independently recomputed; 20 restored discussion tasks.
+PASS independent exam bank: 515 four-option questions, at least 20 per module; 89 additional calculations verified.
+PASS test-course-assessment-bank.mjs
+Course additions: all 1275 language/section combinations, 25 readings, source provenance, 25 independent exam scenarios and pressure explainer passed.
+PASS test-course-depth.mjs
+Course integration checked: 25 modules, 17 sections, 14 specialized laboratories and 5 interactive patient sets.
+PASS test-course-integration-regression.mjs
+Speech: locale mapping and lossless bounded text chunking passed.
+PASS test-course-speech.mjs
+90 case placements verified across six modules and three languages.
+PASS test-detailed-clinical-cases.mjs
+Fick diffusion numeric and multilingual model tests passed.
+PASS test-diffusion-station.mjs
+DLCO: 315 parameter pairs independently checked, baseline and two predictions confirmed; trilingual station retained alongside Fick model.
+PASS test-dlco-r78.mjs
+PASS: 10 clinical cases normalized and 440 calculated items structurally valid
+PASS test-exam-data.mjs
+Exam and media audit passed. Per-module counts:
+{"1":20,"2":20,"3":20,"4":20,"5":20,"6":20,"7":20,"8":21,"9":20,"10":21,"11":20,"12":20,"13":21,"14":22,"15":20,"16":23,"17":20,"18":20,"19":20,"20":24,"21":20,"22":23,"23":20,"24":20,"25":20}
+PASS test-exam-media-comprehensive.mjs
+440 questions: topical assignment, answer indices, translations of module labels passed
+PASS test-exam-topic-alignment.mjs
+Exercise gas exchange numeric and multilingual checks passed.
+PASS test-exercise-gas-station.mjs
+120 case placements validated across 8 modules, 5 sections, 3 languages.
+PASS test-expanded-physiology-cases.mjs
+R7.6: 32 course + 100 independent altitude scenarios; 12 SaO2 percentage exam formulas/keys; 1000 items × 3 source panels; per-attempt answer variation with stable answer indices.
+PASS test-expert-r76.mjs
+PASS: deterministic RC mechanics, pressures, spirometry and flow-volume comparison in RU/EN/KZ
+PASS test-external-breathing-lab.mjs
+Five virtual encounters: trilingual content, distinct portraits, 5 complete paths, masking, delay/rescue, prerequisites, secure resume, export and preserved 25 cases verified.
+PASS test-five-virtual-patients.mjs
+Anatomical lab preserved; forced-expiration spirometry integrated for three languages.
+PASS test-forced-expiration-extension.mjs
+PASS: all 515 exam items, 25 module pools, answer indices and complete RU/EN/KZ tuples
+PASS test-full-exam.mjs
+Gas exchange theory and oxyhemoglobin saturation model verified in RU EN KZ.
+PASS test-gas-exchange-oxygen-curve.mjs
+PASS: physiological reference calculations, limits, 25 patient mappings and RU/EN/KZ content
+PASS test-integrated-labs.mjs
+Verified five supplemental section types in 25 modules x 3 languages: 375 rendered fragments.
+PASS test-integrated-learning-extension.mjs
+Interactive patient case structure and three-language coverage passed.
+PASS test-interactive-patient-decisions.mjs
+R6.11: Kazakh-only matching; Aigul/Daulet priority, persisted voice preference, strict missing-voice behavior, test control, and three approved assets restricted to module 18 theory/media.
+PASS test-kazakh-voice-r611.mjs
+R7.7: 75 concise pre-lab guides with source links and prediction feedback, 1275 speech/motion panels, accessible animation and localized lab narration.
+PASS test-lab-brief-r77.mjs
+R7.8: portable lab reports on all 75 localized laboratory pages; preserved entries, reference links, machine-free grading rubric and empty-row handling.
+PASS test-lab-report-r78.mjs
+PASS: trilingual local notes, progress, bookmarks and physiology sketch pad
+PASS test-learning-workspace.mjs
+Four lecture-based chemoreceptor and exercise cases integrated in RU EN KZ.
+PASS test-lecture-chemoreceptor-cases.mjs
+R6.7: 75 localized topic lectures; portrait file, full text, manual parts, event state, pause, stop, auto-advance and stale callbacks checked.
+PASS test-lecturer-avatar-r67.mjs
+R6.8: 75 localizations, both portrait assets, real frame selection, silent animation start/stop, switch, speech interruption and closure verified.
+PASS test-lecturer-avatar-r68.mjs
+R6.10: all 1275 localized module-section guides, 1275 unique scripts, actual avatar poster, course-specific exercises, no advance answers, valid navigation, no autoplay.
+R6.10: 5 reflexes × 3 languages, selectable in theory and media without revealing answers in assessment.
+PASS test-lecturer-section-guides-r610.mjs
+R6.9: 75 theory localizations + 3 cover localizations, video assets, no autoplay, independent controls, pause on close and mobile sizing.
+PASS test-lecturer-video-r69.mjs
+[]
+PASS: live self-assessment rendering, localized answer labels and explanation datasets
+PASS test-lesson-localization.mjs
+R7.2: six localized pilot placements, original recordings unchanged (SHA-256), manual sound-enabled playback, original section guides retained.
+PASS test-lipsync-pilot-r72.mjs
+Module 7 lung capacities and trilingual placement checks passed.
+PASS test-lung-capacity-station.mjs
+PASS: shared numerical scales, signed flow axis and four-step RU/EN/KZ protocol
+PASS test-mechanics-axes.mjs
+Image mechanics: pressure identities, independent volume derivative, boundaries, R/C effects, prediction and trilingual integration passed.
+PASS test-mechanics-image-lab.mjs
+Mechanics interactive patients: three modules, three languages passed.
+PASS test-mechanics-patient-cases.mjs
+PASS: pressure signs, pressure-volume identity, RU/EN/KZ, prediction gate, reduced motion, pause, comparison and reset
+PASS test-mechanics-regression.mjs
+Student table: trilingual fields and independently computed peak pressure passed.
+PASS test-mechanics-student-table.mjs
+Media animation: 75 localized module panels validated.
+PASS test-media-animation.mjs
+Topic-specific media links verified in three languages.
+PASS test-media-feature-links.mjs
+Trilingual media links and additive module-one integration: passed
+PASS test-media-library-integration.mjs
+PASS: 75 localized module concept diagrams and safe external links
+PASS: V/Q and breathing-cycle SVG labels localized in all three languages
+PASS test-media-localization.mjs
+Media rights review: unverified files are not authorized for public redistribution.
+PASS test-media-rights-review.mjs
+R7.3: all localized cards, unmuted media, gesture-bound play, direct media fallback, and accessible status verified.
+PASS test-mobile-media-sound-r73.mjs
+All 25 modules link to numbered bibliography entries in RU/EN/KZ.
+PASS test-module-source-links.mjs
+Module 3: 51 localized sections, source images, 12 distinct test items, 6 cases and 6 patient stages passed.
+PASS test-module-three.mjs
+Module 2: 51 language-section combinations checked, plus routing and numerical examples.
+PASS test-module-two.mjs
+Original inhale/exhale anatomy frames present; misleading line overlay absent.
+PASS test-moving-diaphragm.mjs
+Verified 425 section routes, media index and navigation assets.
+PASS test-navigation-integrity.mjs
+Oxygen delivery model calculation and trilingual section integration passed.
+PASS test-oxygen-delivery-station.mjs
+27 clinical patient cards contain anatomical visuals on RU EN KZ.
+PASS test-patient-case-visuals.mjs
+PASS: 27 patient scenarios, 25 unique module assignments, topic-specific evidence and three languages
+PASS test-patient-content.mjs
+New patient reasoning cases validated in three languages.
+PASS test-patient-reasoning-set.mjs
+27 scenarios retained and 25 module mappings checked; five sets of short questions reclassified as self-checks; duplicate illustration removed.
+PASS test-patient-redesign.mjs
+25 independently calculated practice targets; 150 localized sections; input validation passed.
+PASS test-practice-workshops.mjs
+Release integrity passed: 25 modules, 17 sections, 3 languages, 20 tests and 20 cases each, preview files and media links.
+PASS test-prepublication-integrity.mjs
+Media previews and explicit progress controls verified for 25 modules in three languages.
+PASS test-progress-media.mjs
+Pulmonary resistance numeric and multilingual tests passed.
+PASS test-pulmonary-resistance-station.mjs
+R2: 25 distinct actual image files, 11 localized media additions, oxygen model roles and matched arithmetic validated.
+R2 actual renderer: all 33 new module media places and all 12 oxygen station places verified.
+PASS test-r2-checkpoint.mjs
+R3: 34 new source-linked tasks, 34 preserved in separate practice, 81 model-based learning items in modules 1–5, localized compliance and ABG arithmetic validated.
+R3 cover label matches the checkpoint in all languages.
+PASS test-r3-checkpoint.mjs
+R4: 40 original tasks, 40 original calculations preserved, at most 641 model items after R4, five lab models and trilingual checkpoint verified.
+PASS test-r4-checkpoint.mjs
+R5: 30 reviewed tasks, 30 preserved additional calculations, R5 scope unchanged, five corrected lab topics and new equilibration experiment.
+PASS test-r5-checkpoint.mjs
+R6: 20 source-linked items; 20 preserved; at most 597 model tasks; finite domains, compensation gating, reflex continuity, calibrated graphs.
+PASS test-r6-checkpoint.mjs
+R6.6: 568 previous items preserved; 75 new theory items × 3 languages; 643 trainer bank; 25 module source/media routes, levels, mix, written and scores verified.
+PASS test-r66-theory-trainer.mjs
+R7: 10 source-linked tasks, 10 preserved; gas-equation limits, closed-gas conservation, FEV1 curve identity and graph domains verified.
+PASS test-r7-checkpoint.mjs
+Six self-checks and 90 clinical case placements checked.
+PASS test-reasoning-self-checks.mjs
+PASS: nine receptor activation cases, three languages, animation controls and app integration
+PASS test-receptor-animation.mjs
+PASS receptor scientific safeguards: baseline, nonperiodic reflexes, qualitative limitations, three languages
+PASS test-receptor-physiology-regression.mjs
+Five reflex responses and linked dynamic traces validated in RU EN KZ.
+PASS test-receptor-response-visual.mjs
+PASS scientific trace and receptor classification safeguards
+PASS test-receptor-trace-integrity.mjs
+Real CSV import, playback controls, grid, teaching instructions and original anatomy integration checked.
+PASS test-recorded-spirogram.mjs
+R6.2: 5 distinct illustrations and 5 independent animated paths; 25 stages in RU/EN/KZ; real player control and timer logic verified.
+PASS test-reflex-anatomy-r62.mjs
+Five distinct reflex clinical tasks and 20 answer options present on all languages.
+PASS test-reflex-clinical-tasks.mjs
+Corrected figures are embedded in module 18 theory and media for RU EN KZ.
+PASS test-reflex-figures-in-theory.mjs
+R6.3: 25 synchronised explanations, 5 complete arc explanations, 10 physiological/clinical notes and 5 questions with answers in each of RU/EN/KZ; 135 localised entries.
+PASS test-reflex-learning-r63.mjs
+Five respiratory receptor arcs and pontomedullary centers available in three languages.
+PASS test-reflex-pathway-atlas.mjs
+R6.4: five distinct scientific topologies, inhibitory feedback, independently branching autonomic and chemoreceptor circuits, specific research links, trilingual mobile pathways; R6.3 preserved.
+PASS test-reflex-scientific-r64.mjs
+Regional bibliography and trilingual glossary: passed
+PASS test-regional-sources.mjs
+Four clinical scenarios validated in three languages.
+PASS test-regulation-patient-cases.mjs
+Expanded regulation theory, references and functional visual pathways validated in RU EN KZ.
+PASS test-regulation-theory-chapters.mjs
+Release interface integrity: PASS
+PASS test-release-integrity.mjs
+Six new physiology questions integrated in active exam bank across three languages.
+PASS test-respiratory-exam-additions.mjs
+Five multilingual illustrated reflex cards included in module and media library.
+PASS test-respiratory-reflex-infographics.mjs
+R6.1 Responsive reading: early section navigation, collapsed inline atlas, compact figure styles and trilingual accessible enlargement.
+PASS test-responsive-reading.mjs
+Review: 25 notebook assignments, 3 image languages, 25 six-stage patient mappings and invalid exam-state rejection passed.
+PASS test-review-completion.mjs
+Scenario cases preserve original thematic prompts in main or supplemental practice in RU, EN and KZ.
+PASS test-scenario-question-preservation.mjs
+PASS: V/Q diagram distinguishes absent ventilation from absent perfusion in RU/EN/KZ
+PASS test-scientific-diagrams.mjs
+Five scientifically qualified reflex diagrams linked on RU EN KZ.
+PASS test-scientifically-reviewed-reflex-figures.mjs
+Sleep breathing AHI and trilingual integration passed.
+PASS test-sleep-breathing-station.mjs
+Five expanded breathing chapters with trilingual mechanisms and visuals verified.
+PASS test-special-breathing-chapters.mjs
+Separate simulated and real spirogram modes and image import markup verified.
+PASS test-spirogram-modes.mjs
+Spirometry lab calculation and 12 trilingual placements validated.
+PASS test-spirometry-station.mjs
+Shared external spirography video, trilingual assignments and lab/media links verified.
+PASS test-spirometry-video-lesson.mjs
+PASS: search state and timer source regressions
+PASS test-study-tools.mjs
+PASS: 25 topic-specific conceptual checkpoints, all three languages
+PASS test-teaching-review.mjs
+PASS: 27 specialized topic diagrams in RU/EN/KZ
+PASS test-topic-specific-atlas.mjs
+PASS: diffusion driving force, series resistances, non-identifiability, KCO quotient and invalid domains
+PASS test-transfer-labs.mjs
+PASS: UI integration, presets, mobile navigation and cover asset
+PASS test-ui-release.mjs
+V78 regression checks passed
+PASS test-v78.mjs
+V79 physiology calculations: PASS
+PASS test-v79.mjs
+V82 unit-consistency regression: passed
+PASS test-v82-physiology.mjs
+V/Q model: boundary conditions, calculation and trilingual integration passed.
+PASS test-vq-learning-model.mjs
+129/129 test suites passed
+Release interface integrity: PASS
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> respiratory-course@0.1.0 audit:content
+> node audit-rendered.mjs
+
+{
+  "pages": 1275,
+  "errors": 0,
+  "placeholders": 0,
+  "short": 0,
+  "patientsWithoutScenario": 0,
+  "labsWithoutControls": 0,
+  "selfAssessmentsWithoutControls": 0
+}
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> respiratory-course@0.1.0 test:module2
+> node test-module-two.mjs
+
+Module 2: 51 language-section combinations checked, plus routing and numerical examples.

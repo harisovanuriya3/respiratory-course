@@ -1,0 +1,522 @@
+[
+  {
+    "path": "altitude-alveolar-oxygen-comparison.svg",
+    "sha256": "2c23a7d52914482bb8c8c06603bbb4bd8f42ad5de708221a47359ef4e9c43a0e",
+    "identical": true
+  },
+  {
+    "path": "lung-compliance-pressure-volume.svg",
+    "sha256": "ce266ee17fd100ba85b52fc392777546c94cd18532832e8988eddf4cec71ad02",
+    "identical": true
+  },
+  {
+    "path": "vq-relationships-physiology.svg",
+    "sha256": "d6a2c1ab0e76415ad0eb832f0662b963865b19a7f04e63d7e00fb3568a997bf6",
+    "identical": true
+  },
+  {
+    "path": "oxyhemoglobin-p50-curves.svg",
+    "sha256": "8b633f5bb18e22df514fbb8f7f72c16a4a9efffcb13a9777cb151ef1ab9ce683",
+    "identical": true
+  },
+  {
+    "path": "alveolar-ventilation-patterns.svg",
+    "sha256": "dd48685857361fd6123c9630970eaa871915819f2b984cddb5a9f175b94b3b06",
+    "identical": true
+  },
+  {
+    "path": "clinical/spirometry-workstation.webp",
+    "sha256": "2479efe7bd8853c1b67e4b514fedf0f563916e5dcda3f63cce13d6a90f65f626",
+    "identical": true
+  },
+  {
+    "path": "clinical/thorax-inspiration.webp",
+    "sha256": "bc7e15252b0de6c60166c882ac5b3d7e71fed44468f599d8acc57c79ddfc6072",
+    "identical": true
+  },
+  {
+    "path": "clinical/brain-spinal-cord.webp",
+    "sha256": "a09796692ff9addfd3bf020ef6e80ff67d9952be749e71bb16a2292c0e4faee9",
+    "identical": true
+  },
+  {
+    "path": "clinical/thorax-expiration.webp",
+    "sha256": "749b99180914079075006b25e0ea200cfaa006a8e2694abfb1704fa7cbc92f7c",
+    "identical": true
+  },
+  {
+    "path": "clinical/senior-man.webp",
+    "sha256": "4e12508d9c9b58eaeb4d36e9cc3fd62ee64c8c732737a0563e5d418249605e47",
+    "identical": true
+  },
+  {
+    "path": "clinical/young-woman.webp",
+    "sha256": "4673fbf38e5eb513b1505313fc4bb34234c00905fab8ef63a5014246f682cdbc",
+    "identical": true
+  },
+  {
+    "path": "clinical/young-man.webp",
+    "sha256": "0dde8b493e014192eeb0188e9466e383de6212f55ba0fb946a554022d3eab913",
+    "identical": true
+  },
+  {
+    "path": "clinical/neonatal-care.webp",
+    "sha256": "bc6fd0e428327bbef5460d53a9cb4b93abbd783b21d631c315da87336b59c024",
+    "identical": true
+  },
+  {
+    "path": "clinical/adult-man.webp",
+    "sha256": "1af8b3d751a905238ae3d2156e0400bdb4747d5d26612d162201c5b4ecf120ad",
+    "identical": true
+  },
+  {
+    "path": "clinical/blood-gas-analyzer.webp",
+    "sha256": "1ea4c9f6a5490b58f935a034ffa26f5276191308690c8ea7c7ab1016a233df17",
+    "identical": true
+  },
+  {
+    "path": "clinical/adult-woman.webp",
+    "sha256": "e1a3e81e7a95cff61b98a7507c38c71ce1811eb2d08aa0b80c0936154007bf45",
+    "identical": true
+  },
+  {
+    "path": "clinical/SOURCES.md",
+    "sha256": "307bb17499afe147c495d50a4b1d5ec7083127e21d80ec6a184befeb42d05583",
+    "identical": true
+  },
+  {
+    "path": "clinical/alveolus-capillary-atlas.webp",
+    "sha256": "d55aed797395385c9f0daac4e6fe8c094d79f7d16a41f240fe87eb5a21661b39",
+    "identical": true
+  },
+  {
+    "path": "clinical/senior-woman.webp",
+    "sha256": "03837724f3fe0d18671ce9f2e12311ea5d694e2ac570b5260fca79e9ff267cff",
+    "identical": true
+  },
+  {
+    "path": "lecturer/kharissova-avatar-neutral-mobile-r74.mp4",
+    "sha256": "881a75b90a6e6d535394efd0be7e0156330fb3853f107d90e4bafc2231bc9c84",
+    "identical": true
+  },
+  {
+    "path": "lecturer/sneeze-approved-kz-r611.mp3",
+    "sha256": "e0a396c79da19294a4c5b536879408f4f7b2696884c57d532ca52982417d0024",
+    "identical": true
+  },
+  {
+    "path": "lecturer/sneeze-lipsync-ru-r72.mp4",
+    "sha256": "a6fa602f628132573aa0624594f27a72b57a48c4a0233399f306189fa305b748",
+    "identical": true
+  },
+  {
+    "path": "lecturer/kharissova-office-portrait-c-r74.jpeg",
+    "sha256": "df5c1c4cdc91e8e5d3dc329d56099186204bb93e26793321811da22d320f0bba",
+    "identical": true
+  },
+  {
+    "path": "lecturer/kharissova-original-voice-checker-r74.mp3",
+    "sha256": "c0d386d92d9f436649dbecc303ec201727638e33a095adff7b991765c92863ad",
+    "identical": true
+  },
+  {
+    "path": "lecturer/kharissova-original-voice-neutral-r74.mp3",
+    "sha256": "0c9b37fca312db42cd9bd6948210f03b7fa39cee479843f35bb99b552a27a13d",
+    "identical": true
+  },
+  {
+    "path": "lecturer/kharissova-expressions-r71.webp",
+    "sha256": "7141c14d27014bf8a09bb86cf26253c3b73e264ff7759c717e6436fc870b16e3",
+    "identical": true
+  },
+  {
+    "path": "lecturer/kharissova-avatar-green-r71.webp",
+    "sha256": "6372e0678f56f9c3fcbf412d8e27ab6bc8e7be6810d778beedab9504919207f0",
+    "identical": true
+  },
+  {
+    "path": "lecturer/kharissova-mimic-r68.webp",
+    "sha256": "bbd8c288721956f79426cb16931bb2bb687bc11afdc34879f694ec6592809e24",
+    "identical": true
+  },
+  {
+    "path": "lecturer/kharissova-video-full-r69.mp4",
+    "sha256": "9bb8b2cab356e26b69b1080119e740b6ff1fad1d39958aa0bbb3b0ef03a695c6",
+    "identical": true
+  },
+  {
+    "path": "lecturer/kharissova-office-portrait-a-r74.webp",
+    "sha256": "eda8427e3f8d602a5cd2ae3837bdb1698735e9f0b2b80693b8b14704a77ab885",
+    "identical": true
+  },
+  {
+    "path": "lecturer/kharissova-avatar-green-r71.mp4",
+    "sha256": "ae3bbece5473eda8440a6771a9607b510f1f08e6dde8ed9c14e5ffb639842cae",
+    "identical": true
+  },
+  {
+    "path": "lecturer/kharissova-video-theory-r69.mp4",
+    "sha256": "2defa571781073b476edbefcc64ed25e7ae3623a8c1c6f2b782845c7d88fb62f",
+    "identical": true
+  },
+  {
+    "path": "lecturer/kharissova-avatar-checker-r71.mp4",
+    "sha256": "5696db296bab897429422c4ff9fe64c30e0fa4b71aa37cf8dfe1201165b3c4da",
+    "identical": true
+  },
+  {
+    "path": "lecturer/sneeze-lipsync-en-r72.mp4",
+    "sha256": "6cc4e2523f736ece96e9294dd7cee2dd170657c9a495b3db1c1bc7bcc8f313da",
+    "identical": true
+  },
+  {
+    "path": "lecturer/kharissova-original-voice-legacy-r74.mp3",
+    "sha256": "dbbc5f4768545e7402ea1a6e98187bba1b4682249d3837d0a2e348cfa17732c0",
+    "identical": true
+  },
+  {
+    "path": "lecturer/kharissova-avatar-portrait-r71.webp",
+    "sha256": "9fb436b35479d5058fbe14cb2a0b46a777e7f24a802c2f2f233d517ff0eac50e",
+    "identical": true
+  },
+  {
+    "path": "lecturer/kharissova-video-theory-r69.webp",
+    "sha256": "d2cd263298b3d48a976b5cda0f95f78b20a64de362fa79ab058d7eb6dfe5087a",
+    "identical": true
+  },
+  {
+    "path": "lecturer/kharissova-avatar-neutral-r71.mp4",
+    "sha256": "79be3b12c3bed0df18761c785680632f8343b4613b340ddd605d4959faeb2d05",
+    "identical": true
+  },
+  {
+    "path": "lecturer/kharissova-avatar-checker-r71.webp",
+    "sha256": "b03eefaa2c6025ee1636d4e5518ff5acdd2c03232b43230a94fc6207dd4ae13b",
+    "identical": true
+  },
+  {
+    "path": "lecturer/kharissova-portrait-r67.webp",
+    "sha256": "d701e6658bd5d61189a732e5984738cd774cd8d0051b653687170cf9595694ca",
+    "identical": true
+  },
+  {
+    "path": "lecturer/kharissova-video-portrait-r610.webp",
+    "sha256": "5cc3a707a925b12680887df2afa2b1439fc28845f26013e874adf70e89329c0d",
+    "identical": true
+  },
+  {
+    "path": "lecturer/sneeze-lipsync-kz-r72.mp4",
+    "sha256": "f51b6f67d44c0a0ebe88624f78d3ec16d1901b861fd1af0f8d7f0cce033bfa8b",
+    "identical": true
+  },
+  {
+    "path": "lecturer/kharissova-full-photo-r71.webp",
+    "sha256": "280d66825483139e25347b53f1383118ff7b9861df6156534272eb28a7e97168",
+    "identical": true
+  },
+  {
+    "path": "lecturer/kharissova-video-full-r69.webp",
+    "sha256": "e976cbcc3fb0a4e115430b92a108be2c9f1732ac931f53e85c1ead2eaa33d601",
+    "identical": true
+  },
+  {
+    "path": "lecturer/sneeze-approved-en-r611.mp3",
+    "sha256": "994c5d5628977127959bc1497aa57cd6193040c24486518b13a76f1cf4e3f9b8",
+    "identical": true
+  },
+  {
+    "path": "lecturer/kharissova-original-voice-green-r74.mp3",
+    "sha256": "eff7c283093da0ed4754edf0a2cf1bdd8b095c2fabf6d6b656e3cf9120c506c2",
+    "identical": true
+  },
+  {
+    "path": "lecturer/kharissova-avatar-neutral-r71.webp",
+    "sha256": "8cda1509815d9daf05c3c6e77e7a20279fe3cb644685f192f3a997de2ff99c59",
+    "identical": true
+  },
+  {
+    "path": "lecturer/sneeze-approved-ru-r611.mp3",
+    "sha256": "2ffdc19a999eec6c2d74999123f06d0a6de3085d687804558fe583b7afd3966f",
+    "identical": true
+  },
+  {
+    "path": "lecturer/kharissova-office-portrait-b-r74.webp",
+    "sha256": "347787da195add490917f5ec1e881945080af03d7849dcdb3fe85e0294347224",
+    "identical": true
+  },
+  {
+    "path": "module1/thorax.webp",
+    "sha256": "7b97ff44be96378721af812fe7881cd73f6c0e2cb4b20f5bc6113200a3cdd6e8",
+    "identical": true
+  },
+  {
+    "path": "module1/README.md",
+    "sha256": "e6538875afa1dbb4fff365ed24ef54a7dde34ade509d82b9a93f1b13bc0b6565",
+    "identical": true
+  },
+  {
+    "path": "review-r2/module-09.png",
+    "sha256": "ee638af4eb5de6ee1dce0a250af3d79f4f699d61558bdacc14906cef5db1e252",
+    "identical": true
+  },
+  {
+    "path": "review-r2/module-24.png",
+    "sha256": "eb525b36ba88b3a70d049f0b683806b2f50c2d3d054b2cc56bf52ded3c7658c7",
+    "identical": true
+  },
+  {
+    "path": "review-r2/module-12.png",
+    "sha256": "ba3db93ab8f9d40527668b99ccd7a669cf7f2d5a4831337b21f79fac7dc7ea93",
+    "identical": true
+  },
+  {
+    "path": "review-r2/module-23.png",
+    "sha256": "d50f36ed90e5a06ac8faa5caab2c676d86574440f59a37ea9b8ccf3f610f095d",
+    "identical": true
+  },
+  {
+    "path": "review-r2/module-18.png",
+    "sha256": "b15de17b23c8ea85cf3cee1cc85c8630b2ec443b536bc20cf07e3ea8243450d2",
+    "identical": true
+  },
+  {
+    "path": "review-r2/module-25.png",
+    "sha256": "8fe63d1f5f2dd8e1c4eb75b60fb398b97885015846f9386f9b541d287a368730",
+    "identical": true
+  },
+  {
+    "path": "review-r2/module-16.png",
+    "sha256": "48caf2fff9db47f5df216d856363f19fb9e9a45e258792912d700ba5d4649a6f",
+    "identical": true
+  },
+  {
+    "path": "review-r2/module-15.png",
+    "sha256": "c4256e83e0e5d13cb9b61e6a55c5f5a204307c3701c58073e0bb02fe3ed5c1fc",
+    "identical": true
+  },
+  {
+    "path": "review-r2/module-04.png",
+    "sha256": "f4d882479ce6eddfda7ee86fa60a089a733a46af25611dac571fc9c21c72dd1c",
+    "identical": true
+  },
+  {
+    "path": "review-r2/module-19.png",
+    "sha256": "5eaa208574ab030db4478fb639ca13ac63162ba22ab694c4711e2740e5a9f153",
+    "identical": true
+  },
+  {
+    "path": "review-r2/module-06.png",
+    "sha256": "f78445ea1d7d1a0eb2108eb7a386c235fb2035fb8dec3af61752fa374dade1b4",
+    "identical": true
+  },
+  {
+    "path": "course/oxygen-curve.webp",
+    "sha256": "095fa88363d3c5c6a2ae45d1d881981cb04677a6d8f11e8bf8ab4c2d357756c4",
+    "identical": true
+  },
+  {
+    "path": "course/buffer.webp",
+    "sha256": "4187e5f3eb6ef1466dc2fc881931975078c0e4e6165ea526f1a795c8bc00dc5a",
+    "identical": true
+  },
+  {
+    "path": "course/obstruction.webp",
+    "sha256": "e7c70f77d8d4d2a5fb877b3a5eec873c18906a3cf5a649de84680ef1b87f3781",
+    "identical": true
+  },
+  {
+    "path": "course/neural-control.webp",
+    "sha256": "588ea54c08a3339d0633265ad76076bd38ea6272ed6f63e57f7f4e636461a626",
+    "identical": true
+  },
+  {
+    "path": "course/altitude.webp",
+    "sha256": "8865944bc14ee9e7b1e325629473241ff320bcb6c37eb60d03a648a32046f494",
+    "identical": true
+  },
+  {
+    "path": "course/overview.webp",
+    "sha256": "3499e615e773212757c12cb7c8765ac02f84eb7f52c1e216e74deed136f0ec24",
+    "identical": true
+  },
+  {
+    "path": "course/gas-pressures.webp",
+    "sha256": "a879ad792bc07154ad58c3d61c8041f49f825bca8e01a39ca09a5271d6e675b6",
+    "identical": true
+  },
+  {
+    "path": "course/volumes.webp",
+    "sha256": "7603a7078c65efd9e15869bcc8a7106337e0a7b9634c69853fede95fed07fd71",
+    "identical": true
+  },
+  {
+    "path": "course/blood.webp",
+    "sha256": "f981e7c17530f964f5fb63cc2fb605a43bc1de62620635596a29363466ce2885",
+    "identical": true
+  },
+  {
+    "path": "course/spirogram.webp",
+    "sha256": "02bebd08ec552c4923fbf6234735bbe2f9d81a1bba8087f20d9b4896f565a7e2",
+    "identical": true
+  },
+  {
+    "path": "course/gas-exchange.webp",
+    "sha256": "5c423d4e9cbe8a82821723e53786bd8ad80d38e376a85b9434cd9dc7c4b79541",
+    "identical": true
+  },
+  {
+    "path": "course/compliance.webp",
+    "sha256": "b42335d2368008a9e61deebade6126f85842d6496af8f203b2281c3c1a667141",
+    "identical": true
+  },
+  {
+    "path": "course/restriction.webp",
+    "sha256": "f6e85e74605c1ee08cc26183167f99cf3a7c08be25b93531d95b898e1bccb2dd",
+    "identical": true
+  },
+  {
+    "path": "course/motor-pathways.webp",
+    "sha256": "87d85984175a582ae3417ba8a011000ea38e133e4f192580fff6cd4aa3175360",
+    "identical": true
+  },
+  {
+    "path": "course/spectra.webp",
+    "sha256": "b3b5c2a34cc1ef351d0391c848efbdce33fa3702c6c8960c9a57ee4c24e532f7",
+    "identical": true
+  },
+  {
+    "path": "course/chemoreceptors.webp",
+    "sha256": "693690f0f4960a08dcfde8e6648045b9cabfde8ae4aead4e311cb4db26cb6d94",
+    "identical": true
+  },
+  {
+    "path": "course/inflation-reflex.webp",
+    "sha256": "ab3cb95da03ea6c4c3a898a283beb982ef06968696f4cd9aa0bae36be078e3da",
+    "identical": true
+  },
+  {
+    "path": "course/alveoli.webp",
+    "sha256": "63a804074b376b7224cbac648bf993144ce6409b7faeea289433df6f9d5805bf",
+    "identical": true
+  },
+  {
+    "path": "course/circulation.webp",
+    "sha256": "d291f768e043bdc4cff3d42f87a354257f79cd4d53b54781a56a222d46227ede",
+    "identical": true
+  },
+  {
+    "path": "course/diving.webp",
+    "sha256": "33c538202f12cd56a50a2970661c3519f38350ae2042ab97cd4b29643b320fcd",
+    "identical": true
+  },
+  {
+    "path": "module3/breathing-02.webp",
+    "sha256": "c0eaa0d88092220ccc91092e5856785680e23fc105d8cf609729286c160a86e5",
+    "identical": true
+  },
+  {
+    "path": "module3/breathing-00.webp",
+    "sha256": "09961515aa4e540c761f60539c66e17108025c730b78edeba6f801dc75b124a4",
+    "identical": true
+  },
+  {
+    "path": "module3/breathing-07.webp",
+    "sha256": "f3998491e00213e004e8c957c1f48301dc9043b8c80a9daa91659d8b31121405",
+    "identical": true
+  },
+  {
+    "path": "module3/thorax.webp",
+    "sha256": "06f91977c361251ef66336f22c48c1bafbff0c87e5c7d1dc93e0e0710d8c2cf5",
+    "identical": true
+  },
+  {
+    "path": "module3/breathing-06.webp",
+    "sha256": "b009ff3919dc57fd4e0627c211e37f3b9b8e245006a719d6fad8ed8c23f44b5e",
+    "identical": true
+  },
+  {
+    "path": "module3/donders.webp",
+    "sha256": "4ba5983dda81df74d21483fd20ad53d86566fa62af59eedd3a1bc50661c92009",
+    "identical": true
+  },
+  {
+    "path": "module3/breathing-01.webp",
+    "sha256": "1744ef20209d3a2572a277f49c4f07e14638cf543d68c0cc421c180072a7aff7",
+    "identical": true
+  },
+  {
+    "path": "module3/breathing-05.webp",
+    "sha256": "b8222d3f52eff6b43cc605523daa17374cc4c6730c9a662a9ed779120e87f17e",
+    "identical": true
+  },
+  {
+    "path": "module3/breathing-08.webp",
+    "sha256": "f19c6a5c2421b2c2a4007cddd3b88d2741f3b42c1c3db55777450e6d01a45422",
+    "identical": true
+  },
+  {
+    "path": "module3/breathing-03.webp",
+    "sha256": "ae9d3647bce22f9a56b2dff8fcbe4c224bf1ef420492694ba1e8c6318cebe834",
+    "identical": true
+  },
+  {
+    "path": "module3/breathing-09.webp",
+    "sha256": "2f0322b5815956ad4ed59922ad551b62e5ea52f1b163e8845526e91bf961a25e",
+    "identical": true
+  },
+  {
+    "path": "module3/breathing-04.webp",
+    "sha256": "3668accfc4fcd9d36d13f86de3c784fab428d4b4ecda6e98839bec88d2923804",
+    "identical": true
+  },
+  {
+    "path": "reflex-anatomy/chemo.webp",
+    "sha256": "d423f16caab55ef6fb5808d3739ceeca9928f2e3f80752b9390a40d4cd49453a",
+    "identical": true
+  },
+  {
+    "path": "reflex-anatomy/cough.webp",
+    "sha256": "7ac9f00f07c48deda5e8e2cba7501eea7b95db83900a34edd87922a0e3701e42",
+    "identical": true
+  },
+  {
+    "path": "reflex-anatomy/sneeze.webp",
+    "sha256": "da87a01fe6bae0fa1df721f499f6fb0d33dc6a51970cf55d1d64ee96a17536a5",
+    "identical": true
+  },
+  {
+    "path": "reflex-anatomy/hering.webp",
+    "sha256": "d0cc7094d0d763c0b3e6addaf3068878696f510da2a73b382ea53c4447842f4b",
+    "identical": true
+  },
+  {
+    "path": "reflex-anatomy/diving.webp",
+    "sha256": "ea149608209fcf6bac76fd8e682bbb228a7fc092eee6b4149644d5c0f60f90f5",
+    "identical": true
+  },
+  {
+    "path": "module2/respiratory-system.webp",
+    "sha256": "be142ab4e5a36ecbc09305bcf2cb6287f75c498438caf12aa44d069529fcb1dc",
+    "identical": true
+  },
+  {
+    "path": "module2/alveoli-sem.webp",
+    "sha256": "cf080cf27965e1941020591496562221d32e8758651b9c04575a32e5bb231b7e",
+    "identical": true
+  },
+  {
+    "path": "module2/patient.webp",
+    "sha256": "0c61143883f02ffe029404c9b0dd31e54f7025356624207aa5636665ca0596d7",
+    "identical": true
+  },
+  {
+    "path": "module2/mentor.webp",
+    "sha256": "0cccf4093d926a99c07057ac2267b05f7116d800d531b514b74f5a69dc24f325",
+    "identical": true
+  },
+  {
+    "path": "module2/respiratory-epithelium.webp",
+    "sha256": "e5288d15509839e67f13bc67bf3bc9366a8530d152dc1731632569a7d8a9986d",
+    "identical": true
+  }
+]

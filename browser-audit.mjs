@@ -1,4 +1,4 @@
-import {chromium} from '@playwright/test';
+const {chromium}=await import(process.env.BROWSER_PLAYWRIGHT_MODULE||'@playwright/test');
 import {createServer} from 'node:http';
 import {readFile,stat,writeFile} from 'node:fs/promises';
 import {resolve,extname,sep} from 'node:path';

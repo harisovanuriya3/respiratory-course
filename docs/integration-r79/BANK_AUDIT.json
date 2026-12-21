@@ -1,0 +1,290 @@
+{
+  "summary": {
+    "tests": 500,
+    "cases": 500,
+    "testModels": 213,
+    "caseModels": 364,
+    "sourceLinked": 144,
+    "supplementalTests": 68,
+    "supplementalCases": 76
+  },
+  "exactRussianPromptDuplicates": 0,
+  "examItems": 515,
+  "rows": [
+    {
+      "module": 1,
+      "title": "Введение в физиологию дыхания",
+      "tests": 20,
+      "cases": 20,
+      "testModels": 0,
+      "caseModels": 0,
+      "sourceLinked": 2,
+      "supplementalTests": 2,
+      "supplementalCases": 0
+    },
+    {
+      "module": 2,
+      "title": "Функциональная организация дыхательной системы",
+      "tests": 20,
+      "cases": 20,
+      "testModels": 4,
+      "caseModels": 4,
+      "sourceLinked": 8,
+      "supplementalTests": 4,
+      "supplementalCases": 4
+    },
+    {
+      "module": 3,
+      "title": "Дыхательные мышцы, грудная клетка и плевра",
+      "tests": 20,
+      "cases": 20,
+      "testModels": 4,
+      "caseModels": 16,
+      "sourceLinked": 8,
+      "supplementalTests": 4,
+      "supplementalCases": 4
+    },
+    {
+      "module": 4,
+      "title": "Механика вдоха и выдоха",
+      "tests": 20,
+      "cases": 20,
+      "testModels": 10,
+      "caseModels": 16,
+      "sourceLinked": 8,
+      "supplementalTests": 4,
+      "supplementalCases": 4
+    },
+    {
+      "module": 5,
+      "title": "Эластические свойства лёгких и сурфактант",
+      "tests": 20,
+      "cases": 20,
+      "testModels": 11,
+      "caseModels": 16,
+      "sourceLinked": 8,
+      "supplementalTests": 4,
+      "supplementalCases": 4
+    },
+    {
+      "module": 6,
+      "title": "Сопротивление дыхательных путей и работа дыхания",
+      "tests": 20,
+      "cases": 20,
+      "testModels": 11,
+      "caseModels": 16,
+      "sourceLinked": 8,
+      "supplementalTests": 4,
+      "supplementalCases": 4
+    },
+    {
+      "module": 7,
+      "title": "Лёгочные объёмы и ёмкости",
+      "tests": 20,
+      "cases": 20,
+      "testModels": 11,
+      "caseModels": 16,
+      "sourceLinked": 8,
+      "supplementalTests": 4,
+      "supplementalCases": 4
+    },
+    {
+      "module": 8,
+      "title": "Лёгочная и альвеолярная вентиляция",
+      "tests": 20,
+      "cases": 20,
+      "testModels": 11,
+      "caseModels": 16,
+      "sourceLinked": 8,
+      "supplementalTests": 4,
+      "supplementalCases": 4
+    },
+    {
+      "module": 9,
+      "title": "Диффузия газов: физические закономерности",
+      "tests": 20,
+      "cases": 20,
+      "testModels": 12,
+      "caseModels": 16,
+      "sourceLinked": 8,
+      "supplementalTests": 4,
+      "supplementalCases": 4
+    },
+    {
+      "module": 10,
+      "title": "Газовый состав воздуха и парциальные давления",
+      "tests": 20,
+      "cases": 20,
+      "testModels": 8,
+      "caseModels": 16,
+      "sourceLinked": 8,
+      "supplementalTests": 4,
+      "supplementalCases": 4
+    },
+    {
+      "module": 11,
+      "title": "Диффузия газов через аэрогематический барьер",
+      "tests": 20,
+      "cases": 20,
+      "testModels": 12,
+      "caseModels": 17,
+      "sourceLinked": 6,
+      "supplementalTests": 3,
+      "supplementalCases": 3
+    },
+    {
+      "module": 12,
+      "title": "Лёгочное кровообращение",
+      "tests": 20,
+      "cases": 20,
+      "testModels": 11,
+      "caseModels": 17,
+      "sourceLinked": 6,
+      "supplementalTests": 3,
+      "supplementalCases": 3
+    },
+    {
+      "module": 13,
+      "title": "Соотношение вентиляции и перфузии",
+      "tests": 20,
+      "cases": 20,
+      "testModels": 9,
+      "caseModels": 17,
+      "sourceLinked": 6,
+      "supplementalTests": 3,
+      "supplementalCases": 3
+    },
+    {
+      "module": 14,
+      "title": "Транспорт кислорода кровью",
+      "tests": 20,
+      "cases": 20,
+      "testModels": 7,
+      "caseModels": 17,
+      "sourceLinked": 6,
+      "supplementalTests": 3,
+      "supplementalCases": 3
+    },
+    {
+      "module": 15,
+      "title": "Транспорт углекислого газа кровью",
+      "tests": 20,
+      "cases": 20,
+      "testModels": 9,
+      "caseModels": 17,
+      "sourceLinked": 6,
+      "supplementalTests": 3,
+      "supplementalCases": 3
+    },
+    {
+      "module": 16,
+      "title": "Кислотно-основное состояние и дыхание",
+      "tests": 20,
+      "cases": 20,
+      "testModels": 8,
+      "caseModels": 18,
+      "sourceLinked": 4,
+      "supplementalTests": 2,
+      "supplementalCases": 2
+    },
+    {
+      "module": 17,
+      "title": "Центральная регуляция дыхания",
+      "tests": 20,
+      "cases": 20,
+      "testModels": 0,
+      "caseModels": 8,
+      "sourceLinked": 4,
+      "supplementalTests": 2,
+      "supplementalCases": 2
+    },
+    {
+      "module": 18,
+      "title": "Нервная регуляция дыхания",
+      "tests": 20,
+      "cases": 20,
+      "testModels": 0,
+      "caseModels": 0,
+      "sourceLinked": 4,
+      "supplementalTests": 2,
+      "supplementalCases": 2
+    },
+    {
+      "module": 19,
+      "title": "Химическая регуляция дыхания",
+      "tests": 20,
+      "cases": 20,
+      "testModels": 10,
+      "caseModels": 18,
+      "sourceLinked": 4,
+      "supplementalTests": 2,
+      "supplementalCases": 2
+    },
+    {
+      "module": 20,
+      "title": "Дыхание при физической нагрузке",
+      "tests": 20,
+      "cases": 20,
+      "testModels": 8,
+      "caseModels": 18,
+      "sourceLinked": 4,
+      "supplementalTests": 2,
+      "supplementalCases": 2
+    },
+    {
+      "module": 21,
+      "title": "Дыхание при гипоксии и в условиях высокогорья",
+      "tests": 20,
+      "cases": 20,
+      "testModels": 11,
+      "caseModels": 17,
+      "sourceLinked": 4,
+      "supplementalTests": 1,
+      "supplementalCases": 3
+    },
+    {
+      "module": 22,
+      "title": "Дыхание во сне и возрастные особенности",
+      "tests": 20,
+      "cases": 20,
+      "testModels": 11,
+      "caseModels": 17,
+      "sourceLinked": 4,
+      "supplementalTests": 1,
+      "supplementalCases": 3
+    },
+    {
+      "module": 23,
+      "title": "Дыхание в изменённых условиях среды",
+      "tests": 20,
+      "cases": 20,
+      "testModels": 11,
+      "caseModels": 17,
+      "sourceLinked": 4,
+      "supplementalTests": 1,
+      "supplementalCases": 3
+    },
+    {
+      "module": 24,
+      "title": "Методы исследования функций внешнего дыхания",
+      "tests": 20,
+      "cases": 20,
+      "testModels": 13,
+      "caseModels": 17,
+      "sourceLinked": 4,
+      "supplementalTests": 1,
+      "supplementalCases": 3
+    },
+    {
+      "module": 25,
+      "title": "Гипоксия и дыхательная недостаточность",
+      "tests": 20,
+      "cases": 20,
+      "testModels": 11,
+      "caseModels": 17,
+      "sourceLinked": 4,
+      "supplementalTests": 1,
+      "supplementalCases": 3
+    }
+  ]
+}

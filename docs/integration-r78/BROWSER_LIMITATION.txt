@@ -1,0 +1,1 @@
+Browser audit attempted with local Playwright and Chromium. Chromium launcher reports missing /usr/lib/chromium/chromium (exit 127). No browser interaction or visual pass was obtained. The previous browser logs are historical, not new evidence.

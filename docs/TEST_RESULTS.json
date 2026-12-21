@@ -132,6 +132,10 @@
     "passed": true
   },
   {
+    "file": "test-dlco-r78.mjs",
+    "passed": true
+  },
+  {
     "file": "test-exam-data.mjs",
     "passed": true
   },
@@ -193,6 +197,10 @@
   },
   {
     "file": "test-lab-brief-r77.mjs",
+    "passed": true
+  },
+  {
+    "file": "test-lab-report-r78.mjs",
     "passed": true
   },
   {
@@ -357,6 +365,10 @@
   },
   {
     "file": "test-r7-checkpoint.mjs",
+    "passed": true
+  },
+  {
+    "file": "test-r79-corrections.mjs",
     "passed": true
   },
   {

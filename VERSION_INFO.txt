@@ -1,8 +1,4 @@
-Respiratory course — R7.9 scientific concept-key and blood-gas audit checkpoint, 2026-12-21.
-Baseline: R7.8 remote 618686fa9e324c880fd482539d35b4225350a52d; continued without rollback.
-Semantic review of base concept prompts, keyed answers and explanations across all 25 modules; 75 theory trainer items and 25 reasoning exam items reviewed.
-RV/TLC restored as the keyed measurement on EN/KZ; LLN versus ULN corrected; Fick diffusion law distinguished from Fick perfusion principle; pulmonary exercise and altitude mechanisms clarified.
-Six fictional teaching blood-gas scenarios corrected across RU/EN/KZ. Existing patient encounters, all media and lecturer/avatar/voice code preserved.
-128 prior suites plus a new R7.9 regression; actual final results are in docs/science-r79/REPORT_RU.md and VERIFY_LOG.txt.
-Candidate for continued author review, not independent certification of every paragraph or translation. No main merge or production publication.
-source-revision.txt identifies the exact exported Git commit in git archive ZIPs.
+Respiratory physiology — R7.10, combined expert-audit release for public teaching access, 2026-12-21.
+Merges the two R7.9 lines (local archive and GitHub science review 9deef37d910ffbdabe2105a3207296a1c00e899d).
+25 modules x 17 sections, RU/EN/KZ; 500 tests, 500 cases, 144 supplemental items, 515 exam positions.
+See docs/release-r710/REPORT_RU.md and verification logs.

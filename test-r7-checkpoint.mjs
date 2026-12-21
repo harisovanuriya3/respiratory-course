@@ -51,14 +51,14 @@ let modelCount=0,newCount=0,preserved=0;
 for(let m=1;m<=25;m++)for(const mode of ['tests','cases']){
  const items=courseQuestions(m,mode);assert.equal(items.length,20);modelCount+=items.filter(q=>q.meta).length;
  if(m<21)continue;
- const extra=supplementalQuestions(m,mode);assert.equal(extra.length,1);assert.ok(extra[0].meta);preserved++;
+ const extra=supplementalQuestions(m,mode);assert.equal(extra.length,mode==='cases'?3:1);assert.ok(extra[0].meta);preserved++;
  for(const q of r7Questions[m][mode]){
   assert.ok(items.some(x=>x.id===q.id));assert.ok(Object.values(evidence).some(x=>x.url===q.reference.url));newCount++;
   for(let L=0;L<3;L++)assert.ok(q.q[L].length>20&&q.explain[L].length>35&&new Set(q.options.map(o=>o[L])).size===4);
  }
  for(let L=0;L<3;L++)assert.ok(courseAssessment(m,mode,L).includes('data-mode="supplemental-'+mode+'"'));
 }
-assert.equal(modelCount,587);assert.equal(newCount,10);assert.equal(preserved,10);
+assert.equal(modelCount,577);assert.equal(newCount,10);assert.equal(preserved,10);
 for(let L=0;L<3;L++){
  for(const render of [moduleTwentyOne,moduleTwentyTwo,moduleTwentyThree,moduleTwentyFour,moduleTwentyFive])assert.ok(render('interactive',L).includes('<svg'));
  assert.ok(moduleTwentyThree('interactive',L).includes('V₀'));

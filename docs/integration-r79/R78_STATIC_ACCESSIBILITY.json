@@ -1,0 +1,5802 @@
+[
+  {
+    "id": 1,
+    "lang": "RU",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": [
+      {
+        "name": "data-sketch-width",
+        "min": "2",
+        "max": "18",
+        "value": "4",
+        "step": null,
+        "label": ""
+      },
+      {
+        "name": "data-m1-vt",
+        "min": "200",
+        "max": "900",
+        "value": "500",
+        "step": "25",
+        "label": "VT (мл) 500"
+      },
+      {
+        "name": "data-m1-rate",
+        "min": "6",
+        "max": "35",
+        "value": "12",
+        "step": null,
+        "label": "f (/min) 12"
+      },
+      {
+        "name": "data-m1-vd",
+        "min": "75",
+        "max": "250",
+        "value": "150",
+        "step": "25",
+        "label": "VD (мл) 150"
+      },
+      {
+        "name": "data-m1-position",
+        "min": "0",
+        "max": "1000",
+        "value": "0",
+        "step": null,
+        "label": "Момент цикла"
+      },
+      {
+        "name": "data-fvc",
+        "min": "1.5",
+        "max": "6",
+        "value": "4",
+        "step": ".1",
+        "label": "FVC (L) 4.0"
+      },
+      {
+        "name": "data-ratio",
+        "min": "35",
+        "max": "90",
+        "value": "80",
+        "step": "1",
+        "label": "FEV₁/FVC (%) 80"
+      },
+      {
+        "name": "data-irv",
+        "min": "1000",
+        "max": "4000",
+        "value": "3000",
+        "step": "100",
+        "label": "IRV (mL) 3000"
+      },
+      {
+        "name": "data-erv",
+        "min": "400",
+        "max": "2000",
+        "value": "1100",
+        "step": "100",
+        "label": "ERV (mL) 1100"
+      },
+      {
+        "name": "data-rv",
+        "min": "600",
+        "max": "2000",
+        "value": "1200",
+        "step": "100",
+        "label": "RV (mL) 1200"
+      },
+      {
+        "name": "data-answer",
+        "min": "0",
+        "max": null,
+        "value": null,
+        "step": "50",
+        "label": ""
+      },
+      {
+        "name": "data-answer",
+        "min": "0",
+        "max": null,
+        "value": null,
+        "step": "50",
+        "label": ""
+      },
+      {
+        "name": "data-answer",
+        "min": "0",
+        "max": null,
+        "value": null,
+        "step": "50",
+        "label": ""
+      },
+      {
+        "name": "data-answer",
+        "min": "0",
+        "max": null,
+        "value": null,
+        "step": "50",
+        "label": ""
+      },
+      {
+        "name": "data-clinical-input",
+        "min": "0",
+        "max": null,
+        "value": "3.2",
+        "step": ".01",
+        "label": "FEV₁ (L)"
+      },
+      {
+        "name": "data-clinical-input",
+        "min": "0",
+        "max": null,
+        "value": "4",
+        "step": ".01",
+        "label": "FVC (L)"
+      },
+      {
+        "name": "data-clinical-input",
+        "min": "0",
+        "max": null,
+        "value": "0.70",
+        "step": ".01",
+        "label": "FEV₁/FVC LLN"
+      },
+      {
+        "name": "data-clinical-input",
+        "min": "0",
+        "max": null,
+        "value": "3.1",
+        "step": ".01",
+        "label": "FVC LLN (L)"
+      },
+      {
+        "name": "data-clinical-input",
+        "min": "0",
+        "max": null,
+        "value": "",
+        "step": ".01",
+        "label": "TLC (L)"
+      },
+      {
+        "name": "data-clinical-input",
+        "min": "0",
+        "max": null,
+        "value": "",
+        "step": ".01",
+        "label": "TLC LLN (L)"
+      }
+    ]
+  },
+  {
+    "id": 1,
+    "lang": "RU",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 1,
+    "lang": "RU",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 1,
+    "lang": "RU",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 1,
+    "lang": "RU",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 2,
+    "lang": "RU",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": [
+      {
+        "name": "data-sketch-width",
+        "min": "2",
+        "max": "18",
+        "value": "4",
+        "step": null,
+        "label": ""
+      },
+      {
+        "name": "data-param",
+        "min": "200",
+        "max": "1000",
+        "value": "500",
+        "step": "10",
+        "label": "VT · mL 500"
+      },
+      {
+        "name": "data-param",
+        "min": "6",
+        "max": "30",
+        "value": "12",
+        "step": "1",
+        "label": "f · min⁻¹ 12"
+      },
+      {
+        "name": "data-param",
+        "min": "50",
+        "max": "200",
+        "value": "150",
+        "step": "10",
+        "label": "VD · mL 150"
+      },
+      {
+        "name": "data-clinical-phase",
+        "min": "0",
+        "max": "1",
+        "value": "0",
+        "step": ".005",
+        "label": "Фаза анимации"
+      },
+      {
+        "name": "vt",
+        "min": "200",
+        "max": "1000",
+        "value": "500",
+        "step": "25",
+        "label": "Дыхательный объём (мл)500"
+      },
+      {
+        "name": "freq",
+        "min": "6",
+        "max": "35",
+        "value": "12",
+        "step": null,
+        "label": "Частота дыхания (/мин)12"
+      },
+      {
+        "name": "dead",
+        "min": "75",
+        "max": "250",
+        "value": "150",
+        "step": "25",
+        "label": "Мёртвое пространство (мл)150"
+      },
+      {
+        "name": "data-ds-vt",
+        "min": "200",
+        "max": "900",
+        "value": "500",
+        "step": "50",
+        "label": "Дыхательный объём, мл500"
+      },
+      {
+        "name": "data-ds-f",
+        "min": "6",
+        "max": "30",
+        "value": "12",
+        "step": "1",
+        "label": "Частота, в минуту12"
+      },
+      {
+        "name": "data-ds-vd",
+        "min": "50",
+        "max": "200",
+        "value": "150",
+        "step": "25",
+        "label": "Мёртвое пространство, мл150"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "lang": "RU",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 2,
+    "lang": "RU",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 2,
+    "lang": "RU",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 2,
+    "lang": "RU",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 3,
+    "lang": "RU",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": [
+      {
+        "name": "data-sketch-width",
+        "min": "2",
+        "max": "18",
+        "value": "4",
+        "step": null,
+        "label": ""
+      },
+      {
+        "name": "data-image-position",
+        "min": "0",
+        "max": "1000",
+        "value": "0",
+        "step": "1",
+        "label": "Момент цикла"
+      },
+      {
+        "name": "data-param",
+        "min": "-12",
+        "max": "-5",
+        "value": "-5",
+        "step": "0.5",
+        "label": "Ppl · cmH₂O -5"
+      },
+      {
+        "name": "data-param",
+        "min": "0.05",
+        "max": "0.3",
+        "value": "0.2",
+        "step": "0.01",
+        "label": "C · L/cmH₂O 0.2"
+      },
+      {
+        "name": "data-clinical-phase",
+        "min": "0",
+        "max": "1",
+        "value": "0",
+        "step": ".005",
+        "label": "Фаза анимации"
+      },
+      {
+        "name": "data-image-position",
+        "min": "0",
+        "max": "1000",
+        "value": "0",
+        "step": "1",
+        "label": "Момент цикла"
+      },
+      {
+        "name": "prediction",
+        "min": null,
+        "max": null,
+        "value": null,
+        "step": "0.1",
+        "label": "Ваш прогноз: Pₜₚ, см вод. ст."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "lang": "RU",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 3,
+    "lang": "RU",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 3,
+    "lang": "RU",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 3,
+    "lang": "RU",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 4,
+    "lang": "RU",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": [
+      {
+        "name": "data-sketch-width",
+        "min": "2",
+        "max": "18",
+        "value": "4",
+        "step": null,
+        "label": ""
+      },
+      {
+        "name": "data-image-position",
+        "min": "0",
+        "max": "1000",
+        "value": "0",
+        "step": "1",
+        "label": "Момент цикла"
+      },
+      {
+        "name": "data-param",
+        "min": "200",
+        "max": "1000",
+        "value": "500",
+        "step": "10",
+        "label": "VT · mL 500"
+      },
+      {
+        "name": "data-param",
+        "min": "6",
+        "max": "30",
+        "value": "12",
+        "step": "1",
+        "label": "f · min⁻¹ 12"
+      },
+      {
+        "name": "data-param",
+        "min": "50",
+        "max": "200",
+        "value": "150",
+        "step": "10",
+        "label": "VD · mL 150"
+      },
+      {
+        "name": "data-clinical-phase",
+        "min": "0",
+        "max": "1",
+        "value": "0",
+        "step": ".005",
+        "label": "Фаза анимации"
+      },
+      {
+        "name": "data-mechanics-param",
+        "min": "250",
+        "max": "800",
+        "value": "500",
+        "step": "50",
+        "label": "Дыхательный объём, мл500"
+      },
+      {
+        "name": "data-mechanics-param",
+        "min": "8",
+        "max": "24",
+        "value": "12",
+        "step": "1",
+        "label": "Частота, /мин12"
+      },
+      {
+        "name": "data-mechanics-param",
+        "min": "0.08",
+        "max": "0.3",
+        "value": "0.2",
+        "step": "0.01",
+        "label": "Комплаенс, л/см вод. ст.0.2"
+      },
+      {
+        "name": "data-mechanics-param",
+        "min": "1",
+        "max": "8",
+        "value": "2",
+        "step": "0.5",
+        "label": "Сопротивление, см вод. ст.·с/л2"
+      },
+      {
+        "name": "data-mechanics-position",
+        "min": "0",
+        "max": "1000",
+        "value": "0",
+        "step": "1",
+        "label": "Момент цикла: ручной просмотр"
+      },
+      {
+        "name": "prediction",
+        "min": "0",
+        "max": "30",
+        "value": null,
+        "step": "0.01",
+        "label": "Ваш прогноз |Palv|max, см вод. ст."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "lang": "RU",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 4,
+    "lang": "RU",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 4,
+    "lang": "RU",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 4,
+    "lang": "RU",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 5,
+    "lang": "RU",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": [
+      {
+        "name": "data-sketch-width",
+        "min": "2",
+        "max": "18",
+        "value": "4",
+        "step": null,
+        "label": ""
+      },
+      {
+        "name": "data-param",
+        "min": "5",
+        "max": "30",
+        "value": "10",
+        "step": "1",
+        "label": "T · mN/m 10"
+      },
+      {
+        "name": "data-param",
+        "min": "50",
+        "max": "200",
+        "value": "100",
+        "step": "5",
+        "label": "r · µm 100"
+      },
+      {
+        "name": "data-clinical-phase",
+        "min": "0",
+        "max": "1",
+        "value": "0",
+        "step": ".005",
+        "label": "Фаза анимации"
+      },
+      {
+        "name": "m5-pa",
+        "min": "-3",
+        "max": "3",
+        "value": "0",
+        "step": "0.5",
+        "label": "Palv (cm H₂O) 0"
+      },
+      {
+        "name": "m5-pp",
+        "min": "-12",
+        "max": "0",
+        "value": "-5",
+        "step": "0.5",
+        "label": "Ppl (cm H₂O) -5"
+      },
+      {
+        "name": "m5-c",
+        "min": "0.05",
+        "max": "0.30",
+        "value": "0.20",
+        "step": "0.01",
+        "label": "C (L/cm H₂O) 0.20"
+      },
+      {
+        "name": "mech-rate",
+        "min": "6",
+        "max": "30",
+        "value": "12",
+        "step": "1",
+        "label": "Частота, min⁻¹"
+      },
+      {
+        "name": "mech-drive",
+        "min": "3",
+        "max": "15",
+        "value": "8",
+        "step": ".5",
+        "label": "Мышечное давление, cmH₂O"
+      },
+      {
+        "name": "mech-resistance",
+        "min": "1",
+        "max": "10",
+        "value": "2",
+        "step": ".25",
+        "label": "Сопротивление, cmH₂O·s/L"
+      },
+      {
+        "name": "mech-compliance",
+        "min": ".03",
+        "max": ".16",
+        "value": ".1",
+        "step": ".005",
+        "label": "Растяжимость, L/cmH₂O"
+      },
+      {
+        "name": "data-volume",
+        "min": "100",
+        "max": "1000",
+        "value": "400",
+        "step": "50",
+        "label": "ΔV (мл) 400"
+      },
+      {
+        "name": "data-pressure",
+        "min": "1",
+        "max": "15",
+        "value": "4",
+        "step": "1",
+        "label": "ΔPtp (см вод. ст.) 4"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "lang": "RU",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 5,
+    "lang": "RU",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 5,
+    "lang": "RU",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 5,
+    "lang": "RU",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 6,
+    "lang": "RU",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": [
+      {
+        "name": "data-sketch-width",
+        "min": "2",
+        "max": "18",
+        "value": "4",
+        "step": null,
+        "label": ""
+      },
+      {
+        "name": "data-param",
+        "min": "0.4",
+        "max": "1.4",
+        "value": "1",
+        "step": "0.05",
+        "label": "r/r₀ 1"
+      },
+      {
+        "name": "data-clinical-phase",
+        "min": "0",
+        "max": "1",
+        "value": "0",
+        "step": ".005",
+        "label": "Фаза анимации"
+      },
+      {
+        "name": "six-radius",
+        "min": "40",
+        "max": "140",
+        "value": "100",
+        "step": "5",
+        "label": ""
+      },
+      {
+        "name": "data-radius",
+        "min": "0.5",
+        "max": "1.5",
+        "value": "1",
+        "step": "0.05",
+        "label": "Относительный радиус r/r₀ 1.00"
+      },
+      {
+        "name": "data-pressure",
+        "min": "0",
+        "max": "6",
+        "value": "2",
+        "step": "0.5",
+        "label": "ΔP (cm H₂O) 2"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "lang": "RU",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 6,
+    "lang": "RU",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 6,
+    "lang": "RU",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 6,
+    "lang": "RU",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 7,
+    "lang": "RU",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": [
+      {
+        "name": "data-sketch-width",
+        "min": "2",
+        "max": "18",
+        "value": "4",
+        "step": null,
+        "label": ""
+      },
+      {
+        "name": "data-image-position",
+        "min": "0",
+        "max": "1000",
+        "value": "0",
+        "step": "1",
+        "label": "Момент цикла"
+      },
+      {
+        "name": "data-param",
+        "min": "2",
+        "max": "6",
+        "value": "4",
+        "step": "0.1",
+        "label": "FVC · L 4"
+      },
+      {
+        "name": "data-param",
+        "min": "0.3",
+        "max": "2",
+        "value": "0.7",
+        "step": "0.1",
+        "label": "τ · s 0.7"
+      },
+      {
+        "name": "data-clinical-phase",
+        "min": "0",
+        "max": "1",
+        "value": "0",
+        "step": ".005",
+        "label": "Фаза анимации"
+      },
+      {
+        "name": "seven-vt",
+        "min": "250",
+        "max": "1000",
+        "value": "500",
+        "step": "50",
+        "label": "VT (мл / mL): 500"
+      },
+      {
+        "name": "seven-f",
+        "min": "6",
+        "max": "30",
+        "value": "12",
+        "step": null,
+        "label": "f (/мин / min): 12"
+      },
+      {
+        "name": "seven-vd",
+        "min": "100",
+        "max": "250",
+        "value": "150",
+        "step": "10",
+        "label": "VD (мл / mL): 150"
+      },
+      {
+        "name": "data-vt",
+        "min": "250",
+        "max": "1000",
+        "value": "500",
+        "step": "25",
+        "label": "VT (mL) 500"
+      },
+      {
+        "name": "data-irv",
+        "min": "500",
+        "max": "4000",
+        "value": "2500",
+        "step": "100",
+        "label": "IRV (mL) 2500"
+      },
+      {
+        "name": "data-erv",
+        "min": "200",
+        "max": "2000",
+        "value": "1100",
+        "step": "50",
+        "label": "ERV (mL) 1100"
+      },
+      {
+        "name": "data-rv",
+        "min": "300",
+        "max": "2500",
+        "value": "1200",
+        "step": "50",
+        "label": "RV (mL) 1200"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "lang": "RU",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 7,
+    "lang": "RU",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 7,
+    "lang": "RU",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 7,
+    "lang": "RU",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 8,
+    "lang": "RU",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": [
+      {
+        "name": "data-sketch-width",
+        "min": "2",
+        "max": "18",
+        "value": "4",
+        "step": null,
+        "label": ""
+      },
+      {
+        "name": "data-image-position",
+        "min": "0",
+        "max": "1000",
+        "value": "0",
+        "step": "1",
+        "label": "Момент цикла"
+      },
+      {
+        "name": "data-param",
+        "min": "200",
+        "max": "1000",
+        "value": "500",
+        "step": "10",
+        "label": "VT · mL 500"
+      },
+      {
+        "name": "data-param",
+        "min": "6",
+        "max": "30",
+        "value": "12",
+        "step": "1",
+        "label": "f · min⁻¹ 12"
+      },
+      {
+        "name": "data-param",
+        "min": "50",
+        "max": "200",
+        "value": "150",
+        "step": "10",
+        "label": "VD · mL 150"
+      },
+      {
+        "name": "data-clinical-phase",
+        "min": "0",
+        "max": "1",
+        "value": "0",
+        "step": ".005",
+        "label": "Фаза анимации"
+      },
+      {
+        "name": "eight-vt",
+        "min": "200",
+        "max": "1000",
+        "value": "500",
+        "step": "25",
+        "label": "VT (mL) 500"
+      },
+      {
+        "name": "eight-f",
+        "min": "6",
+        "max": "35",
+        "value": "12",
+        "step": null,
+        "label": "f (/min) 12"
+      },
+      {
+        "name": "eight-vd",
+        "min": "75",
+        "max": "250",
+        "value": "150",
+        "step": "5",
+        "label": "VD (mL) 150"
+      },
+      {
+        "name": "vt",
+        "min": "100",
+        "max": "1200",
+        "value": "500",
+        "step": "1",
+        "label": "Дыхательный объём (mL)"
+      },
+      {
+        "name": "dead",
+        "min": "0",
+        "max": "600",
+        "value": "150",
+        "step": "1",
+        "label": "Мёртвое пространство (mL)"
+      },
+      {
+        "name": "rate",
+        "min": "1",
+        "max": "60",
+        "value": "12",
+        "step": "1",
+        "label": "Частота дыхания (min⁻¹)"
+      },
+      {
+        "name": "vco2",
+        "min": "50",
+        "max": "1000",
+        "value": "200",
+        "step": "1",
+        "label": "Продукция CO₂ (STPD) (mL/min)"
+      },
+      {
+        "name": "data-vt",
+        "min": "200",
+        "max": "1000",
+        "value": "500",
+        "step": "25",
+        "label": "Дыхательный объём (мл) 500"
+      },
+      {
+        "name": "data-f",
+        "min": "6",
+        "max": "35",
+        "value": "12",
+        "step": "1",
+        "label": "Частота (/мин) 12"
+      },
+      {
+        "name": "data-vd",
+        "min": "50",
+        "max": "250",
+        "value": "150",
+        "step": "25",
+        "label": "Мёртвое пространство (мл) 150"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "lang": "RU",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 8,
+    "lang": "RU",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 8,
+    "lang": "RU",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 8,
+    "lang": "RU",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 9,
+    "lang": "RU",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": [
+      {
+        "name": "data-sketch-width",
+        "min": "2",
+        "max": "18",
+        "value": "4",
+        "step": null,
+        "label": ""
+      },
+      {
+        "name": "data-param",
+        "min": "0.2",
+        "max": "2",
+        "value": "1",
+        "step": "0.1",
+        "label": "A/A₀ 1"
+      },
+      {
+        "name": "data-param",
+        "min": "0.5",
+        "max": "4",
+        "value": "1",
+        "step": "0.1",
+        "label": "d/d₀ 1"
+      },
+      {
+        "name": "data-param",
+        "min": "0.2",
+        "max": "2",
+        "value": "1",
+        "step": "0.1",
+        "label": "ΔP/ΔP₀ 1"
+      },
+      {
+        "name": "data-clinical-phase",
+        "min": "0",
+        "max": "1",
+        "value": "0",
+        "step": ".005",
+        "label": "Фаза анимации"
+      },
+      {
+        "name": "nine-area",
+        "min": "30",
+        "max": "150",
+        "value": "100",
+        "step": null,
+        "label": "Площадь (% исходной): 100"
+      },
+      {
+        "name": "nine-thick",
+        "min": "50",
+        "max": "300",
+        "value": "100",
+        "step": null,
+        "label": "Толщина (% исходной): 100"
+      },
+      {
+        "name": "nine-grad",
+        "min": "20",
+        "max": "100",
+        "value": "60",
+        "step": null,
+        "label": "ΔPO₂ (мм рт. ст.): 60"
+      },
+      {
+        "name": "transfer-area",
+        "min": "0.1",
+        "max": "2",
+        "value": "1",
+        "step": "0.1",
+        "label": "Площадь относительно исходной (×)"
+      },
+      {
+        "name": "transfer-thickness",
+        "min": "0.1",
+        "max": "4",
+        "value": "1",
+        "step": "0.1",
+        "label": "Толщина относительно исходной (×)"
+      },
+      {
+        "name": "transfer-coefficient",
+        "min": "0.1",
+        "max": "3",
+        "value": "1",
+        "step": "0.1",
+        "label": "Коэффициент диффузии относительно исходного (×)"
+      },
+      {
+        "name": "transfer-gradient",
+        "min": "0",
+        "max": "120",
+        "value": "60",
+        "step": "1",
+        "label": "Градиент парциального давления (mmHg)"
+      },
+      {
+        "name": "data-a",
+        "min": "0.2",
+        "max": "2",
+        "value": "1",
+        "step": "0.1",
+        "label": "Относительная площадь A 1.0"
+      },
+      {
+        "name": "data-th",
+        "min": "0.5",
+        "max": "3",
+        "value": "1",
+        "step": "0.1",
+        "label": "Относительная толщина T 1.0"
+      },
+      {
+        "name": "data-g",
+        "min": "0",
+        "max": "2",
+        "value": "1",
+        "step": "0.1",
+        "label": "Относительный градиент ΔP 1.0"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "lang": "RU",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 9,
+    "lang": "RU",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 9,
+    "lang": "RU",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 9,
+    "lang": "RU",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 10,
+    "lang": "RU",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": [
+      {
+        "name": "data-sketch-width",
+        "min": "2",
+        "max": "18",
+        "value": "4",
+        "step": null,
+        "label": ""
+      },
+      {
+        "name": "data-param",
+        "min": "500",
+        "max": "800",
+        "value": "760",
+        "step": "10",
+        "label": "PB · mmHg 760"
+      },
+      {
+        "name": "data-param",
+        "min": "0.21",
+        "max": "0.6",
+        "value": "0.21",
+        "step": "0.01",
+        "label": "FiO₂ 0.21"
+      },
+      {
+        "name": "data-param",
+        "min": "25",
+        "max": "60",
+        "value": "40",
+        "step": "1",
+        "label": "PaCO₂ · mmHg 40"
+      },
+      {
+        "name": "data-clinical-phase",
+        "min": "0",
+        "max": "1",
+        "value": "0",
+        "step": ".005",
+        "label": "Фаза анимации"
+      },
+      {
+        "name": "data-ten",
+        "min": "450",
+        "max": "800",
+        "value": "760",
+        "step": "5",
+        "label": "Барометрическое давление, мм рт. ст.: 760"
+      },
+      {
+        "name": "data-ten",
+        "min": "15",
+        "max": "60",
+        "value": "21",
+        "step": "1",
+        "label": "FIO₂, %: 21"
+      },
+      {
+        "name": "data-ten",
+        "min": "20",
+        "max": "80",
+        "value": "40",
+        "step": "1",
+        "label": "PaCO₂, мм рт. ст.: 40"
+      },
+      {
+        "name": "data-ten",
+        "min": "0.7",
+        "max": "1",
+        "value": "0.8",
+        "step": "0.05",
+        "label": "Дыхательный коэффициент R: 0.8"
+      },
+      {
+        "name": "data-ten",
+        "min": "35",
+        "max": "110",
+        "value": "90",
+        "step": "1",
+        "label": "Измеренное PaO₂, мм рт. ст. (учебный пример): 90"
+      },
+      {
+        "name": "fio2",
+        "min": "0.1",
+        "max": "1",
+        "value": "0.21",
+        "step": "0.01",
+        "label": "Доля O₂ ()"
+      },
+      {
+        "name": "pb",
+        "min": "250",
+        "max": "800",
+        "value": "760",
+        "step": "1",
+        "label": "Барометрическое давление (mmHg)"
+      },
+      {
+        "name": "paco2",
+        "min": "10",
+        "max": "100",
+        "value": "40",
+        "step": "1",
+        "label": "Альвеолярное PCO₂ (mmHg)"
+      },
+      {
+        "name": "r",
+        "min": "0.6",
+        "max": "1.2",
+        "value": "0.8",
+        "step": "0.01",
+        "label": "Дыхательный коэффициент ()"
+      },
+      {
+        "name": "data-pb",
+        "min": "400",
+        "max": "800",
+        "value": "760",
+        "step": "10",
+        "label": "PB (mmHg) 760"
+      },
+      {
+        "name": "data-fi",
+        "min": "21",
+        "max": "60",
+        "value": "21",
+        "step": "1",
+        "label": "FiO₂ (%) 21"
+      },
+      {
+        "name": "data-co2",
+        "min": "20",
+        "max": "80",
+        "value": "40",
+        "step": "2",
+        "label": "PaCO₂ (mmHg) 40"
+      },
+      {
+        "name": "data-r",
+        "min": "0.7",
+        "max": "1",
+        "value": "0.8",
+        "step": "0.05",
+        "label": "R 0.8"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "lang": "RU",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 10,
+    "lang": "RU",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 10,
+    "lang": "RU",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 10,
+    "lang": "RU",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 11,
+    "lang": "RU",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": [
+      {
+        "name": "data-sketch-width",
+        "min": "2",
+        "max": "18",
+        "value": "4",
+        "step": null,
+        "label": ""
+      },
+      {
+        "name": "data-param",
+        "min": "0.2",
+        "max": "2",
+        "value": "1",
+        "step": "0.1",
+        "label": "A/A₀ 1"
+      },
+      {
+        "name": "data-param",
+        "min": "0.5",
+        "max": "4",
+        "value": "1",
+        "step": "0.1",
+        "label": "d/d₀ 1"
+      },
+      {
+        "name": "data-param",
+        "min": "0.2",
+        "max": "2",
+        "value": "1",
+        "step": "0.1",
+        "label": "ΔP/ΔP₀ 1"
+      },
+      {
+        "name": "data-clinical-phase",
+        "min": "0",
+        "max": "1",
+        "value": "0",
+        "step": ".005",
+        "label": "Фаза анимации"
+      },
+      {
+        "name": "data-dlco-dm",
+        "min": "10",
+        "max": "80",
+        "value": "40",
+        "step": "5",
+        "label": "Мембранная проводимость Dₘ (mL/min/mmHg): 40"
+      },
+      {
+        "name": "data-dlco-vc",
+        "min": "20",
+        "max": "120",
+        "value": "80",
+        "step": "5",
+        "label": "Объём капиллярной крови Vc (mL): 80"
+      },
+      {
+        "name": "data-e11",
+        "min": "30",
+        "max": "150",
+        "value": "100",
+        "step": null,
+        "label": "Относительная площадь, %: 100"
+      },
+      {
+        "name": "data-e11",
+        "min": "50",
+        "max": "300",
+        "value": "100",
+        "step": null,
+        "label": "Относительная толщина, %: 100"
+      },
+      {
+        "name": "data-e11",
+        "min": "10",
+        "max": "100",
+        "value": "60",
+        "step": null,
+        "label": "Градиент давления, мм рт. ст.: 60"
+      },
+      {
+        "name": "data-t",
+        "min": "0.15",
+        "max": "1.2",
+        "value": "0.75",
+        "step": "0.05",
+        "label": "Время контакта t (с) 0.75"
+      },
+      {
+        "name": "data-tau",
+        "min": "0.05",
+        "max": "0.5",
+        "value": "0.15",
+        "step": "0.05",
+        "label": "Условная постоянная времени τ (с) 0.15"
+      },
+      {
+        "name": "transfer-dm",
+        "min": "5",
+        "max": "120",
+        "value": "60",
+        "step": "1",
+        "label": "Мембранная проводимость Dm (mL/min/mmHg)"
+      },
+      {
+        "name": "transfer-theta",
+        "min": "0.1",
+        "max": "2",
+        "value": "0.8",
+        "step": "0.1",
+        "label": "Удельная скорость связывания CO, θ (mL CO/(mL blood·min·mmHg))"
+      },
+      {
+        "name": "transfer-vc",
+        "min": "10",
+        "max": "150",
+        "value": "75",
+        "step": "1",
+        "label": "Капиллярный объём крови Vc (mL)"
+      },
+      {
+        "name": "transfer-va",
+        "min": "1",
+        "max": "8",
+        "value": "6",
+        "step": "0.1",
+        "label": "Доступный альвеолярный объём VA (L)"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "lang": "RU",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 11,
+    "lang": "RU",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 11,
+    "lang": "RU",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 11,
+    "lang": "RU",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 12,
+    "lang": "RU",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": [
+      {
+        "name": "data-sketch-width",
+        "min": "2",
+        "max": "18",
+        "value": "4",
+        "step": null,
+        "label": ""
+      },
+      {
+        "name": "data-param",
+        "min": "20",
+        "max": "45",
+        "value": "25",
+        "step": "1",
+        "label": "mPAP · mmHg 25"
+      },
+      {
+        "name": "data-param",
+        "min": "5",
+        "max": "18",
+        "value": "10",
+        "step": "1",
+        "label": "PAWP · mmHg 10"
+      },
+      {
+        "name": "data-param",
+        "min": "3",
+        "max": "10",
+        "value": "5",
+        "step": "0.5",
+        "label": "CO · L/min 5"
+      },
+      {
+        "name": "data-clinical-phase",
+        "min": "0",
+        "max": "1",
+        "value": "0",
+        "step": ".005",
+        "label": "Фаза анимации"
+      },
+      {
+        "name": "data-k",
+        "min": "10",
+        "max": "45",
+        "value": "22",
+        "step": "1",
+        "label": "Среднее давление в лёгочной артерии, мм рт. ст.: 22"
+      },
+      {
+        "name": "data-k",
+        "min": "3",
+        "max": "20",
+        "value": "10",
+        "step": "1",
+        "label": "Давление заклинивания, мм рт. ст.: 10"
+      },
+      {
+        "name": "data-k",
+        "min": "2",
+        "max": "12",
+        "value": "4",
+        "step": "1",
+        "label": "Сердечный выброс, л/мин: 4"
+      },
+      {
+        "name": "data-mpap",
+        "min": "10",
+        "max": "60",
+        "value": "20",
+        "step": "1",
+        "label": "mPAP (mmHg) 20"
+      },
+      {
+        "name": "data-pawp",
+        "min": "0",
+        "max": "25",
+        "value": "8",
+        "step": "1",
+        "label": "PAWP (mmHg) 8"
+      },
+      {
+        "name": "data-co",
+        "min": "2",
+        "max": "12",
+        "value": "5",
+        "step": "0.5",
+        "label": "CO (L/min) 5"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "lang": "RU",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 12,
+    "lang": "RU",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 12,
+    "lang": "RU",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 12,
+    "lang": "RU",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 13,
+    "lang": "RU",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": [
+      {
+        "name": "data-sketch-width",
+        "min": "2",
+        "max": "18",
+        "value": "4",
+        "step": null,
+        "label": ""
+      },
+      {
+        "name": "data-param",
+        "min": "0",
+        "max": "10",
+        "value": "4",
+        "step": "0.5",
+        "label": "V̇A · L/min 4"
+      },
+      {
+        "name": "data-param",
+        "min": "1",
+        "max": "10",
+        "value": "5",
+        "step": "0.5",
+        "label": "Q̇ · L/min 5"
+      },
+      {
+        "name": "data-clinical-phase",
+        "min": "0",
+        "max": "1",
+        "value": "0",
+        "step": ".005",
+        "label": "Фаза анимации"
+      },
+      {
+        "name": "data-k",
+        "min": "0",
+        "max": "6",
+        "value": "4.2",
+        "step": "0.2",
+        "label": "Вентиляция A, л/мин: 4.2"
+      },
+      {
+        "name": "data-k",
+        "min": "0",
+        "max": "8",
+        "value": "5",
+        "step": "0.2",
+        "label": "Перфузия A, л/мин: 5"
+      },
+      {
+        "name": "data-k",
+        "min": "0",
+        "max": "6",
+        "value": "2",
+        "step": "0.2",
+        "label": "Вентиляция B, л/мин: 2"
+      },
+      {
+        "name": "data-k",
+        "min": "0",
+        "max": "8",
+        "value": "5",
+        "step": "0.2",
+        "label": "Перфузия B, л/мин: 5"
+      },
+      {
+        "name": "data-va",
+        "min": "0",
+        "max": "5",
+        "value": "2",
+        "step": "0.25",
+        "label": "VA (L/min) 2"
+      },
+      {
+        "name": "data-q",
+        "min": "0",
+        "max": "5",
+        "value": "2.5",
+        "step": "0.25",
+        "label": "Q (L/min) 2.5"
+      },
+      {
+        "name": "data-va",
+        "min": "0",
+        "max": "5",
+        "value": "2",
+        "step": "0.25",
+        "label": "VA (L/min) 2"
+      },
+      {
+        "name": "data-q",
+        "min": "0",
+        "max": "5",
+        "value": "2.5",
+        "step": "0.25",
+        "label": "Q (L/min) 2.5"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "lang": "RU",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 13,
+    "lang": "RU",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 13,
+    "lang": "RU",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 13,
+    "lang": "RU",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 14,
+    "lang": "RU",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": [
+      {
+        "name": "data-sketch-width",
+        "min": "2",
+        "max": "18",
+        "value": "4",
+        "step": null,
+        "label": ""
+      },
+      {
+        "name": "data-hb",
+        "min": "5",
+        "max": "20",
+        "value": "15",
+        "step": "0.5",
+        "label": "Hb (г/дл) 15"
+      },
+      {
+        "name": "data-sat",
+        "min": "60",
+        "max": "100",
+        "value": "98",
+        "step": "1",
+        "label": "SaO₂ (%) 98"
+      },
+      {
+        "name": "data-pao",
+        "min": "40",
+        "max": "150",
+        "value": "100",
+        "step": "5",
+        "label": "PaO₂ (мм рт. ст.) 100"
+      },
+      {
+        "name": "data-co",
+        "min": "2",
+        "max": "12",
+        "value": "5",
+        "step": "0.5",
+        "label": "CO (л/мин) 5"
+      },
+      {
+        "name": "data-param",
+        "min": "5",
+        "max": "18",
+        "value": "15",
+        "step": "0.5",
+        "label": "Hb · g/dL 15"
+      },
+      {
+        "name": "data-param",
+        "min": "70",
+        "max": "100",
+        "value": "98",
+        "step": "1",
+        "label": "SaO₂ · % 98"
+      },
+      {
+        "name": "data-param",
+        "min": "3",
+        "max": "10",
+        "value": "5",
+        "step": "0.5",
+        "label": "CO · L/min 5"
+      },
+      {
+        "name": "data-clinical-phase",
+        "min": "0",
+        "max": "1",
+        "value": "0",
+        "step": ".005",
+        "label": "Фаза анимации"
+      },
+      {
+        "name": "data-id",
+        "min": "18",
+        "max": "40",
+        "value": "26.6",
+        "step": "0.2",
+        "label": "P50, мм рт. ст.: 26.6"
+      },
+      {
+        "name": "data-id",
+        "min": "20",
+        "max": "120",
+        "value": "95",
+        "step": "1",
+        "label": "PaO₂, мм рт. ст.: 95"
+      },
+      {
+        "name": "data-id",
+        "min": "5",
+        "max": "20",
+        "value": "15",
+        "step": "0.5",
+        "label": "Гемоглобин, г/дл: 15"
+      },
+      {
+        "name": "data-id",
+        "min": "2",
+        "max": "10",
+        "value": "5",
+        "step": "0.5",
+        "label": "Сердечный выброс, л/мин: 5"
+      },
+      {
+        "name": "hb",
+        "min": "0",
+        "max": "22",
+        "value": "15",
+        "step": "0.1",
+        "label": "Гемоглобин (g/dL)"
+      },
+      {
+        "name": "sao2",
+        "min": "0",
+        "max": "100",
+        "value": "98",
+        "step": "1",
+        "label": "Сатурация (%)"
+      },
+      {
+        "name": "pao2",
+        "min": "0",
+        "max": "600",
+        "value": "100",
+        "step": "1",
+        "label": "Артериальное PO₂ (mmHg)"
+      },
+      {
+        "name": "co",
+        "min": "1",
+        "max": "20",
+        "value": "5",
+        "step": "0.1",
+        "label": "Сердечный выброс (L/min)"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "lang": "RU",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 14,
+    "lang": "RU",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 14,
+    "lang": "RU",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 14,
+    "lang": "RU",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 15,
+    "lang": "RU",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": [
+      {
+        "name": "data-sketch-width",
+        "min": "2",
+        "max": "18",
+        "value": "4",
+        "step": null,
+        "label": ""
+      },
+      {
+        "name": "data-param",
+        "min": "12",
+        "max": "36",
+        "value": "24",
+        "step": "1",
+        "label": "HCO₃⁻ · mmol/L 24"
+      },
+      {
+        "name": "data-param",
+        "min": "20",
+        "max": "80",
+        "value": "40",
+        "step": "1",
+        "label": "PaCO₂ · mmHg 40"
+      },
+      {
+        "name": "data-clinical-phase",
+        "min": "0",
+        "max": "1",
+        "value": "0",
+        "step": ".005",
+        "label": "Фаза анимации"
+      },
+      {
+        "name": "data-param",
+        "min": "100",
+        "max": "400",
+        "value": "200",
+        "step": "10",
+        "label": "Продукция CO₂ (мл/мин): 200"
+      },
+      {
+        "name": "data-param",
+        "min": "2",
+        "max": "10",
+        "value": "4.3",
+        "step": "0.1",
+        "label": "Альвеолярная вентиляция (л/мин): 4.3"
+      },
+      {
+        "name": "data-param",
+        "min": "10",
+        "max": "40",
+        "value": "24",
+        "step": "1",
+        "label": "Бикарбонат (ммоль/л): 24"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "lang": "RU",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 15,
+    "lang": "RU",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 15,
+    "lang": "RU",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 15,
+    "lang": "RU",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 16,
+    "lang": "RU",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": [
+      {
+        "name": "data-sketch-width",
+        "min": "2",
+        "max": "18",
+        "value": "4",
+        "step": null,
+        "label": ""
+      },
+      {
+        "name": "data-param",
+        "min": "12",
+        "max": "36",
+        "value": "24",
+        "step": "1",
+        "label": "HCO₃⁻ · mmol/L 24"
+      },
+      {
+        "name": "data-param",
+        "min": "20",
+        "max": "80",
+        "value": "40",
+        "step": "1",
+        "label": "PaCO₂ · mmHg 40"
+      },
+      {
+        "name": "data-clinical-phase",
+        "min": "0",
+        "max": "1",
+        "value": "0",
+        "step": ".005",
+        "label": "Фаза анимации"
+      },
+      {
+        "name": "data-param",
+        "min": "20",
+        "max": "80",
+        "value": "40",
+        "step": "1",
+        "label": "PaCO₂ (мм рт. ст.): 40"
+      },
+      {
+        "name": "data-param",
+        "min": "8",
+        "max": "40",
+        "value": "24",
+        "step": "1",
+        "label": "HCO₃⁻ (ммоль/л): 24"
+      },
+      {
+        "name": "data-param",
+        "min": "125",
+        "max": "155",
+        "value": "140",
+        "step": "1",
+        "label": "Na⁺ (ммоль/л): 140"
+      },
+      {
+        "name": "data-param",
+        "min": "85",
+        "max": "120",
+        "value": "104",
+        "step": "1",
+        "label": "Cl⁻ (ммоль/л): 104"
+      },
+      {
+        "name": "hco3",
+        "min": "4",
+        "max": "48",
+        "value": "24",
+        "step": "0.1",
+        "label": "Бикарбонат (mmol/L)"
+      },
+      {
+        "name": "paco2",
+        "min": "10",
+        "max": "100",
+        "value": "40",
+        "step": "1",
+        "label": "Артериальное PCO₂ (mmHg)"
+      },
+      {
+        "name": "data-co2",
+        "min": "20",
+        "max": "80",
+        "value": "40",
+        "step": "2",
+        "label": "PaCO₂ (mmHg) 40"
+      },
+      {
+        "name": "data-bic",
+        "min": "8",
+        "max": "45",
+        "value": "24",
+        "step": "1",
+        "label": "HCO₃⁻ (mmol/L) 24"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "lang": "RU",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 16,
+    "lang": "RU",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 16,
+    "lang": "RU",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 16,
+    "lang": "RU",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 17,
+    "lang": "RU",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": [
+      {
+        "name": "data-sketch-width",
+        "min": "2",
+        "max": "18",
+        "value": "4",
+        "step": null,
+        "label": ""
+      },
+      {
+        "name": "data-param",
+        "min": "6",
+        "max": "30",
+        "value": "12",
+        "step": "1",
+        "label": "f · min⁻¹ 12"
+      },
+      {
+        "name": "data-param",
+        "min": "0.2",
+        "max": "1",
+        "value": "1",
+        "step": "0.1",
+        "label": "Дыхательная команда · отн. ед. 1"
+      },
+      {
+        "name": "data-clinical-phase",
+        "min": "0",
+        "max": "1",
+        "value": "0",
+        "step": ".005",
+        "label": "Фаза анимации"
+      },
+      {
+        "name": "reg-co2",
+        "min": "25",
+        "max": "75",
+        "value": "40",
+        "step": "1",
+        "label": "PaCO₂ 40 mmHg"
+      },
+      {
+        "name": "reg-o2",
+        "min": "35",
+        "max": "110",
+        "value": "95",
+        "step": "1",
+        "label": "PaO₂ 95 mmHg"
+      },
+      {
+        "name": "reg-ph",
+        "min": "7.20",
+        "max": "7.60",
+        "value": "7.40",
+        "step": "0.01",
+        "label": "pH артериальной крови 7.40"
+      },
+      {
+        "name": "deep-co2",
+        "min": "25",
+        "max": "70",
+        "value": "40",
+        "step": null,
+        "label": "PaCO₂, мм рт. ст.: 40"
+      },
+      {
+        "name": "deep-o2",
+        "min": "35",
+        "max": "110",
+        "value": "95",
+        "step": null,
+        "label": "PaO₂, мм рт. ст.: 95"
+      },
+      {
+        "name": "data-receptor-intensity",
+        "min": "0",
+        "max": "100",
+        "value": "50",
+        "step": "10",
+        "label": "Условная сила раздражителя 50%"
+      },
+      {
+        "name": "rf-co2",
+        "min": "25",
+        "max": "70",
+        "value": "40",
+        "step": "1",
+        "label": "PaCO₂ (мм рт. ст.): 40"
+      },
+      {
+        "name": "rf-o2",
+        "min": "40",
+        "max": "110",
+        "value": "95",
+        "step": "1",
+        "label": "PaO₂ (мм рт. ст.): 95"
+      },
+      {
+        "name": "rf-stretch",
+        "min": "0",
+        "max": "100",
+        "value": "20",
+        "step": "1",
+        "label": "Растяжение лёгких (условная шкала): 20"
+      },
+      {
+        "name": "rf-move",
+        "min": "0",
+        "max": "100",
+        "value": "10",
+        "step": "1",
+        "label": "Движение / проприоцепция: 10"
+      },
+      {
+        "name": "hs-co2",
+        "min": "25",
+        "max": "75",
+        "value": "40",
+        "step": "1",
+        "label": "PaCO₂, мм рт. ст. 40"
+      },
+      {
+        "name": "hs-o2",
+        "min": "35",
+        "max": "110",
+        "value": "95",
+        "step": "1",
+        "label": "PaO₂, мм рт. ст. 95"
+      },
+      {
+        "name": "rba-strength",
+        "min": "0",
+        "max": "100",
+        "value": "100",
+        "step": "5",
+        "label": "Условная активация 100%"
+      },
+      {
+        "name": "data-p",
+        "min": "120",
+        "max": "400",
+        "value": "200",
+        "step": "10",
+        "label": "Продукция CO₂, мл/мин: 200"
+      },
+      {
+        "name": "data-p",
+        "min": "2",
+        "max": "10",
+        "value": "4.5",
+        "step": "0.1",
+        "label": "Базовая альвеолярная вентиляция, л/мин: 4.5"
+      },
+      {
+        "name": "data-p",
+        "min": "0",
+        "max": "0.15",
+        "value": "0.045",
+        "step": "0.005",
+        "label": "Чувствительность ответа, л/(мин·мм рт. ст.): 0.045"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "lang": "RU",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 17,
+    "lang": "RU",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 17,
+    "lang": "RU",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 17,
+    "lang": "RU",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 18,
+    "lang": "RU",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": [
+      {
+        "name": "data-sketch-width",
+        "min": "2",
+        "max": "18",
+        "value": "4",
+        "step": null,
+        "label": ""
+      },
+      {
+        "name": "data-param",
+        "min": "6",
+        "max": "30",
+        "value": "12",
+        "step": "1",
+        "label": "f · min⁻¹ 12"
+      },
+      {
+        "name": "data-param",
+        "min": "0.2",
+        "max": "1",
+        "value": "1",
+        "step": "0.1",
+        "label": "Дыхательная команда · отн. ед. 1"
+      },
+      {
+        "name": "data-clinical-phase",
+        "min": "0",
+        "max": "1",
+        "value": "0",
+        "step": ".005",
+        "label": "Фаза анимации"
+      },
+      {
+        "name": "rba-strength",
+        "min": "0",
+        "max": "100",
+        "value": "100",
+        "step": "5",
+        "label": "Условная активация 100%"
+      },
+      {
+        "name": "data-range",
+        "min": "250",
+        "max": "1400",
+        "value": "500",
+        "step": "50",
+        "label": "Дыхательный объём, мл: 500"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "lang": "RU",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 18,
+    "lang": "RU",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 18,
+    "lang": "RU",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 18,
+    "lang": "RU",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 19,
+    "lang": "RU",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": [
+      {
+        "name": "data-sketch-width",
+        "min": "2",
+        "max": "18",
+        "value": "4",
+        "step": null,
+        "label": ""
+      },
+      {
+        "name": "data-param",
+        "min": "500",
+        "max": "800",
+        "value": "760",
+        "step": "10",
+        "label": "PB · mmHg 760"
+      },
+      {
+        "name": "data-param",
+        "min": "0.21",
+        "max": "0.6",
+        "value": "0.21",
+        "step": "0.01",
+        "label": "FiO₂ 0.21"
+      },
+      {
+        "name": "data-param",
+        "min": "25",
+        "max": "60",
+        "value": "40",
+        "step": "1",
+        "label": "PaCO₂ · mmHg 40"
+      },
+      {
+        "name": "data-clinical-phase",
+        "min": "0",
+        "max": "1",
+        "value": "0",
+        "step": ".005",
+        "label": "Фаза анимации"
+      },
+      {
+        "name": "rba-strength",
+        "min": "0",
+        "max": "100",
+        "value": "100",
+        "step": "5",
+        "label": "Условная активация 100%"
+      },
+      {
+        "name": "data-p",
+        "min": "150",
+        "max": "350",
+        "value": "200",
+        "step": "10",
+        "label": "V̇CO₂ (mL/min)"
+      },
+      {
+        "name": "data-p",
+        "min": "2",
+        "max": "10",
+        "value": "4.3",
+        "step": "0.1",
+        "label": "V̇A (L/min)"
+      },
+      {
+        "name": "data-p",
+        "min": "35",
+        "max": "105",
+        "value": "95",
+        "step": "5",
+        "label": "PaO₂ (mmHg)"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "lang": "RU",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 19,
+    "lang": "RU",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 19,
+    "lang": "RU",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 19,
+    "lang": "RU",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 20,
+    "lang": "RU",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": [
+      {
+        "name": "data-sketch-width",
+        "min": "2",
+        "max": "18",
+        "value": "4",
+        "step": null,
+        "label": ""
+      },
+      {
+        "name": "data-param",
+        "min": "250",
+        "max": "3000",
+        "value": "1000",
+        "step": "50",
+        "label": "V̇O₂ · mL/min 1000"
+      },
+      {
+        "name": "data-param",
+        "min": "4",
+        "max": "15",
+        "value": "10",
+        "step": "0.5",
+        "label": "CaO₂−CvO₂ · mL/dL 10"
+      },
+      {
+        "name": "data-clinical-phase",
+        "min": "0",
+        "max": "1",
+        "value": "0",
+        "step": ".005",
+        "label": "Фаза анимации"
+      },
+      {
+        "name": "data-in",
+        "min": "0.5",
+        "max": "3",
+        "value": "1.5",
+        "step": "0.1",
+        "label": "VT (л):"
+      },
+      {
+        "name": "data-in",
+        "min": "10",
+        "max": "55",
+        "value": "30",
+        "step": "1",
+        "label": "f (/мин):"
+      },
+      {
+        "name": "data-in",
+        "min": "0.1",
+        "max": "0.35",
+        "value": "0.2",
+        "step": "0.01",
+        "label": "VD (л):"
+      },
+      {
+        "name": "data-in",
+        "min": "0.3",
+        "max": "4",
+        "value": "2",
+        "step": "0.1",
+        "label": "V̇O₂ (л/мин):"
+      },
+      {
+        "name": "data-in",
+        "min": "0.2",
+        "max": "5",
+        "value": "2.2",
+        "step": "0.1",
+        "label": "V̇CO₂ (л/мин):"
+      },
+      {
+        "name": "data-in",
+        "min": "60",
+        "max": "190",
+        "value": "150",
+        "step": "5",
+        "label": "ЧСС (/мин):"
+      },
+      {
+        "name": "data-vo2",
+        "min": "0.2",
+        "max": "4",
+        "value": "1.5",
+        "step": "0.1",
+        "label": "VO₂ (L/min) 1.5"
+      },
+      {
+        "name": "data-vco2",
+        "min": "0.1",
+        "max": "5",
+        "value": "1.2",
+        "step": "0.1",
+        "label": "VCO₂ (L/min) 1.2"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "lang": "RU",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 20,
+    "lang": "RU",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 20,
+    "lang": "RU",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 20,
+    "lang": "RU",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 21,
+    "lang": "RU",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": [
+      {
+        "name": "data-sketch-width",
+        "min": "2",
+        "max": "18",
+        "value": "4",
+        "step": null,
+        "label": ""
+      },
+      {
+        "name": "data-param",
+        "min": "500",
+        "max": "800",
+        "value": "760",
+        "step": "10",
+        "label": "PB · mmHg 760"
+      },
+      {
+        "name": "data-param",
+        "min": "0.21",
+        "max": "0.6",
+        "value": "0.21",
+        "step": "0.01",
+        "label": "FiO₂ 0.21"
+      },
+      {
+        "name": "data-param",
+        "min": "25",
+        "max": "60",
+        "value": "40",
+        "step": "1",
+        "label": "PaCO₂ · mmHg 40"
+      },
+      {
+        "name": "data-clinical-phase",
+        "min": "0",
+        "max": "1",
+        "value": "0",
+        "step": ".005",
+        "label": "Фаза анимации"
+      },
+      {
+        "name": "data-param",
+        "min": "380",
+        "max": "760",
+        "value": "560",
+        "step": "10",
+        "label": "Барометрическое давление 560"
+      },
+      {
+        "name": "data-param",
+        "min": "20",
+        "max": "50",
+        "value": "30",
+        "step": "1",
+        "label": "PaCO₂ 30"
+      },
+      {
+        "name": "data-param",
+        "min": "21",
+        "max": "40",
+        "value": "21",
+        "step": "1",
+        "label": "FiO₂ 21"
+      },
+      {
+        "name": "data-pb",
+        "min": "400",
+        "max": "800",
+        "value": "760",
+        "step": "10",
+        "label": "Барометрическое давление PB (mmHg) 760"
+      },
+      {
+        "name": "data-co2",
+        "min": "20",
+        "max": "60",
+        "value": "40",
+        "step": "2",
+        "label": "PaCO₂ (mmHg) 40"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "lang": "RU",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 21,
+    "lang": "RU",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 21,
+    "lang": "RU",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 21,
+    "lang": "RU",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 22,
+    "lang": "RU",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": [
+      {
+        "name": "data-sketch-width",
+        "min": "2",
+        "max": "18",
+        "value": "4",
+        "step": null,
+        "label": ""
+      },
+      {
+        "name": "data-param",
+        "min": "0",
+        "max": "1",
+        "value": "1",
+        "step": "0.1",
+        "label": "Дыхательная команда · отн. ед. 1"
+      },
+      {
+        "name": "data-param",
+        "min": "0",
+        "max": "1",
+        "value": "1",
+        "step": "0.1",
+        "label": "Проходимость · отн. ед. 1"
+      },
+      {
+        "name": "data-clinical-phase",
+        "min": "0",
+        "max": "1",
+        "value": "0",
+        "step": ".005",
+        "label": "Фаза анимации"
+      },
+      {
+        "name": "data-param",
+        "min": "2",
+        "max": "9",
+        "value": "4.3",
+        "step": "0.1",
+        "label": "V̇A (L/min) 4.3"
+      },
+      {
+        "name": "data-param",
+        "min": "120",
+        "max": "350",
+        "value": "200",
+        "step": "10",
+        "label": "V̇CO₂ (mL/min) 200"
+      },
+      {
+        "name": "data-param",
+        "min": "0",
+        "max": "180",
+        "value": "60",
+        "step": "5",
+        "label": "События 60"
+      },
+      {
+        "name": "data-param",
+        "min": "2",
+        "max": "10",
+        "value": "6",
+        "step": "0.5",
+        "label": "Часы сна 6"
+      },
+      {
+        "name": "data-events",
+        "min": "0",
+        "max": "150",
+        "value": "40",
+        "step": "5",
+        "label": "Число апноэ и гипопноэ 40"
+      },
+      {
+        "name": "data-minutes",
+        "min": "60",
+        "max": "600",
+        "value": "300",
+        "step": "30",
+        "label": "Фактический сон (мин) 300"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "lang": "RU",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 22,
+    "lang": "RU",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 22,
+    "lang": "RU",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 22,
+    "lang": "RU",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 23,
+    "lang": "RU",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": [
+      {
+        "name": "data-sketch-width",
+        "min": "2",
+        "max": "18",
+        "value": "4",
+        "step": null,
+        "label": ""
+      },
+      {
+        "name": "data-param",
+        "min": "1",
+        "max": "4",
+        "value": "1",
+        "step": "0.1",
+        "label": "P₂/P₁ 1"
+      },
+      {
+        "name": "data-param",
+        "min": "1",
+        "max": "6",
+        "value": "3",
+        "step": "0.1",
+        "label": "V₁ · L 3"
+      },
+      {
+        "name": "data-clinical-phase",
+        "min": "0",
+        "max": "1",
+        "value": "0",
+        "step": ".005",
+        "label": "Фаза анимации"
+      },
+      {
+        "name": "data-p",
+        "min": "0",
+        "max": "40",
+        "value": "10",
+        "step": "1",
+        "label": "Глубина (м) 10"
+      },
+      {
+        "name": "data-p",
+        "min": "0.16",
+        "max": "0.40",
+        "value": "0.21",
+        "step": "0.01",
+        "label": "FiO₂ 0.21"
+      },
+      {
+        "name": "data-p",
+        "min": "1",
+        "max": "6",
+        "value": "3",
+        "step": "0.5",
+        "label": "Объём замкнутого газа на поверхности (л) 3"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "lang": "RU",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 23,
+    "lang": "RU",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 23,
+    "lang": "RU",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 23,
+    "lang": "RU",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 24,
+    "lang": "RU",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": [
+      {
+        "name": "data-sketch-width",
+        "min": "2",
+        "max": "18",
+        "value": "4",
+        "step": null,
+        "label": ""
+      },
+      {
+        "name": "data-param",
+        "min": "2",
+        "max": "6",
+        "value": "4",
+        "step": "0.1",
+        "label": "FVC · L 4"
+      },
+      {
+        "name": "data-param",
+        "min": "0.3",
+        "max": "2",
+        "value": "0.7",
+        "step": "0.1",
+        "label": "τ · s 0.7"
+      },
+      {
+        "name": "data-clinical-phase",
+        "min": "0",
+        "max": "1",
+        "value": "0",
+        "step": ".005",
+        "label": "Фаза анимации"
+      },
+      {
+        "name": "data-input",
+        "min": "0.5",
+        "max": "5",
+        "value": "1.8",
+        "step": "0.1",
+        "label": "FEV₁ (L): 1.8"
+      },
+      {
+        "name": "data-input",
+        "min": "1",
+        "max": "7",
+        "value": "3.2",
+        "step": "0.1",
+        "label": "FVC (L): 3.2"
+      },
+      {
+        "name": "data-input",
+        "min": "2",
+        "max": "9",
+        "value": "5.5",
+        "step": "0.1",
+        "label": "TLC (L): 5.5"
+      },
+      {
+        "name": "data-input",
+        "min": "0.5",
+        "max": "5",
+        "value": "1.8",
+        "step": "0.1",
+        "label": "RV (L): 1.8"
+      },
+      {
+        "name": "data-fvc",
+        "min": "1",
+        "max": "7",
+        "value": "4",
+        "step": "0.1",
+        "label": "FVC (L) 4.0"
+      },
+      {
+        "name": "data-target",
+        "min": "30",
+        "max": "100",
+        "value": "80",
+        "step": "1",
+        "label": "FEV₁ / FVC (%) 80"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "lang": "RU",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 24,
+    "lang": "RU",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 24,
+    "lang": "RU",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 24,
+    "lang": "RU",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 25,
+    "lang": "RU",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": [
+      {
+        "name": "data-sketch-width",
+        "min": "2",
+        "max": "18",
+        "value": "4",
+        "step": null,
+        "label": ""
+      },
+      {
+        "name": "data-param",
+        "min": "5",
+        "max": "18",
+        "value": "15",
+        "step": "0.5",
+        "label": "Hb · g/dL 15"
+      },
+      {
+        "name": "data-param",
+        "min": "70",
+        "max": "100",
+        "value": "98",
+        "step": "1",
+        "label": "SaO₂ · % 98"
+      },
+      {
+        "name": "data-param",
+        "min": "3",
+        "max": "10",
+        "value": "5",
+        "step": "0.5",
+        "label": "CO · L/min 5"
+      },
+      {
+        "name": "data-clinical-phase",
+        "min": "0",
+        "max": "1",
+        "value": "0",
+        "step": ".005",
+        "label": "Фаза анимации"
+      },
+      {
+        "name": "data-input",
+        "min": "5",
+        "max": "20",
+        "value": "15",
+        "step": "0.5",
+        "label": "Hb (g/dL): 15"
+      },
+      {
+        "name": "data-input",
+        "min": "60",
+        "max": "100",
+        "value": "98",
+        "step": "1",
+        "label": "SaO₂ (%): 98"
+      },
+      {
+        "name": "data-input",
+        "min": "40",
+        "max": "140",
+        "value": "95",
+        "step": "1",
+        "label": "PaO₂ (mmHg): 95"
+      },
+      {
+        "name": "data-input",
+        "min": "2",
+        "max": "10",
+        "value": "5",
+        "step": "0.5",
+        "label": "Сердечный выброс (л/мин): 5"
+      },
+      {
+        "name": "data-input",
+        "min": "20",
+        "max": "80",
+        "value": "40",
+        "step": "1",
+        "label": "PaCO₂ (mmHg): 40"
+      },
+      {
+        "name": "data-input",
+        "min": "21",
+        "max": "60",
+        "value": "21",
+        "step": "1",
+        "label": "FiO₂ (%): 21"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "lang": "RU",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 25,
+    "lang": "RU",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 25,
+    "lang": "RU",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 25,
+    "lang": "RU",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 1,
+    "lang": "EN",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 1,
+    "lang": "EN",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 1,
+    "lang": "EN",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 1,
+    "lang": "EN",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 1,
+    "lang": "EN",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 2,
+    "lang": "EN",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 2,
+    "lang": "EN",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 2,
+    "lang": "EN",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 2,
+    "lang": "EN",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 2,
+    "lang": "EN",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 3,
+    "lang": "EN",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 3,
+    "lang": "EN",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 3,
+    "lang": "EN",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 3,
+    "lang": "EN",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 3,
+    "lang": "EN",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 4,
+    "lang": "EN",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 4,
+    "lang": "EN",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 4,
+    "lang": "EN",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 4,
+    "lang": "EN",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 4,
+    "lang": "EN",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 5,
+    "lang": "EN",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 5,
+    "lang": "EN",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 5,
+    "lang": "EN",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 5,
+    "lang": "EN",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 5,
+    "lang": "EN",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 6,
+    "lang": "EN",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 6,
+    "lang": "EN",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 6,
+    "lang": "EN",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 6,
+    "lang": "EN",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 6,
+    "lang": "EN",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 7,
+    "lang": "EN",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 7,
+    "lang": "EN",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 7,
+    "lang": "EN",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 7,
+    "lang": "EN",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 7,
+    "lang": "EN",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 8,
+    "lang": "EN",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 8,
+    "lang": "EN",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 8,
+    "lang": "EN",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 8,
+    "lang": "EN",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 8,
+    "lang": "EN",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 9,
+    "lang": "EN",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 9,
+    "lang": "EN",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 9,
+    "lang": "EN",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 9,
+    "lang": "EN",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 9,
+    "lang": "EN",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 10,
+    "lang": "EN",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 10,
+    "lang": "EN",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 10,
+    "lang": "EN",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 10,
+    "lang": "EN",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 10,
+    "lang": "EN",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 11,
+    "lang": "EN",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 11,
+    "lang": "EN",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 11,
+    "lang": "EN",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 11,
+    "lang": "EN",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 11,
+    "lang": "EN",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 12,
+    "lang": "EN",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 12,
+    "lang": "EN",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 12,
+    "lang": "EN",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 12,
+    "lang": "EN",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 12,
+    "lang": "EN",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 13,
+    "lang": "EN",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 13,
+    "lang": "EN",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 13,
+    "lang": "EN",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 13,
+    "lang": "EN",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 13,
+    "lang": "EN",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 14,
+    "lang": "EN",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 14,
+    "lang": "EN",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 14,
+    "lang": "EN",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 14,
+    "lang": "EN",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 14,
+    "lang": "EN",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 15,
+    "lang": "EN",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 15,
+    "lang": "EN",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 15,
+    "lang": "EN",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 15,
+    "lang": "EN",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 15,
+    "lang": "EN",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 16,
+    "lang": "EN",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 16,
+    "lang": "EN",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 16,
+    "lang": "EN",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 16,
+    "lang": "EN",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 16,
+    "lang": "EN",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 17,
+    "lang": "EN",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 17,
+    "lang": "EN",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 17,
+    "lang": "EN",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 17,
+    "lang": "EN",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 17,
+    "lang": "EN",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 18,
+    "lang": "EN",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 18,
+    "lang": "EN",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 18,
+    "lang": "EN",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 18,
+    "lang": "EN",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 18,
+    "lang": "EN",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 19,
+    "lang": "EN",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 19,
+    "lang": "EN",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 19,
+    "lang": "EN",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 19,
+    "lang": "EN",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 19,
+    "lang": "EN",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 20,
+    "lang": "EN",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 20,
+    "lang": "EN",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 20,
+    "lang": "EN",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 20,
+    "lang": "EN",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 20,
+    "lang": "EN",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 21,
+    "lang": "EN",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 21,
+    "lang": "EN",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 21,
+    "lang": "EN",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 21,
+    "lang": "EN",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 21,
+    "lang": "EN",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 22,
+    "lang": "EN",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 22,
+    "lang": "EN",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 22,
+    "lang": "EN",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 22,
+    "lang": "EN",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 22,
+    "lang": "EN",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 23,
+    "lang": "EN",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 23,
+    "lang": "EN",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 23,
+    "lang": "EN",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 23,
+    "lang": "EN",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 23,
+    "lang": "EN",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 24,
+    "lang": "EN",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 24,
+    "lang": "EN",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 24,
+    "lang": "EN",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 24,
+    "lang": "EN",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 24,
+    "lang": "EN",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 25,
+    "lang": "EN",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 25,
+    "lang": "EN",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 25,
+    "lang": "EN",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 25,
+    "lang": "EN",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 25,
+    "lang": "EN",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 1,
+    "lang": "KZ",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 1,
+    "lang": "KZ",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 1,
+    "lang": "KZ",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 1,
+    "lang": "KZ",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 1,
+    "lang": "KZ",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 2,
+    "lang": "KZ",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 2,
+    "lang": "KZ",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 2,
+    "lang": "KZ",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 2,
+    "lang": "KZ",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 2,
+    "lang": "KZ",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 3,
+    "lang": "KZ",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 3,
+    "lang": "KZ",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 3,
+    "lang": "KZ",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 3,
+    "lang": "KZ",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 3,
+    "lang": "KZ",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 4,
+    "lang": "KZ",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 4,
+    "lang": "KZ",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 4,
+    "lang": "KZ",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 4,
+    "lang": "KZ",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 4,
+    "lang": "KZ",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 5,
+    "lang": "KZ",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 5,
+    "lang": "KZ",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 5,
+    "lang": "KZ",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 5,
+    "lang": "KZ",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 5,
+    "lang": "KZ",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 6,
+    "lang": "KZ",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 6,
+    "lang": "KZ",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 6,
+    "lang": "KZ",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 6,
+    "lang": "KZ",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 6,
+    "lang": "KZ",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 7,
+    "lang": "KZ",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 7,
+    "lang": "KZ",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 7,
+    "lang": "KZ",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 7,
+    "lang": "KZ",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 7,
+    "lang": "KZ",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 8,
+    "lang": "KZ",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 8,
+    "lang": "KZ",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 8,
+    "lang": "KZ",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 8,
+    "lang": "KZ",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 8,
+    "lang": "KZ",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 9,
+    "lang": "KZ",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 9,
+    "lang": "KZ",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 9,
+    "lang": "KZ",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 9,
+    "lang": "KZ",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 9,
+    "lang": "KZ",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 10,
+    "lang": "KZ",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 10,
+    "lang": "KZ",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 10,
+    "lang": "KZ",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 10,
+    "lang": "KZ",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 10,
+    "lang": "KZ",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 11,
+    "lang": "KZ",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 11,
+    "lang": "KZ",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 11,
+    "lang": "KZ",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 11,
+    "lang": "KZ",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 11,
+    "lang": "KZ",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 12,
+    "lang": "KZ",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 12,
+    "lang": "KZ",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 12,
+    "lang": "KZ",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 12,
+    "lang": "KZ",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 12,
+    "lang": "KZ",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 13,
+    "lang": "KZ",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 13,
+    "lang": "KZ",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 13,
+    "lang": "KZ",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 13,
+    "lang": "KZ",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 13,
+    "lang": "KZ",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 14,
+    "lang": "KZ",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 14,
+    "lang": "KZ",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 14,
+    "lang": "KZ",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 14,
+    "lang": "KZ",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 14,
+    "lang": "KZ",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 15,
+    "lang": "KZ",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 15,
+    "lang": "KZ",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 15,
+    "lang": "KZ",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 15,
+    "lang": "KZ",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 15,
+    "lang": "KZ",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 16,
+    "lang": "KZ",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 16,
+    "lang": "KZ",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 16,
+    "lang": "KZ",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 16,
+    "lang": "KZ",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 16,
+    "lang": "KZ",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 17,
+    "lang": "KZ",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 17,
+    "lang": "KZ",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 17,
+    "lang": "KZ",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 17,
+    "lang": "KZ",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 17,
+    "lang": "KZ",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 18,
+    "lang": "KZ",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 18,
+    "lang": "KZ",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 18,
+    "lang": "KZ",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 18,
+    "lang": "KZ",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 18,
+    "lang": "KZ",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 19,
+    "lang": "KZ",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 19,
+    "lang": "KZ",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 19,
+    "lang": "KZ",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 19,
+    "lang": "KZ",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 19,
+    "lang": "KZ",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 20,
+    "lang": "KZ",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 20,
+    "lang": "KZ",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 20,
+    "lang": "KZ",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 20,
+    "lang": "KZ",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 20,
+    "lang": "KZ",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 21,
+    "lang": "KZ",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 21,
+    "lang": "KZ",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 21,
+    "lang": "KZ",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 21,
+    "lang": "KZ",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 21,
+    "lang": "KZ",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 22,
+    "lang": "KZ",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 22,
+    "lang": "KZ",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 22,
+    "lang": "KZ",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 22,
+    "lang": "KZ",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 22,
+    "lang": "KZ",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 23,
+    "lang": "KZ",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 23,
+    "lang": "KZ",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 23,
+    "lang": "KZ",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 23,
+    "lang": "KZ",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 23,
+    "lang": "KZ",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 24,
+    "lang": "KZ",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 24,
+    "lang": "KZ",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 24,
+    "lang": "KZ",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 24,
+    "lang": "KZ",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 24,
+    "lang": "KZ",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 25,
+    "lang": "KZ",
+    "section": "interactive",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 25,
+    "lang": "KZ",
+    "section": "theory",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 25,
+    "lang": "KZ",
+    "section": "virtual-patient",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 25,
+    "lang": "KZ",
+    "section": "tests",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  },
+  {
+    "id": 25,
+    "lang": "KZ",
+    "section": "cases",
+    "unlabelled": [],
+    "framesWithoutTitle": [],
+    "emptyLinks": [],
+    "labs": []
+  }
+]
