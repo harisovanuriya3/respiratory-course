@@ -1,4 +1,5 @@
 import {initLecturerVideos,stopLecturerVideos} from './lecturer-video-r69.js';
+import {initAuthorWelcome} from './author-welcome-r711.js';
 import {initLecturerAvatar} from './lecturer-avatar-r67.js';
 const T=(L,ru,en,kk)=>[ru,en,kk][L];
 export function speechLocale(L){return ['ru-RU','en-US','kk-KZ'][L]||'ru-RU';}
@@ -111,6 +112,7 @@ export function initCourseSpeech(){
  $('[data-speech-stop]').onclick=()=>stopReading();
  $('[data-speech-pause]').onclick=()=>pauseReading();
  initLecturerVideos(main,stop);
+ initAuthorWelcome(main);
  function openRecordedAnchor(){if(location.hash==='#lecturer-recorded-sneeze'){const recording=main.querySelector('#lecturer-recorded-sneeze');const lecturer=recording?.closest('[data-lecturer-avatar]');if(lecturer)lecturer.open=true;recording?.scrollIntoView({block:'start'});}}
  openRecordedAnchor();window.addEventListener('hashchange',openRecordedAnchor);
 
