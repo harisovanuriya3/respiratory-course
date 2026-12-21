@@ -6,7 +6,7 @@ import {r2Previews} from './r2-media-previews.js';
 const T=(L,...texts)=>texts[L];
 const e=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export const lecturerPortrait='/assets/lecturer/kharissova-portrait-r67.webp';
-export const lecturerVideoPortrait='/assets/lecturer/kharissova-video-portrait-r610.webp';
+export const lecturerVideoPortrait='/assets/lecturer/kharissova-avatar-portrait-r71.webp';
 export const lecturerMimic='/assets/lecturer/kharissova-mimic-r68.webp';
 const name=['Харисова Нурия Мансуровна','Nuriya Mansurovna Kharissova','Харисова Нурия Мансуровна'];
 export function lectureParts(mid,L){

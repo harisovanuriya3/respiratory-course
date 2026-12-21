@@ -1,0 +1,1 @@
+R7: 10 source-linked tasks, 10 preserved; gas-equation limits, closed-gas conservation, FEV1 curve identity and graph domains verified.

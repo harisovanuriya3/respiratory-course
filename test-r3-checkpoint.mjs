@@ -37,6 +37,6 @@ assert.ok(readFileSync('public/course-assessment.js','utf8').includes('item.refe
 console.log('R3: 34 new source-linked tasks, 34 preserved in separate practice, 81 model-based learning items in modules 1–5, localized compliance and ABG arithmetic validated.');
 
 const homepage=readFileSync('public/app.js','utf8');
-for(const label of ['Контрольная версия 18.12.2026','Review checkpoint 18 Dec 2026','18.12.2026 бақылау нұсқасы'])assert.ok(homepage.includes(label));
+for(const label of ['Контрольная версия 21.12.2026','Review checkpoint 21 Dec 2026','21.12.2026 бақылау нұсқасы'])assert.ok(homepage.includes(label));
 assert.ok(!homepage.includes('Версия 2026.11.06'));
 console.log('R3 cover label matches the checkpoint in all languages.');

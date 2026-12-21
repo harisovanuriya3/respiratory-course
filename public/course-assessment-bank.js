@@ -1,3 +1,4 @@
+import {r7Questions} from './r7-reviewed-questions.js';
 import {r6Questions} from './r6-reviewed-questions.js';
 import {r5Questions} from './r5-reviewed-questions.js';
 import {r4Questions} from './r4-reviewed-questions.js';
@@ -38,7 +39,7 @@ function buildCourseQuestions(mid,mode='tests'){
 // Replace only verified redundant learning items. Retain each displaced item
 // verbatim in a separate, optional practice bank, without changing the 20-item score.
 function revisedQuestions(mid,mode){
- const original=buildCourseQuestions(mid,mode),newItems=r6Questions[mid]?.[mode]||r5Questions[mid]?.[mode]||r4Questions[mid]?.[mode]||r3Questions[mid]?.[mode];
+ const original=buildCourseQuestions(mid,mode),newItems=r7Questions[mid]?.[mode]||r6Questions[mid]?.[mode]||r5Questions[mid]?.[mode]||r4Questions[mid]?.[mode]||r3Questions[mid]?.[mode];
  if(!newItems)return {items:original,displaced:[]};
  const indices=mid===1&&mode==='tests'?[15,16]:mid===17&&mode==='tests'?[17,19]:mid===18?[13,15]:original.map((q,i)=>q.meta?i:-1).filter(i=>i>=0).slice(-newItems.length);
  if(indices.length!==newItems.length)throw Error('Review replacement count mismatch '+mid+'/'+mode);

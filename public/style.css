@@ -256,3 +256,10 @@ body{padding-bottom:76px}
 .lecturer-recorded-speech audio{display:block;max-width:100%;width:100%;height:46px}
 .lecturer-recorded-speech details{font-size:.88rem;margin-top:6px}
 @media(max-width:600px){.speech-voice-row button{width:100%}.speech-voice-row select{width:100%}.lecturer-recorded-speech{padding:10px}}
+
+/* R7.1: author-provided video variants; the player remains compact. */
+.lecturer-video-select{display:block;margin-top:7px;font-weight:600}
+.lecturer-video-select select{display:block;max-width:100%;width:100%;min-height:36px;margin-top:4px;font:inherit}
+.lecturer-photo-gallery{margin-top:10px}
+.lecturer-photo-grid{display:flex;align-items:start;gap:12px;flex-wrap:wrap;margin-top:8px}
+.lecturer-photo-grid img{max-height:190px;width:auto;max-width:100%;object-fit:contain;border-radius:8px}

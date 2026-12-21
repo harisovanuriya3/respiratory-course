@@ -1,0 +1,44 @@
+{
+  "baseline": "b9f2c95ff4e3a0d2517b2d004e092c6e717575a3",
+  "newItems": 10,
+  "preservedItems": 10,
+  "modelItemsBefore": 597,
+  "modelItemsAfter": 587,
+  "modules": [
+    {
+      "module": 21,
+      "tests": 20,
+      "cases": 20,
+      "additionalTests": 1,
+      "additionalCases": 1
+    },
+    {
+      "module": 22,
+      "tests": 20,
+      "cases": 20,
+      "additionalTests": 1,
+      "additionalCases": 1
+    },
+    {
+      "module": 23,
+      "tests": 20,
+      "cases": 20,
+      "additionalTests": 1,
+      "additionalCases": 1
+    },
+    {
+      "module": 24,
+      "tests": 20,
+      "cases": 20,
+      "additionalTests": 1,
+      "additionalCases": 1
+    },
+    {
+      "module": 25,
+      "tests": 20,
+      "cases": 20,
+      "additionalTests": 1,
+      "additionalCases": 1
+    }
+  ]
+}
