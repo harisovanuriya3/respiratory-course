@@ -19,13 +19,24 @@ export function lecturerSoundControls(L,src,kind='video'){
 }
 export function lecturerVideo(L,kind='theory'){
  const t=(...a)=>localized(L,...a),asset=lecturerVideoAssets[kind];
- const label=t('Видеоаватар автора · 10 секунд','Author’s video avatar · 10 seconds','Автордың бейнеаватары · 10 секунд');
- const note=t('Демонстрационный видеоролик, предоставленный автором. Сохранён голос автора; в мобильной версии громкость увеличена на 6 дБ. Это не объяснение текущей темы и не синхронизация с текстом учебника.','Demonstration clip supplied by the author. The author’s voice is unchanged; mobile audio is amplified by 6 dB. It is not a topic-specific explanation or synchronized textbook narration.','Автор ұсынған көрсетілім бейнесі. Автордың дауысы өзгермеген; мобильді нұсқада дыбыс 6 дБ күшейтілді. Бұл ағымдағы тақырыптың түсіндірмесі емес және оқулық мәтінімен синхрондалмаған.');
+ const label=t('Исходное видео автора · русский звук','Original author video · Russian audio','Автордың бастапқы бейнесі · орысша дыбыс');
+ const note=t('Демонстрационный видеоролик, предоставленный автором. Сохранён голос автора; в мобильной версии громкость увеличена на 6 дБ. Исходный ролик на русском языке не переводится при смене языка сайта и не является объяснением текущей темы.','Demonstration clip supplied by the author. The author’s voice is unchanged; mobile audio is amplified by 6 dB. The original Russian recording does not change with the site language and is not a topic-specific explanation.','Автор ұсынған көрсетілім бейнесі. Автордың дауысы өзгермеген; мобильді нұсқада дыбыс 6 дБ күшейтілді. Сайт тілі ауысқанда орысша бастапқы жазба аударылмайды және ағымдағы тақырыптың түсіндірмесі болып табылмайды.');
  const keys=['neutral','originalNeutral','green','checker',kind==='full'?'legacyFull':'legacyTheory'];
  const select='<label class="lecturer-video-select">'+t('Вариант видеоаватара','Video avatar version','Бейнеаватар нұсқасы')+' <select data-lecturer-video-select>'+keys.map(key=>'<option value="'+key+'">'+variants[key].label[L]+'</option>').join('')+'</select></label>';
- const originalAudio='<div class="lecturer-original-audio" data-lecturer-sound-wrap><strong>'+t('Исходный голос автора (отдельная запись, громче)','Author’s original voice (separate recording, louder)','Автордың бастапқы дауысы (жеке, күшейтілген жазба)')+'</strong><audio data-lecturer-audio data-lecturer-original-audio controls preload="none" src="'+asset.audio+'" aria-label="'+t('Исходный голос автора','Author’s original voice','Автордың бастапқы дауысы')+'"></audio>'+lecturerSoundControls(L,asset.audio,'audio')+'</div>';
+ const originalAudio='<div class="lecturer-original-audio" data-lecturer-sound-wrap><strong>'+t('Исходный русский звук аватара (отдельная запись, громче)','Original Russian avatar audio (separate recording, louder)','Аватардың бастапқы орысша дыбысы (жеке, күшейтілген жазба)')+'</strong><audio data-lecturer-audio data-lecturer-original-audio controls preload="none" src="'+asset.audio+'" aria-label="'+t('Исходный голос автора','Author’s original voice','Автордың бастапқы дауысы')+'"></audio>'+lecturerSoundControls(L,asset.audio,'audio')+'</div>';
 
  return '<figure class="lecturer-video lecturer-video--'+kind+'" data-lecturer-video-wrap data-lecturer-sound-wrap><video data-lecturer-video controls playsinline preload="none" width="360" height="'+asset.height+'" poster="'+asset.poster+'" aria-label="'+label+'"><source src="'+asset.src+'" type="video/mp4">'+t('Браузер не поддерживает видео.','Video is not supported by this browser.','Браузер бейнені қолдамайды.')+'</video><figcaption><strong>'+label+'</strong>'+lecturerSoundControls(L,asset.src)+select+originalAudio+'<span>'+note+'</span></figcaption></figure>';
+}
+export function lecturerLanguageSample(L){
+ const t=(...a)=>localized(L,...a),code=['ru','en','kz'][L]??'ru';
+ const title=t('Русская озвучка · чихательный рефлекс','English narration · sneeze reflex','Қазақша дыбыстау · түшкіру рефлексі');
+ const src='/assets/lecturer/sneeze-lipsync-'+code+'-r72.mp4',audio='/assets/lecturer/sneeze-approved-'+code+'-r611.mp3';
+ return '<figure class="lecturer-language-sample" data-lecturer-sound-wrap data-lecturer-language-sample="'+code+'"><video data-lecturer-video controls playsinline preload="none" width="360" height="640" poster="/assets/lecturer/kharissova-avatar-neutral-r71.webp" aria-label="'+title+'"><source src="'+src+'" type="video/mp4"></video><figcaption><strong>'+title+'</strong>'+lecturerSoundControls(L,src)+'<p>'+t('Пробное синхронизированное объяснение одного рефлекса, модуль 18.','Pilot synchronized explanation of one reflex, module 18.','Бір рефлекстің синхрондалған сынақ түсіндірмесі, 18-модуль.')+'</p><a href="'+audio+'" target="_blank" rel="noopener">'+t('Отдельная запись на русском','Separate English recording','Жеке қазақша аудиожазба')+'</a></figcaption></figure>';
+}
+export function lecturerOriginalDemo(L,kind='theory',showSampleLink=false){
+ const t=(...a)=>localized(L,...a),lang=['RU','EN','KZ'][L]??'RU';
+ const link=showSampleLink?'<a class="lecturer-language-link" href="/modules/18/theory?lang='+lang+'">'+t('Открыть образец синхронной озвучки на русском','Open the English synchronized narration sample','Қазақша синхрондалған дыбыстау үлгісін ашу')+'</a>':'';
+ return '<div class="lecturer-original-block">'+link+'<details class="lecturer-original-demo"><summary>'+t('Исходный видеоаватар (на русском языке)','Original video avatar (Russian audio)','Бастапқы бейнеаватар (орысша дыбыс)')+'</summary>'+lecturerVideo(L,kind)+'</details></div>';
 }
 export const lecturerOfficePortraits=[
  {id:'office-a',src:'/assets/lecturer/kharissova-office-portrait-a-r74.webp',label:['Портрет в кабинете — у книжного шкафа','Office portrait — beside the bookcase','Кабинеттегі портрет — кітап шкафының жанында']},
@@ -42,7 +53,7 @@ export function lecturerPhotoGallery(L){
 }
 export function lecturerWelcome(L){
  const t=(...a)=>localized(L,...a);
- return '<details class="lesson-card lecturer-welcome" data-lecturer-welcome><summary>'+t('Видеоаватар автора учебника','Textbook author’s video avatar','Оқулық авторының бейнеаватары')+'</summary><div class="lecturer-welcome-body">'+lecturerVideo(L,'full')+'<div><h3>'+t('Харисова Нурия Мансуровна','Nuriya Mansurovna Kharissova','Харисова Нурия Мансуровна')+'</h3><p>'+t('В разделах теории доступен компактный видеоаватар и отдельное чтение объяснений средствами браузера.','A compact video avatar and separate browser-based narration are available in the theory sections.','Теория бөлімдерінде ықшам бейнеаватар және браузер арқылы жеке дыбыстау қолжетімді.')+'</p>'+lecturerPhotoGallery(L)+'</div></div></details>';
+ return '<details class="lesson-card lecturer-welcome" data-lecturer-welcome><summary>'+t('Видеоаватар автора учебника','Textbook author’s video avatar','Оқулық авторының бейнеаватары')+'</summary><div class="lecturer-welcome-body">'+lecturerLanguageSample(L)+'<div><h3>'+t('Харисова Нурия Мансуровна','Nuriya Mansurovna Kharissova','Харисова Нурия Мансуровна')+'</h3><p>'+t('В разделах теории доступен компактный видеоаватар и отдельное чтение объяснений средствами браузера.','A compact video avatar and separate browser-based narration are available in the theory sections.','Теория бөлімдерінде ықшам бейнеаватар және браузер арқылы жеке дыбыстау қолжетімді.')+'</p>'+lecturerOriginalDemo(L,'full')+lecturerPhotoGallery(L)+'</div></div></details>';
 }
 export function stopLecturerVideos(root){
  for(const video of root.querySelectorAll('[data-lecturer-video],[data-lecturer-audio]')){if(!video.paused)video.pause();}
@@ -72,7 +83,6 @@ export function initLecturerVideos(root,onPlay){
    const audio=wrap?.querySelector?.('[data-lecturer-original-audio]');if(audio?.tagName==='AUDIO'){audio.pause();audio.src=asset.audio;const audioLink=audio.closest('[data-lecturer-sound-wrap]')?.querySelector('[data-lecturer-media-direct]');if(audioLink)audioLink.href=asset.audio;audio.load();}
   });
   video.addEventListener('play',()=>{for(const other of root.querySelectorAll('[data-lecturer-video],[data-lecturer-audio]'))if(other!==video&&!other.paused)other.pause();onPlay?.();});
-  const parent=video.closest('details');
-  parent?.addEventListener('toggle',()=>{if(!parent.open&&!video.paused)video.pause();});
+  for(let parent=video.closest('details');parent;parent=parent.parentElement?.closest('details')){const disclosure=parent;disclosure.addEventListener('toggle',()=>{if(!disclosure.open&&!video.paused)video.pause();});}
  }
 }

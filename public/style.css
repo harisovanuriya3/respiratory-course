@@ -294,3 +294,15 @@ body{padding-bottom:76px}
 
 .lecturer-original-audio{margin:10px 0;padding:8px;border:1px solid #c6d8d1;border-radius:8px;font-size:.8rem;line-height:1.4;background:#f1f8f3;min-width:0}
 .lecturer-original-audio audio{width:100%;min-width:0;max-width:100%;display:block;height:44px;margin-top:5px}
+
+/* R7.5: locale-specific pilot separated from the untranslated original clip. */
+.lecturer-language-sample{margin:0;min-width:0;max-width:100%}
+.lecturer-language-sample video{display:block;width:auto;height:auto;max-width:100%;max-height:280px;border-radius:8px;background:#e2eeeb}
+.lecturer-language-sample figcaption{font-size:.84rem;line-height:1.4}
+.lecturer-language-sample a,.lecturer-language-link{color:#075d72;text-decoration:underline;overflow-wrap:anywhere}
+.lecturer-original-block{flex:0 1 200px;min-width:0;max-width:100%}
+.lecturer-original-demo{margin:8px 0;border:1px solid #c6d8d1;border-radius:8px;padding:9px;max-width:100%}
+.lecturer-original-demo summary{cursor:pointer;font-size:.83rem;font-weight:600;color:#174b3e}
+.lecturer-original-demo .lecturer-video{margin-top:10px;max-width:100%}
+.lecturer-language-link{display:block;font-size:.82rem;line-height:1.4;margin:4px 0 9px}
+@media(max-width:600px){.lecturer-language-sample video{max-height:215px}.lecturer-original-block{width:100%}.lecturer-welcome-body{grid-template-columns:minmax(0,1fr)}.lecturer-welcome-body .lecturer-language-sample video{margin:auto}}

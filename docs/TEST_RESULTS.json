@@ -48,6 +48,10 @@
     "passed": true
   },
   {
+    "file": "test-avatar-language-r75.mjs",
+    "passed": true
+  },
+  {
     "file": "test-avatar-variants-r71.mjs",
     "passed": true
   },

@@ -1,5 +1,5 @@
-Respiratory course — R7.4 author portrait gallery, 2026-12-21.
-Based on complete R7.3 checkpoint cb2167dd09fb0cc3ed13c419db6257a4a87b8fd1.
-Three new original photographs, five unique photos in gallery; original voice amplified +6 dB for mobile (MP4 and separate MP3); all previous files and voices preserved.
-Report: docs/integration-r74/REPORT_RU.md.
+Respiratory course — R7.5 language-correct avatar display, 2026-12-21.
+Based on full R7.4 checkpoint 4d1b6869d897c91317890642fc3f6ae5d19cbffa.
+All existing media, author photos, approved voices and mobile audio retained. Locale-specific pilot on home; Russian-only original visibly separated.
+Report: docs/integration-r75/REPORT_RU.md.
 No main merge or production overwrite. Preview only.
