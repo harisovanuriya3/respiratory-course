@@ -74,11 +74,12 @@ export function initCourseSpeech(){
  const visible=node=>!!node?.getClientRects().length&&!node.closest('[hidden],[aria-hidden="true"],details:not([open])')&&getComputedStyle(node).visibility!=='hidden';
  const excluded='[data-course-speech],[data-lecturer-avatar],[data-lecturer-welcome],.speech-field-tools,.learning-workspace,[data-lab-notebook],[data-student-table],[data-mechanics-history],nav,textarea,button,script,style';
  const textFrom=node=>{if(!node)return '';return [...node.querySelectorAll('h1,h2,h3,h4,h5,p,legend,li,dt,dd,figcaption,th,td,label,caption')].filter(el=>!el.closest(excluded)&&visible(el)&&!el.querySelector('h1,h2,h3,h4,h5,p,li,legend,dt,dd,th,td,label')).map(el=>el.innerText?.trim()||el.textContent.trim()).filter(Boolean).join('. ');};
- let session=0,utterance=null,recognition=null,activeButton=null,activeFieldStatus=null,activeSpeechStatus=null,activeHooks=null;
+ let session=0,utterance=null,recognition=null,activeButton=null,activeFieldStatus=null,activeSpeechStatus=null,activeHooks=null,startTimer=null;
  const setStatus=(message,local=null)=>{status.textContent=message;if(local)local.textContent=message;};
  const dictateLabel=t('Диктовать','Dictate','Диктант'),stopLabel=t('Завершить диктовку','End dictation','Диктантты аяқтау');
  const resetButton=()=>{if(activeButton){activeButton.textContent=dictateLabel;activeButton.setAttribute('aria-pressed','false');}activeButton=null;activeFieldStatus=null;};
- const stop=()=>{session++;const previous=activeHooks;activeHooks=null;if(hasSpeech)synth.cancel();utterance=null;activeSpeechStatus=null;previous?.state?.('stopped');if(recognition){const old=recognition;recognition=null;try{old.abort();}catch{}}resetButton();};
+ const clearStartTimer=()=>{if(startTimer!==null){clearTimeout(startTimer);startTimer=null;}};
+ const stop=()=>{clearStartTimer();session++;const previous=activeHooks;activeHooks=null;if(hasSpeech)synth.cancel();utterance=null;activeSpeechStatus=null;previous?.state?.('stopped');if(recognition){const old=recognition;recognition=null;try{old.abort();}catch{}}resetButton();};
  const speak=(txt,role=0,local=null,hooks=null)=>{
   stopLecturerVideos(main);stop();if(!hasSpeech){setStatus(t('Озвучивание недоступно в этом браузере.','Read aloud is unavailable in this browser.','Бұл браузерде дыбыстау қолжетімсіз.'),local);hooks?.state?.('error');return;}
   if(!txt.trim()){setStatus(t('Нет открытого текста для озвучивания.','No visible text to read.','Дыбыстайтын ашық мәтін жоқ.'),local);hooks?.state?.('error');return;}
@@ -86,9 +87,15 @@ export function initCourseSpeech(){
   if(L===2&&!chosen){refreshVoices();setStatus(noKazakhVoice,local);root.open=true;hooks?.state?.('error');return;}
   activeSpeechStatus=local;activeHooks=hooks;const chunks=speechChunks(txt),id=session;
   const next=index=>{if(id!==session)return;if(index>=chunks.length){utterance=null;activeSpeechStatus=null;activeHooks=null;setStatus(t('Озвучивание завершено.','Reading completed.','Дыбыстау аяқталды.'),local);hooks?.state?.('finished');hooks?.done?.();return;}
-   utterance=new window.SpeechSynthesisUtterance(chunks[index]);utterance.lang=speechLocale(L);utterance.volume=Number(volume.value);utterance.rate=hooks?.rate??Number(rate.value);if(chosen){utterance.voice=chosen;utterance.lang=chosen.lang;}utterance.onend=()=>next(index+1);
-   utterance.onerror=()=>{if(id===session){utterance=null;activeSpeechStatus=null;activeHooks=null;setStatus(t('Голос недоступен. Проверьте язык и голос в настройках устройства.','Voice unavailable. Check language and voice settings.','Дауыс қолжетімсіз. Тіл және дауыс баптауын тексеріңіз.'),local);hooks?.state?.('error');}};
-   setStatus(t('Читаю…','Reading…','Оқып жатыр…'),local);hooks?.state?.('reading');try{synth.speak(utterance);}catch{utterance=null;activeSpeechStatus=null;activeHooks=null;setStatus(t('Голос недоступен.','Voice unavailable.','Дауыс қолжетімсіз.'),local);hooks?.state?.('error');}
+   utterance=new window.SpeechSynthesisUtterance(chunks[index]);utterance.lang=speechLocale(L);utterance.volume=Number(volume.value);utterance.rate=hooks?.rate??Number(rate.value);if(chosen){utterance.voice=chosen;utterance.lang=chosen.lang;}const current=utterance;
+   const valid=()=>id===session&&utterance===current;
+   const fail=()=>{if(!valid())return;clearStartTimer();utterance=null;activeSpeechStatus=null;activeHooks=null;try{synth.cancel();}catch{}setStatus(t('Голос не начал воспроизведение. Проверьте язык и голос в настройках устройства; текст остаётся доступен.','Voice playback did not start. Check device language and voice settings; the text remains available.','Дауыс ойнатыла бастамады. Құрылғы тілі мен дауысты тексеріңіз; мәтін қолжетімді.'),local);hooks?.state?.('error');};
+   // Start the portrait only after the synthesizer signals actual playback.
+   current.onstart=()=>{if(valid()){clearStartTimer();setStatus(t('Читаю…','Reading…','Оқып жатыр…'),local);hooks?.state?.('reading');}};
+   current.onend=()=>{if(valid()){clearStartTimer();next(index+1);}};
+   current.onerror=fail;
+   setStatus(t('Ожидание запуска голоса…','Waiting for voice playback…','Дауыс іске қосылуын күту…'),local);hooks?.state?.('waiting');
+   startTimer=setTimeout(fail,12000);try{synth.speak(current);}catch{fail();}
   };next(0);
  };
  voiceTest.onclick=()=>speak(t('Дыхательная система обеспечивает газообмен между организмом и окружающей средой.','The respiratory system enables gas exchange between the body and the environment.','Түшкіру рефлексі — ағзаның қорғаныш реакциясы. Мұрынның шырышты қабығындағы рецепторлар тітіркенгенде, сигнал үшкіл жүйке арқылы ми бағанына беріледі.'));
@@ -107,6 +114,10 @@ export function initCourseSpeech(){
  openRecordedAnchor();window.addEventListener('hashchange',openRecordedAnchor);
 
  initLecturerAvatar(main.querySelector('[data-lecturer-avatar]'),{available:hasSpeech,speak:(txt,local,hooks)=>speak(txt,0,local,hooks),stop:stopReading,pause:pauseReading});
+ // Direct, user-initiated entry point from the laboratory theory brief.
+ const labSpeak=main.querySelector('[data-lab-brief-speak]');
+ if(labSpeak)labSpeak.onclick=()=>{const avatar=main.querySelector('[data-lecturer-avatar]');if(!avatar)return;avatar.open=true;const play=avatar.querySelector('[data-avatar-play]');avatar.scrollIntoView({block:'start'});if(!play.disabled)play.click();else avatar.querySelector('summary')?.focus();};
+
  $('[data-speech-read-draft]').onclick=()=>speak(draft.value);
  const startDictation=(field,button,local=null)=>{
   if(!Recognition||field.disabled||field.readOnly)return;

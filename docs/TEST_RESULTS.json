@@ -192,6 +192,10 @@
     "passed": true
   },
   {
+    "file": "test-lab-brief-r77.mjs",
+    "passed": true
+  },
+  {
     "file": "test-learning-workspace.mjs",
     "passed": true
   },

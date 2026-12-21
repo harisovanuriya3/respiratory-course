@@ -1,3 +1,4 @@
+import {labBriefs} from './lab-brief-r77.js';
 import {reviewedReflexPathways} from './scientifically-reviewed-reflex-figures.js';
 import {reflexLearning} from './reflex-learning-explanations.js';
 import {modules,sections} from './content.js';
@@ -102,6 +103,7 @@ export function sectionLectureParts(mid,L,section='theory'){
  const parts=[introduction];
  const add=x=>{for(const p of splitSpeech(x,L))if(!parts.includes(p))parts.push(p);};
  if(section==='theory'){add(raw);if(figure?.caption?.[L])add(figure.caption[L]);add(method);}
+ else if(section==='interactive'&&labBriefs[mid-1]){const brief=labBriefs[mid-1];add(brief.mechanism[L]);add(brief.experiment[L]);add(method);}
  else if(section==='one-minute'){add(method);add(raw);}
  else if(section==='objectives'){add(method);add(splitSpeech(raw,L)[0]);}
  else if(section==='media'){add(method);if(figure?.title?.[L])add(t(L,'Учебная иллюстрация: ','Learning illustration: ','Оқу суреті: ')+figure.title[L]+'.');add(figure?.caption?.[L]);}

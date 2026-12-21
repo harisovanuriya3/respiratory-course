@@ -1,7 +1,6 @@
-Respiratory course — R7.6 expert audit checkpoint, 2026-12-21.
-Based on R7.5 (remote a5952f7ae12dcc0ba061f011fdc3dc622fb122d5).
-Scientific correction: high-altitude blood gas model conditions, saturation percent conversion in exam formula, dimensional answer units.
-Student/teacher: random answer order per attempt, explicit distinction of thematic reading and claim-specific citations, written reasoning is not auto-graded.
-Prior media, author photos, approved voices, original course and supplemental materials preserved.
-Preview only; production unchanged.
-Report: docs/integration-r76/REPORT_RU.md.
+Respiratory course — R7.7 laboratory and multidisciplinary audit checkpoint, 2026-12-21.
+Based on exact R7.6 remote 3296fc3d5ed9c14386d525d1cbfdb1a5e602bf96.
+25 pre-lab theory and prediction briefs in RU/EN/KZ, specific scientific background, feedback and suggested manual rubric.
+Interactive section narration reads each mechanism and prediction; real author photo frames animate during existing narration (not lip synchronization).
+Existing synchronized sneeze clips, photos, voices, media, numerical tasks and R7.6 corrections preserved.
+Preview only; production unchanged. Report: docs/integration-r77/REPORT_RU.md.

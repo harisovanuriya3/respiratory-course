@@ -3,6 +3,8 @@
 const OS='https://openstax.org/books/anatomy-and-physiology-2e/pages/';
 const make=(title,url,type='chapter')=>({title,url,type});
 export const evidenceR66={
+ dlco:make('Graham et al. 2017 ERS/ATS standards for single-breath carbon monoxide uptake in the lung','https://doi.org/10.1183/13993003.00016-2016','standard'),
+ stretch:make('StatPearls — Physiology, Hering–Breuer Reflex','https://www.ncbi.nlm.nih.gov/books/NBK551725/','review'),
  anatomy:make('OpenStax, Anatomy and Physiology 2e, §22.1 — Organs and Structures of the Respiratory System',OS+'22-1-organs-and-structures-of-the-respiratory-system'),
  lungs:make('OpenStax, Anatomy and Physiology 2e, §22.2 — The Lungs',OS+'22-2-the-lungs'),
  mechanics:make('OpenStax, Anatomy and Physiology 2e, §22.3 — The Process of Breathing',OS+'22-3-the-process-of-breathing'),
