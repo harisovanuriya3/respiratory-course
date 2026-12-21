@@ -263,3 +263,12 @@ body{padding-bottom:76px}
 .lecturer-photo-gallery{margin-top:10px}
 .lecturer-photo-grid{display:flex;align-items:start;gap:12px;flex-wrap:wrap;margin-top:8px}
 .lecturer-photo-grid img{max-height:190px;width:auto;max-width:100%;object-fit:contain;border-radius:8px}
+
+/* R7.2: mobile-friendly synchronized pilot; no autoplay or enlarged full-width figures. */
+.lecturer-lipsync-layout{display:flex;align-items:flex-start;gap:16px;flex-wrap:wrap;margin-top:10px}
+.lecturer-lipsync-preview{margin:0;flex:0 1 170px;max-width:100%;min-width:0}
+.lecturer-lipsync-preview video{display:block;width:100%;height:auto;max-height:288px;object-fit:contain;border-radius:9px;background:#e2eeeb}
+.lecturer-lipsync-preview figcaption{font-size:.78rem;line-height:1.4;margin-top:4px}
+.lecturer-lipsync-description{flex:1 1 220px;min-width:0}
+.lecturer-audio-label{display:block;font-size:.85rem;font-weight:600;margin-top:8px}
+@media(max-width:600px){.lecturer-lipsync-preview{flex:0 1 140px;margin-inline:auto}.lecturer-lipsync-preview video{max-height:250px}.lecturer-lipsync-description{flex-basis:100%}.lecturer-lipsync-layout{gap:10px}}

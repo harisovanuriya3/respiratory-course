@@ -19,7 +19,7 @@ assert.equal(lectureParts(0,0).length,0);
 // Exercise real event wiring with a small fake view and synthesizer controller; no audio is claimed by this test.
 const selectors=['play','pause','stop','prev','next','status','caption','progress','position','rate'];
 const eventHandlers={},nodes=Object.fromEntries(selectors.map(x=>['[data-avatar-'+x+']',{value:x==='rate'?'1.2':0,disabled:false,textContent:''}]));
-const root={dataset:{lang:'0',lecturerAvatar:'18'},open:true,querySelector:s=>nodes[s],addEventListener:(name,fn)=>eventHandlers[name]=fn};
+const root={dataset:{lang:'0',lecturerAvatar:'18'},open:true,querySelector:s=>nodes[s],querySelectorAll:()=>[],addEventListener:(name,fn)=>eventHandlers[name]=fn};
 let spoken=[],current=null,cancels=0;
 const ctrl={available:true,speak:(txt,local,hooks)=>{spoken.push(txt);current=hooks;assert.equal(hooks.rate,1.2);hooks.state('reading');},stop:()=>{cancels++;current?.state('stopped');},pause:()=>current?.state(root.dataset.avatarState==='paused'?'reading':'paused')};
 initLecturerAvatar(root,ctrl);
@@ -31,5 +31,5 @@ let count=sectionLectureParts(18,0,'theory').length;for(let i=0;i<count;i++){con
 assert.equal(spoken.length,count);assert.equal(root.dataset.avatarState,'finished');assert.equal($('progress').value,count);
 $('prev').onclick();$('play').onclick();const first=current;$('stop').onclick();assert.equal(root.dataset.avatarState,'idle');let n=spoken.length;first.done();assert.equal(spoken.length,n,'cancelled lecture must not resume');
 $('play').onclick();root.open=false;eventHandlers.toggle();assert.equal(root.dataset.avatarState,'idle');assert.ok(cancels>=2);
-const source=readFileSync('public/app.js','utf8');assert.ok(source.includes("section?lecturerAvatarCard(mid,L,lang,section):''"));assert.ok(source.includes('R7.1 · Контрольная версия'));
+const source=readFileSync('public/app.js','utf8');assert.ok(source.includes("section?lecturerAvatarCard(mid,L,lang,section):''"));assert.ok(source.includes('R7.2 · Контрольная версия'));
 console.log('R6.7: 75 localized topic lectures; portrait file, full text, manual parts, event state, pause, stop, auto-advance and stale callbacks checked.');

@@ -208,6 +208,10 @@
     "passed": true
   },
   {
+    "file": "test-lipsync-pilot-r72.mjs",
+    "passed": true
+  },
+  {
     "file": "test-lung-capacity-station.mjs",
     "passed": true
   },

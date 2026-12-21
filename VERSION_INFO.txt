@@ -1,4 +1,5 @@
-Respiratory course — R7.1 combined control checkpoint, 2026-12-21.
-Preserved R6.11 d8667f5c5f8f441b1f8de905cadedc12b26e695c and work-chat R7/VP1 4425659f311a240605af4a9667ac3262e9d8a50b.
-Report: docs/integration-r71/REPORT_RU.md.
+Respiratory course — R7.2 synchronized avatar pilot control checkpoint, 2026-12-21.
+Based on the complete R7.1 merged checkpoint 016d658a846446337ebe317251a5dd6736bbc0ba.
+Preserved all R7.1 content, including R6.11 voices and R7/VP1 work-chat updates.
+Report: docs/integration-r72/REPORT_RU.md.
 No main merge or production overwrite. Preview only.
