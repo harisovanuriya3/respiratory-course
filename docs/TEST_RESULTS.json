@@ -152,6 +152,10 @@
     "passed": true
   },
   {
+    "file": "test-expert-r76.mjs",
+    "passed": true
+  },
+  {
     "file": "test-external-breathing-lab.mjs",
     "passed": true
   },

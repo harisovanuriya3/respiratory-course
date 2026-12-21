@@ -1,5 +1,7 @@
-Respiratory course — R7.5 language-correct avatar display, 2026-12-21.
-Based on full R7.4 checkpoint 4d1b6869d897c91317890642fc3f6ae5d19cbffa.
-All existing media, author photos, approved voices and mobile audio retained. Locale-specific pilot on home; Russian-only original visibly separated.
-Report: docs/integration-r75/REPORT_RU.md.
-No main merge or production overwrite. Preview only.
+Respiratory course — R7.6 expert audit checkpoint, 2026-12-21.
+Based on R7.5 (remote a5952f7ae12dcc0ba061f011fdc3dc622fb122d5).
+Scientific correction: high-altitude blood gas model conditions, saturation percent conversion in exam formula, dimensional answer units.
+Student/teacher: random answer order per attempt, explicit distinction of thematic reading and claim-specific citations, written reasoning is not auto-graded.
+Prior media, author photos, approved voices, original course and supplemental materials preserved.
+Preview only; production unchanged.
+Report: docs/integration-r76/REPORT_RU.md.

@@ -8,6 +8,7 @@ export const evidenceR66={
  mechanics:make('OpenStax, Anatomy and Physiology 2e, §22.3 — The Process of Breathing',OS+'22-3-the-process-of-breathing'),
  exchange:make('OpenStax, Anatomy and Physiology 2e, §22.4 — Gas Exchange',OS+'22-4-gas-exchange'),
  transport:make('OpenStax, Anatomy and Physiology 2e, §22.5 — Transport of Gases',OS+'22-5-transport-of-gases'),
+ altitude:make('Physiology and pathophysiology with ascent to altitude (2010)','https://pubmed.ncbi.nlm.nih.gov/20442648/','review'),
  adaptation:make('OpenStax, Anatomy and Physiology 2e, §22.6 — Modifications in Respiratory Functions',OS+'22-6-modifications-in-respiratory-functions'),
  acid:make('OpenStax, Anatomy and Physiology 2e, §26.4 — Acid-Base Balance',OS+'26-4-acid-base-balance'),
  lungphys:make('StatPearls — Physiology, Lung','https://www.ncbi.nlm.nih.gov/books/NBK545177/','review'),
@@ -26,7 +27,7 @@ export const evidenceR66={
 };
 export const topicEvidenceR66={
  1:['anatomy','exchange','transport'],2:['anatomy','lungs','exchange'],3:['lungs','mechanics'],4:['mechanics','lungphys'],5:['mechanics','lungphys'],6:['mechanics','lungphys'],
- 7:['mechanics','interpretation','spirometry'],8:['mechanics','vq','failure'],9:['exchange','lungphys'],10:['exchange','adaptation'],11:['exchange','lungs','vq'],12:['lungs','pvr','vq'],13:['vq','pvr','hypoxia'],14:['transport','hypoxia'],15:['transport','acid'],16:['acid','failure'],17:['mechanics','neural','chemo'],18:['neural','sneeze','cough'],19:['mechanics','chemo','neural'],20:['adaptation','transport'],21:['adaptation','hypoxia'],22:['sleep','mechanics'],23:['dive','adaptation'],24:['spirometry','interpretation','mechanics'],25:['failure','hypoxia','vq']
+ 7:['mechanics','interpretation','spirometry'],8:['mechanics','vq','failure'],9:['exchange','lungphys'],10:['exchange','adaptation'],11:['exchange','lungs','vq'],12:['lungs','pvr','vq'],13:['vq','pvr','hypoxia'],14:['transport','hypoxia'],15:['transport','acid'],16:['acid','failure'],17:['mechanics','neural','chemo'],18:['neural','sneeze','cough'],19:['mechanics','chemo','neural'],20:['adaptation','transport'],21:['altitude','adaptation','hypoxia'],22:['sleep','mechanics'],23:['dive','adaptation'],24:['spirometry','interpretation','mechanics'],25:['failure','hypoxia','vq']
 };
 const T=(L,ru,en,kz)=>[ru,en,kz][L],esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const label={chapter:['Открытая глава','Open chapter','Ашық тарау'],review:['Обзор','Review','Шолу'],research:['Исследование','Study','Зерттеу'],standard:['Стандарт','Standard','Стандарт']};
