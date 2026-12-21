@@ -330,3 +330,20 @@ body{padding-bottom:76px}
 
 /* R7.8 supplementary numeric chart axes */
 .phys-plot{margin:1rem 0;min-width:0}.phys-plot .phys-svg{display:block;max-height:none;height:auto;aspect-ratio:500/260;color:#123d50}.phys-plot figcaption{font-weight:600}
+
+/* R7.11: author intro visible on the homepage with photo gallery */
+.author-welcome-r711{padding:20px;margin:20px 0 24px}
+.author-welcome-r711>h2{margin:0 0 14px}
+.author-welcome-r711 .lecturer-welcome-body{grid-template-columns:minmax(0,210px) minmax(0,1fr);gap:22px}
+.author-welcome-avatar{margin:0}
+.author-welcome-avatar video{width:100%;max-width:210px;max-height:300px;object-fit:contain;background:#ebf2ef;border-radius:12px}
+.author-welcome-avatar figcaption,.lecturer-intro-disclosure{font-size:.8rem;line-height:1.5;color:#46665b}
+.author-greeting-languages{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.author-greeting-languages button{background:#f3f9f6;color:#24584c;border:1px solid #96b9ac;border-radius:8px;padding:9px 14px;cursor:pointer}
+.author-greeting-languages button[aria-pressed=true]{background:#125e54;color:#fff}
+.author-welcome-r711 .lecturer-photo-gallery{margin:20px 0}
+.author-welcome-r711 .lecturer-photo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px}
+.author-welcome-r711 .lecturer-photo-grid figure{margin:0}
+.author-welcome-r711 .lecturer-photo-grid img{width:100%;max-height:230px;object-fit:cover;border-radius:10px}
+.author-welcome-r711 .lecturer-photo-grid figcaption{font-size:.76rem}
+@media(max-width:600px){.author-welcome-r711 .lecturer-welcome-body{display:block}.author-welcome-avatar{max-width:200px;margin:0 auto 14px}.author-welcome-r711 .lecturer-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
