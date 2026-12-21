@@ -1,0 +1,26 @@
+{
+  "stage": "before final M10 PB fix",
+  "findings": [
+    {
+      "module": 1,
+      "fragments": [
+        " вентиляция  Alveolar ventilation  Альвеолалық вентиляция  Свежий воздух в газообменной зоне    Мёртвое пространство",
+        "  Dead space  Өлі кеңістік  Объём без эффективного газообмена    Диффузия  Diffusion  Диффузия ",
+        "вральное давление  Pleural pressure  Плевралық қысым  Ppl    Транспульмональное давление  Transpulmonary pressure  Т",
+        "ранспульмоналдық қысым  Ptp = Palv − Ppl    Дыхательный объём  Tidal volume  Тыныстық кө",
+        "кий барьер  Blood–gas barrier  Аэрогематикалық бөгет  Граница альвеолы и капилляра    Минутная вентиляция  Minute ve",
+        "ntilation  Минуттық вентиляция  V̇E = VT × f    Оксигенация  Oxygenation  Оксигенация  По"
+      ]
+    },
+    {
+      "module": 10,
+      "fragments": [
+        "духа и парциальные давления    PB   Барометрлік қысым   FIO₂   Доля O₂ во вдыхаемом газе   PIO₂   PO₂ увлажнённого в"
+      ]
+    }
+  ],
+  "decisions": {
+    "module1": "Intentional parallel RU/EN/KZ glossary table, preserved",
+    "module10": "PB Russian definition corrected and browser-verified"
+  }
+}
