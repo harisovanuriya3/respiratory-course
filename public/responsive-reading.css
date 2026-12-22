@@ -165,3 +165,74 @@ body{font-size:17px;line-height:1.65}
 #main .lecturer-welcome-r714 .lecturer-photo-grid figure>a{position:relative;display:block;--author-photo-pad:8px;padding:0;box-sizing:border-box}
 #main .lecturer-welcome-r714 .lecturer-photo-grid figure img{position:absolute;inset:var(--author-photo-pad);display:block;width:calc(100% - 2 * var(--author-photo-pad));height:calc(100% - 2 * var(--author-photo-pad));max-width:none;max-height:none;object-fit:contain;object-position:center}
 @media(max-width:640px){#main .lecturer-welcome-r714 .lecturer-photo-grid figure>a{--author-photo-pad:5px;padding:0}}
+
+/* R7.15: use the available viewport, not a fixed 1600px desktop canvas.
+   Container width and columns adapt to the actual viewport (including window
+   resizing and browser zoom). Text zoom remains under the student's control. */
+:root{--page-gutter:clamp(12px,2.35vw,48px)}
+#header,#app,body{width:100%;min-width:0}
+.top,.hero,.wrap,.layout,footer{
+ width:100%;max-width:none;margin-inline:auto;box-sizing:border-box;
+}
+.top,.wrap,.layout,footer{padding-inline:var(--page-gutter)}
+.stats{width:calc(100% - 2 * var(--page-gutter));max-width:none;margin-inline:auto;box-sizing:border-box}
+#main .section-heading>*{min-width:0}
+#main .module-grid,#main .tools-grid,#main .section-grid{max-width:none;width:100%;min-width:0}
+#main .module-card,#main .tool,#main .section-card{min-width:0;overflow-wrap:anywhere}
+#main :is(.lesson-card,.learning-panel){max-width:100%;min-width:0}
+#main :is(.learning-panel,.lesson-card) > :is(p,ul,ol,blockquote){max-inline-size:85ch}
+@media(min-width:761px){
+ .hero{
+  min-height:clamp(420px,36vw,740px);
+  background:#e7f1ef;
+  overflow:hidden;
+ }
+ .hero::before{content:"";display:block;position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#edf5f0 0%,#edf5f0 44%,#edf5f000 63%)}
+ .hero::after{
+  content:"";display:block;position:absolute;inset:0 0 0 43%;
+  z-index:-2;background:#e7f1ef url('/lungs-cover.webp') right center/contain no-repeat;
+ }
+ .hero-copy{width:52%;max-width:none;padding:clamp(32px,4vw,84px) var(--page-gutter);background:none}
+ .hero h1{font-size:clamp(38px,4vw,4.1rem);max-width:19ch}
+ .hero-copy>p{max-width:55ch;font-size:1rem}
+ .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+ .stat{padding:clamp(14px,1.6vw,32px);font-size:.86rem}
+ #main .module-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:clamp(12px,1.2vw,24px)}
+ #main .tools-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:clamp(12px,1.2vw,24px)}
+ #main .section-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr))}
+ #main .module-card h3,#main .section-card h2{font-size:1.05rem}
+ #main .lecturer-welcome-r714 .lecturer-welcome-body{grid-template-columns:minmax(210px,min(25%,18rem)) minmax(0,1fr)}
+ #main .lecturer-welcome-r714 .lecturer-welcome-video video{max-width:16.7rem;max-height:25rem}
+ #main .lecturer-welcome-r714 .lecturer-photo-grid figure>a{height:clamp(180px,18vw,18rem)}
+}
+@media(min-width:1051px){
+ html{font-size:clamp(18px,calc(14px + .28vw),28px)}
+ body{font-size:1rem}
+ .top{gap:clamp(16px,1.5vw,36px)}
+ .topnav{font-size:.85rem;gap:clamp(12px,1.35vw,32px)}
+ .brand{font-size:1rem}
+ .brand small{font-size:.68rem}
+ .languages a{font-size:.82rem}
+ .layout{grid-template-columns:minmax(13rem,min(22%,18rem)) minmax(0,1fr)}
+ .sidenav a{font-size:.86rem}
+ #main .page-heading h1{font-size:clamp(30px,2.5vw,2.7rem)}
+ #main .button{font-size:1rem}
+ #main .lesson-card h2,#main .learning-panel h2{font-size:1.6rem}
+ #main .lesson-card h3,#main .learning-panel h3{font-size:1.22rem}
+ #main .module-card .meta,#main .crumbs,#main .pill{font-size:.77rem}
+}
+@media(min-width:761px) and (max-width:1050px){
+ .hero-copy{width:56%;padding:32px var(--page-gutter)}
+ .hero::after{left:44%}
+ .hero h1{font-size:clamp(34px,4.5vw,46px)}
+ #main .lecturer-welcome-r714 .lecturer-welcome-body{grid-template-columns:minmax(165px,25%) minmax(0,1fr)}
+}
+@media(max-width:760px){
+ :root{--page-gutter:clamp(10px,3vw,16px)}
+ .top,.wrap,.layout,footer{padding-inline:var(--page-gutter)}
+ .hero-copy{width:100%;max-width:none}
+ .stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .stat{min-width:0;padding:12px 10px;font-size:.82rem}
+ #main .module-grid,#main .tools-grid{grid-template-columns:minmax(0,1fr)}
+ #main .lecturer-welcome-r714 .lecturer-welcome-body{grid-template-columns:minmax(0,1fr)}
+}

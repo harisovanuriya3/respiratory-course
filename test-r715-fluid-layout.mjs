@@ -1,0 +1,16 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const css=readFileSync('public/responsive-reading.css','utf8');
+const adaptive=css.slice(css.indexOf('/* R7.15:'));
+assert.ok(adaptive.includes('.top,.hero,.wrap,.layout,footer{'));
+assert.match(adaptive,/width:100%;max-width:none;margin-inline:auto/);
+assert.match(adaptive,/\.stats\{width:calc\(100% - 2 \* var\(--page-gutter\)\);max-width:none/);
+assert.match(adaptive,/@media\(min-width:761px\)/);
+assert.match(adaptive,/@media\(max-width:760px\)/);
+assert.match(adaptive,/repeat\(auto-fit,minmax\(min\(100%,17rem\),1fr\)\)/);
+assert.match(adaptive,/\.hero::after\{/);
+assert.match(adaptive,/background:#e7f1ef url\('\/lungs-cover.webp'\) right center\/contain no-repeat/);
+assert.match(adaptive,/html\{font-size:clamp\(18px,calc\(14px \+ .28vw\),28px\)\}/);
+assert.ok(!/\bzoom\s*:/.test(adaptive),'Do not override the browser zoom');
+assert.match(readFileSync('public/index.html','utf8'),/name="viewport" content="width=device-width, initial-scale=1"/);
+console.log('R7.15: fluid viewport shells, adaptive grids, mobile breakpoint and scalable type; original media design retained.');

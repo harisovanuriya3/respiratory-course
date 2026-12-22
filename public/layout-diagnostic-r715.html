@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>R7.15 responsive layout test</title><style>body{font:15px system-ui,sans-serif;margin:24px;color:#143c34}table{border-collapse:collapse;width:100%}td,th{padding:6px;border:1px solid #cedbd2;text-align:left}td.pass{color:#087042}td.fail{color:#b91c1c}iframe.probe{position:absolute;left:-15000px;top:0;border:0;display:block}#inspect{border:1px solid #9bb6ab;max-width:100%;overflow:auto;min-height:680px}#inspect iframe{border:0;display:block}</style><h1>R7.15 responsive layout verification</h1><p id="status">Running browser layout measurements...</p><table><thead><tr><th>Case</th><th>Viewport</th><th>Page shell</th><th>Body font</th><th>Grid columns</th><th>Gallery</th><th>Overflow</th><th>Result</th></tr></thead><tbody id="results"></tbody></table><h2>Device preview</h2><label>Width <select id="width"><option>320</option><option selected>390</option><option>768</option><option>1024</option><option>1366</option><option>1920</option><option>2560</option><option>3840</option></select></label> <label>Page <select id="route"><option value="/?lang=RU">Cover</option><option value="/modules/18/theory?lang=KZ">Theory</option><option value="/modules/22/interactive?lang=EN">Lab</option></select></label><button id="show" type="button">Open viewport</button><div id="inspect"></div><script>
+const cases=[320,360,390,430,768,1024,1366,1920,2560,3840].map(w=>({w,url:'/?lang=RU',name:'Cover RU'}));
+for(const w of [390,768,1366,1920,3840])cases.push({w,url:'/modules/18/theory?lang=KZ',name:'Theory KZ'});
+for(const w of [390,1366,2560])cases.push({w,url:'/modules/22/interactive?lang=EN',name:'Lab EN'});
+for(const w of [390,1920])cases.push({w,url:'/contents?lang=EN',name:'Contents EN'},{w,url:'/patients?lang=RU',name:'Patients RU'},{w,url:'/exam?lang=KZ',name:'Exam KZ'});
+const tbody=document.querySelector('#results'), status=document.querySelector('#status');
+const frameTest=({w,url,name})=>new Promise(resolve=>{
+ const f=document.createElement('iframe');f.className='probe';f.style.width=w+'px';f.style.height='900px';f.src=url;
+ let timer=setTimeout(()=>{f.remove();resolve({name,w,error:'Timeout'})},20000);
+ f.onload=()=>{let attempts=0;const check=()=>{
+  try{const d=f.contentDocument,win=f.contentWindow,main=d.querySelector('#main');if(!main){if(attempts++<100)return setTimeout(check,100);throw Error('No main content');}
+   const shell=d.querySelector('.layout')||main.querySelector('.hero')||main;const r=shell.getBoundingClientRect(),viewport=d.documentElement.clientWidth;
+   const grid=main.querySelector('.module-grid,.section-grid,.tools-grid'),columns=grid?win.getComputedStyle(grid).gridTemplateColumns.split(' ').filter(Boolean).length:null;
+   const imgs=[...main.querySelectorAll('.lecturer-photo-grid img')], gallery=imgs.every(i=>{let p=i.parentElement.getBoundingClientRect(),j=i.getBoundingClientRect();return j.left>=p.left-.5&&j.right<=p.right+.5&&j.top>=p.top-.5&&j.bottom<=p.bottom+.5&&win.getComputedStyle(i).objectFit==='contain'});
+   const over=Math.max(0,d.documentElement.scrollWidth-viewport);
+   const pass=r.width>=viewport*.96&&r.width<=viewport+2&&over<=2&&gallery&&r.left>=-1&&r.right<=viewport+2&&(!name.includes('Cover')||w>760||columns===1);
+   const res={name,w,viewport,shell:Math.round(r.width),font:win.getComputedStyle(d.body).fontSize,columns,gallery:imgs.length?imgs.length+' within frame':null,over,pass};
+   clearTimeout(timer);f.remove();resolve(res);
+  }catch(e){clearTimeout(timer);f.remove();resolve({name,w,error:String(e)})}
+ };check()};document.body.append(f);
+});
+function add(r){const tr=document.createElement('tr');tr.dataset.result=r.pass?'pass':'fail';for(const value of [r.name,r.w,r.viewport?r.shell+'/'+r.viewport:'—',r.font||'—',r.columns??'—',r.gallery||'—',r.over??'—',r.error|| (r.pass?'PASS':'FAIL')]){const td=document.createElement('td');td.textContent=value;tr.append(td)}tbody.append(tr)}
+(async()=>{let rows=[];for(let j=0;j<cases.length;j+=3){const a=await Promise.all(cases.slice(j,j+3).map(frameTest));a.forEach(r=>{rows.push(r);add(r)});status.textContent=rows.length+'/'+cases.length+' checked';}const good=rows.filter(r=>r.pass).length;status.textContent=good+'/'+rows.length+' PASS';status.dataset.done='1';})();
+document.querySelector('#show').onclick=()=>{const f=document.createElement('iframe');f.width=document.querySelector('#width').value;f.height=900;f.src=document.querySelector('#route').value;document.querySelector('#inspect').replaceChildren(f)};
+</script></html>

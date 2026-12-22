@@ -372,6 +372,10 @@
     "passed": true
   },
   {
+    "file": "test-r715-fluid-layout.mjs",
+    "passed": true
+  },
+  {
     "file": "test-r79-corrections.mjs",
     "passed": true
   },
