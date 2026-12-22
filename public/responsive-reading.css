@@ -161,3 +161,7 @@ body{font-size:17px;line-height:1.65}
 #main .lecturer-avatar[data-avatar-portrait^=office-] .lecturer-portrait{background-size:contain;background-position:center center;background-repeat:no-repeat;background-color:#ecebea}
 @media(max-width:1050px){#main .lecturer-welcome-r714 .lecturer-photo-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:640px){#main .lecturer-welcome-r714 .lecturer-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#main .lecturer-welcome-r714 .lecturer-photo-grid figure>a{height:clamp(145px,52vw,220px);padding:5px}}
+/* Live-browser correction: definite image box, independent of intrinsic ratio. */
+#main .lecturer-welcome-r714 .lecturer-photo-grid figure>a{position:relative;display:block;--author-photo-pad:8px;padding:0;box-sizing:border-box}
+#main .lecturer-welcome-r714 .lecturer-photo-grid figure img{position:absolute;inset:var(--author-photo-pad);display:block;width:calc(100% - 2 * var(--author-photo-pad));height:calc(100% - 2 * var(--author-photo-pad));max-width:none;max-height:none;object-fit:contain;object-position:center}
+@media(max-width:640px){#main .lecturer-welcome-r714 .lecturer-photo-grid figure>a{--author-photo-pad:5px;padding:0}}

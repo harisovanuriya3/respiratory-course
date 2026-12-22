@@ -84,7 +84,8 @@ export function initAuthorGreeting(root){
  let language=Number(section.querySelector('[aria-pressed="true"]')?.dataset.authorGreetingLang??0);
  const uiLanguage=language, t=(...a)=>localized(uiLanguage,...a);
  const text=section.querySelector('[data-author-greeting-text]'),status=section.querySelector('[data-author-greeting-status]'),video=section.querySelector('[data-author-intro-video]'),audio=section.querySelector('[data-author-intro-audio]');
- const stop=()=>{video.pause();audio.pause();status.textContent='';};
+ let activeMedia=null;
+ const stop=()=>{activeMedia=null;video.pause();audio.pause();status.textContent='';};
  const failure=media=>{status.textContent=media===video?t('Видео не загрузилось. Нажмите «Только аудио» или откройте аудио отдельно.','Video could not load. Choose Audio only or open the audio separately.','Бейне жүктелмеді. «Тек аудио» түймесін басыңыз немесе аудионы бөлек ашыңыз.'):t('Аудио не загрузилось. Откройте аудио отдельно.','Audio could not load. Open the audio separately.','Аудио жүктелмеді. Аудионы бөлек ашыңыз.');};
  section.querySelectorAll('[data-author-greeting-lang]').forEach(button=>button.addEventListener('click',()=>{
    stop();language=Number(button.dataset.authorGreetingLang);text.textContent=authorGreetings[language];text.lang=['ru','en','kk'][language];
@@ -94,19 +95,19 @@ export function initAuthorGreeting(root){
    section.querySelectorAll('[data-author-greeting-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
  }));
  const play=media=>{
-   stop();window.speechSynthesis?.cancel();stopLecturerVideos(root);
+   stop();window.speechSynthesis?.cancel();stopLecturerVideos(root);activeMedia=media;
    media.muted=false;media.defaultMuted=false;try{media.volume=1;if(media.ended)media.currentTime=0;}catch{}
    status.textContent=t('Загрузка записи…','Loading recording…','Жазба жүктелуде…');
-   try{media.play()?.catch?.(err=>{if(err?.name!=='AbortError')failure(media);});}catch{failure(media);}
+   try{media.play()?.catch?.(err=>{if(activeMedia===media&&err?.name!=='AbortError')failure(media);});}catch{failure(media);}
  };
  section.querySelector('[data-author-greeting-play]').addEventListener('click',()=>play(video));
  section.querySelector('[data-author-greeting-audio]').addEventListener('click',()=>play(audio));
  section.querySelector('[data-author-greeting-stop]').addEventListener('click',stop);
  for(const media of [video,audio]){
-   media.addEventListener('play',()=>{(media===video?audio:video).pause();window.speechSynthesis?.cancel();});
-   media.addEventListener('playing',()=>status.textContent=t('Оригинальная запись воспроизводится со звуком.','Playing the original recording with sound.','Түпнұсқа жазба дыбыспен ойнатылуда.'));
-   media.addEventListener('waiting',()=>status.textContent=t('Загрузка… При медленном интернете выберите аудио.','Loading… Choose audio on a slow connection.','Жүктелуде… Интернет баяу болса, аудионы таңдаңыз.'));
-   media.addEventListener('ended',()=>status.textContent='');media.addEventListener('error',()=>failure(media));
+   media.addEventListener('play',()=>{activeMedia=media;(media===video?audio:video).pause();window.speechSynthesis?.cancel();});
+   media.addEventListener('playing',()=>{if(activeMedia===media)status.textContent=t('Оригинальная запись воспроизводится со звуком.','Playing the original recording with sound.','Түпнұсқа жазба дыбыспен ойнатылуда.');});
+   media.addEventListener('waiting',()=>{if(activeMedia===media&&!media.paused)status.textContent=t('Загрузка… При медленном интернете выберите аудио.','Loading… Choose audio on a slow connection.','Жүктелуде… Интернет баяу болса, аудионы таңдаңыз.');});
+   media.addEventListener('ended',()=>{if(activeMedia===media){activeMedia=null;status.textContent='';}});media.addEventListener('pause',()=>{if(activeMedia===media){activeMedia=null;status.textContent='';}});media.addEventListener('error',()=>{if(activeMedia===media)failure(media);});
  }
 }
 export function stopLecturerVideos(root){

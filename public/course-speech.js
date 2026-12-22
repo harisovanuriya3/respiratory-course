@@ -68,7 +68,7 @@ export function initCourseSpeech(){
   voiceTest.disabled=!hasSpeech;
   voiceInfo.textContent=L===2?
    (candidates.length?'Қазақша дауыс таңдалады. Дауысты осы жерде тексеріңіз. Aigul қолжетімді болса, автоматты түрде бірінші ұсынылады.':noKazakhVoice+' Aigul немесе Daulet дауысы браузердің тізімінде болса, осы жерден таңдауға болады.'):
-   (candidates.length?t('Выбор сохраняется в этом браузере.','Selection is saved in this browser.','Таңдау осы браузерде сақталады.'):t('Голос зависит от настроек устройства.','The voice depends on your device settings.','Дауыс құрылғы баптауларына тәуелді.'));
+   (candidates.length?t('Выбор сохраняется в этом браузере.','Selection is saved in this browser.','Таңдау осы браузерде сақталады.'):t('Русский голос не найден в браузере. Включите русский голос в настройках устройства.','No English voice is available in this browser. Enable an English voice in your device settings.','Дауыс құрылғы баптауларына тәуелді.'));
  }
  voiceSelect.onchange=()=>{preference=voiceSelect.value;try{localStorage.setItem(voiceStorage,preference);}catch{}};
  if(hasSpeech)synth.addEventListener?.('voiceschanged',refreshVoices);
@@ -87,6 +87,7 @@ export function initCourseSpeech(){
   if(!txt.trim()){setStatus(t('Нет открытого текста для озвучивания.','No visible text to read.','Дыбыстайтын ашық мәтін жоқ.'),local);hooks?.state?.('error');return;}
   const chosen=chooseSpeechVoice(deviceVoices(),L,voiceSelect.value,0);
   if(L===2&&!chosen){refreshVoices();setStatus(noKazakhVoice,local);root.open=true;hooks?.state?.('error');return;}
+  if(!chosen){refreshVoices();setStatus(t('Голос для русского языка не найден. Установите или включите русский голос в настройках устройства.','No English voice was found. Enable or install an English voice in your device settings.','Қазақша дауыс табылмады.'),local);root.open=true;hooks?.state?.('error');return;}
   activeSpeechStatus=local;activeHooks=hooks;const chunks=speechChunks(txt),id=session;
   const next=index=>{if(id!==session)return;if(index>=chunks.length){utterance=null;activeSpeechStatus=null;activeHooks=null;setStatus(t('Озвучивание завершено.','Reading completed.','Дыбыстау аяқталды.'),local);hooks?.state?.('finished');hooks?.done?.();return;}
    utterance=new window.SpeechSynthesisUtterance(chunks[index]);utterance.lang=speechLocale(L);utterance.volume=Number(volume.value);utterance.rate=hooks?.rate??Number(rate.value);utterance.pitch=1;if(chosen){utterance.voice=chosen;utterance.lang=chosen.lang;}const current=utterance;
