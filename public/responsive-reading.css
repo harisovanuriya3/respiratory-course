@@ -236,3 +236,15 @@ body{font-size:17px;line-height:1.65}
  #main .module-grid,#main .tools-grid{grid-template-columns:minmax(0,1fr)}
  #main .lecturer-welcome-r714 .lecturer-welcome-body{grid-template-columns:minmax(0,1fr)}
 }
+
+/* R7.16: small WebP on the mobile cover; full-quality desktop photograph stays unchanged. */
+@media(max-width:760px){
+ .hero::after{background-image:url('/assets/mobile-r716/lungs-cover.webp')}
+}
+
+/* R7.16: play a small, real, silent motion clip only when guidance narration is active. */
+.lecturer-guidance-face{position:relative;width:min(100%,145px);aspect-ratio:9/16;overflow:hidden}
+.lecturer-guidance-face video{display:block;width:100%;height:100%;object-fit:contain;background:#f2f5f3}
+.lecturer-avatar[data-motion-loaded=false][data-avatar-state=reading] .lecturer-guidance-face video{visibility:hidden}
+.lecturer-avatar[data-motion-loaded=true] .lecturer-guidance-face{animation:none!important;background:#f2f5f3}
+@media(max-width:760px){.lecturer-guidance-face{width:92px}}

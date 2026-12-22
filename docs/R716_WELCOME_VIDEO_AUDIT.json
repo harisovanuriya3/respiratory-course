@@ -1,0 +1,56 @@
+[
+  {
+    "file": "public/assets/lecturer/author-neutral-welcome-1-r716.mp4",
+    "frames": 237,
+    "sameAudio": true,
+    "marginMeanAbsoluteDeviation": 2.0,
+    "maxStrongGreenPixelsPerFrame": 0,
+    "newBytes": 482512,
+    "oldBytes": 535588
+  },
+  {
+    "file": "public/assets/lecturer/author-neutral-welcome-2-r716.mp4",
+    "frames": 237,
+    "sameAudio": true,
+    "marginMeanAbsoluteDeviation": 2.0,
+    "maxStrongGreenPixelsPerFrame": 0,
+    "newBytes": 497509,
+    "oldBytes": 1174198
+  },
+  {
+    "file": "public/assets/lecturer/author-neutral-welcome-3-r716.mp4",
+    "frames": 237,
+    "sameAudio": true,
+    "marginMeanAbsoluteDeviation": 2.0,
+    "maxStrongGreenPixelsPerFrame": 4,
+    "newBytes": 491524,
+    "oldBytes": 585257
+  },
+  {
+    "file": "public/assets/lecturer/author-mobile-welcome-1-r716.mp4",
+    "frames": 237,
+    "sameAudio": true,
+    "marginMeanAbsoluteDeviation": 2.0,
+    "maxStrongGreenPixelsPerFrame": 0,
+    "newBytes": 179692,
+    "oldBytes": 341812
+  },
+  {
+    "file": "public/assets/lecturer/author-mobile-welcome-2-r716.mp4",
+    "frames": 237,
+    "sameAudio": true,
+    "marginMeanAbsoluteDeviation": 2.0,
+    "maxStrongGreenPixelsPerFrame": 0,
+    "newBytes": 180436,
+    "oldBytes": 347571
+  },
+  {
+    "file": "public/assets/lecturer/author-mobile-welcome-3-r716.mp4",
+    "frames": 237,
+    "sameAudio": true,
+    "marginMeanAbsoluteDeviation": 2.0,
+    "maxStrongGreenPixelsPerFrame": 0,
+    "newBytes": 188971,
+    "oldBytes": 309402
+  }
+]

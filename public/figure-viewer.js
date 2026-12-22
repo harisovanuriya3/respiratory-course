@@ -32,6 +32,7 @@ function show(figure,button){
  viewer.querySelector('[data-figure-action="out"]').disabled=true;viewer.querySelector('[data-figure-action="in"]').disabled=false;
  viewer.querySelector('#figure-viewer-title').textContent=figure.getAttribute('alt')||figure.getAttribute('aria-label')||figure.querySelector('title')?.textContent||l[1];
  const clone=figure.cloneNode(true);
+ if(clone.tagName==='IMG'&&figure.dataset.fullSrc){clone.src=figure.dataset.fullSrc;clone.removeAttribute('srcset');}
  clone.classList.remove('study-visual');clone.removeAttribute('id');clone.removeAttribute('style');clone.removeAttribute('loading');clone.removeAttribute('data-figure-ready');
  // IDs in SVG definitions remain unique; references to clip paths, markers and gradients stay internal.
  const ids=new Map();for(const el of clone.querySelectorAll('[id]')){const old=el.id,id='figure-copy-'+(++sequence)+'-'+old;ids.set(old,id);el.id=id;}

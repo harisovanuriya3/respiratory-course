@@ -376,6 +376,14 @@
     "passed": true
   },
   {
+    "file": "test-r716-avatar-voice.mjs",
+    "passed": true
+  },
+  {
+    "file": "test-r716-mobile-media.mjs",
+    "passed": true
+  },
+  {
     "file": "test-r79-corrections.mjs",
     "passed": true
   },

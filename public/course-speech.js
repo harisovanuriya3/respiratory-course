@@ -5,20 +5,29 @@ export function speechLocale(L){return ['ru-RU','en-US','kk-KZ'][L]||'ru-RU';}
 // The utterance language tag alone does not guarantee a matching installed voice.
 export const voiceKey=v=>String(v?.voiceURI||v?.name||'');
 const normalizedLocale=v=>String(v||'').replace(/_/g,'-').toLowerCase();
+export const speechVoiceStorage=lang=>'respiratory-voice-preference-r716:'+lang;
+export function speechVoiceQuality(v){
+ const n=String(v?.name||'')+' '+voiceKey(v);
+ if(/espeak|festival|flite|robot|compact|mbrola/i.test(n))return 'basic';
+ if(/neural|natural|premium|enhanced|online|google|aigul|айг[үу]л|siri|elevenlabs/i.test(n))return 'natural';
+ return 'standard';
+}
 export function matchingSpeechVoices(voices,L){
  const locale=normalizedLocale(speechLocale(L)),primary=locale.split('-')[0];
  const compatible=Array.from(voices||[]).filter(v=>normalizedLocale(v.lang).split('-')[0]===primary);
-
  const score=v=>{
-  const n=String(v.name||'')+' '+voiceKey(v);
-  return (L===2&&/aigul|айг[үу]л/i.test(n)?1000:0)+(L===2&&/daulet|дәулет|даулет/i.test(n)?500:0)+(/neural|natural|premium|enhanced|online/i.test(n)?250:0)+(/google|microsoft.*(svetlana|dmitry|jenny|aria|guy)|milena|samantha|karen|daniel/i.test(n)?100:0)+(normalizedLocale(v.lang)===locale?20:0)+(v.default?1:0)-(/espeak|compact|robot|festival/i.test(n)?200:0);
+  const n=String(v.name||'')+' '+voiceKey(v),quality=speechVoiceQuality(v);
+  const preferred=L===0?/svetlana|светлана|milena|милена|irina|ирина/i:L===1?/jenny|aria|emma|ava|samantha|zira|female|serena|karen/i:/aigul|айг[үу]л/i;
+  return (quality==='natural'?800:quality==='basic'?-1000:0)+(preferred.test(n)?150:0)+(L===2&&/aigul|айг[үу]л/i.test(n)?500:0)+(L===2&&/daulet|дәулет|даулет/i.test(n)?100:0)+(normalizedLocale(v.lang)===locale?20:0)+(v.default?1:0);
  };
  return compatible.sort((a,b)=>score(b)-score(a)||String(a.name).localeCompare(String(b.name)));
 }
 export function chooseSpeechVoice(voices,L,preferred='',role=0){
  const matching=matchingSpeechVoices(voices,L);
- return matching.find(v=>preferred&&voiceKey(v)===preferred)||matching[Math.min(Math.max(0,role),matching.length-1)]||null;
+ const natural=matching.filter(v=>speechVoiceQuality(v)==='natural'),pool=natural.length?natural:matching;
+ return matching.find(v=>preferred&&voiceKey(v)===preferred)||pool[Math.min(Math.max(0,role),pool.length-1)]||null;
 }
+export const speechPitch=v=>speechVoiceQuality(v)==='natural'?1:0.96;
 // Do not silently truncate long lessons. Break at word boundaries where possible.
 export function speechChunks(text){
  const words=String(text).replace(/\s+/g,' ').trim().split(' '),chunks=[];let chunk='';
@@ -54,23 +63,28 @@ export function initCourseSpeech(){
  try{const stored=localStorage.getItem('respiratory-speech-rate-v714');if(stored&&Number(stored)>=0.8&&Number(stored)<=1.4)rate.value=stored;}catch{}
  rate.oninput=()=>{try{localStorage.setItem('respiratory-speech-rate-v714',rate.value);}catch{};$('[data-speech-rate-label]').textContent=Number(rate.value).toFixed(1)+'×';};$('[data-speech-rate-label]').textContent=Number(rate.value).toFixed(1)+'×';
  const synth=window.speechSynthesis,hasSpeech=Boolean(synth&&window.SpeechSynthesisUtterance),Recognition=window.SpeechRecognition||window.webkitSpeechRecognition;
- const voiceSelect=$('[data-speech-voice]'),voiceInfo=$('[data-speech-voice-info]'),voiceTest=$('[data-speech-test-voice]'),voiceStorage='respiratory-voice-preference:'+lang;
+ const voiceSelect=$('[data-speech-voice]'),voiceInfo=$('[data-speech-voice-info]'),voiceTest=$('[data-speech-test-voice]'),voiceStorage=speechVoiceStorage(lang);
  let preference='';try{preference=localStorage.getItem(voiceStorage)||'';}catch{}
  const deviceVoices=()=>{try{return hasSpeech?synth.getVoices():[];}catch{return [];}};
  const noKazakhVoice='Қазақша дауыс табылмады. Құрылғыда қазақша дауысты қосыңыз немесе сақталған дыбыс үлгісін тыңдаңыз.';
  function refreshVoices(){
   const candidates=matchingSpeechVoices(deviceVoices(),L);
   const auto=document.createElement('option');auto.value='';auto.textContent=t('Автоматический выбор','Automatic selection','Автоматты таңдау')+(candidates[0]?' · '+candidates[0].name:'');
-  const options=candidates.map(v=>{const o=document.createElement('option');o.value=voiceKey(v);o.textContent=v.name+' · '+v.lang;return o;});
+  const options=candidates.map(v=>{const o=document.createElement('option');o.value=voiceKey(v);o.textContent=v.name+' · '+v.lang+(speechVoiceQuality(v)==='natural'?' · ★':speechVoiceQuality(v)==='basic'?' · '+t('базовый','basic','негізгі'):'');return o;});
   voiceSelect.replaceChildren(auto,...options);
   voiceSelect.value=candidates.some(v=>voiceKey(v)===preference)?preference:'';
   voiceSelect.disabled=!hasSpeech||!candidates.length;
-  voiceTest.disabled=!hasSpeech;
+  voiceTest.disabled=!hasSpeech||!candidates.length;
   voiceInfo.textContent=L===2?
    (candidates.length?'Қазақша дауыс таңдалады. Дауысты осы жерде тексеріңіз. Aigul қолжетімді болса, автоматты түрде бірінші ұсынылады.':noKazakhVoice+' Aigul немесе Daulet дауысы браузердің тізімінде болса, осы жерден таңдауға болады.'):
    (candidates.length?t('Выбор сохраняется в этом браузере.','Selection is saved in this browser.','Таңдау осы браузерде сақталады.'):t('Русский голос не найден в браузере. Включите русский голос в настройках устройства.','No English voice is available in this browser. Enable an English voice in your device settings.','Дауыс құрылғы баптауларына тәуелді.'));
+  if(candidates.length){
+   const selected=chooseSpeechVoice(candidates,L,voiceSelect.value);
+   const quality=speechVoiceQuality(selected);
+   voiceInfo.textContent+=(quality==='natural'?' '+t('Выбран улучшенный голос.','An enhanced voice is selected.','Жақсартылған дауыс таңдалды.'): ' '+t('Устройство предлагает только обычную озвучку для выбранной настройки. Для более естественного звучания выберите голос ★ или добавьте улучшенный голос в настройках устройства.','The selected setting uses a standard device voice. Choose a ★ voice or enable an enhanced voice in device settings for more natural sound.','Таңдалған баптауда құрылғының әдеттегі дауысы қолданылады. Табиғи дыбыстау үшін ★ дауысты таңдаңыз немесе құрылғыда жақсартылған дауысты қосыңыз.'));
+  }
  }
- voiceSelect.onchange=()=>{preference=voiceSelect.value;try{localStorage.setItem(voiceStorage,preference);}catch{}};
+ voiceSelect.onchange=()=>{preference=voiceSelect.value;try{localStorage.setItem(voiceStorage,preference);}catch{}refreshVoices();};
  if(hasSpeech)synth.addEventListener?.('voiceschanged',refreshVoices);
  refreshVoices();
  const visible=node=>!!node?.getClientRects().length&&!node.closest('[hidden],[aria-hidden="true"],details:not([open])')&&getComputedStyle(node).visibility!=='hidden';
@@ -85,12 +99,12 @@ export function initCourseSpeech(){
  const speak=(txt,role=0,local=null,hooks=null)=>{
   stopLecturerVideos(main);stop();if(!hasSpeech){setStatus(t('Озвучивание недоступно в этом браузере.','Read aloud is unavailable in this browser.','Бұл браузерде дыбыстау қолжетімсіз.'),local);hooks?.state?.('error');return;}
   if(!txt.trim()){setStatus(t('Нет открытого текста для озвучивания.','No visible text to read.','Дыбыстайтын ашық мәтін жоқ.'),local);hooks?.state?.('error');return;}
-  const chosen=chooseSpeechVoice(deviceVoices(),L,voiceSelect.value,0);
+  const chosen=chooseSpeechVoice(deviceVoices(),L,voiceSelect.value,role);
   if(L===2&&!chosen){refreshVoices();setStatus(noKazakhVoice,local);root.open=true;hooks?.state?.('error');return;}
   if(!chosen){refreshVoices();setStatus(t('Голос для русского языка не найден. Установите или включите русский голос в настройках устройства.','No English voice was found. Enable or install an English voice in your device settings.','Қазақша дауыс табылмады.'),local);root.open=true;hooks?.state?.('error');return;}
   activeSpeechStatus=local;activeHooks=hooks;const chunks=speechChunks(txt),id=session;
   const next=index=>{if(id!==session)return;if(index>=chunks.length){utterance=null;activeSpeechStatus=null;activeHooks=null;setStatus(t('Озвучивание завершено.','Reading completed.','Дыбыстау аяқталды.'),local);hooks?.state?.('finished');hooks?.done?.();return;}
-   utterance=new window.SpeechSynthesisUtterance(chunks[index]);utterance.lang=speechLocale(L);utterance.volume=Number(volume.value);utterance.rate=hooks?.rate??Number(rate.value);utterance.pitch=1;if(chosen){utterance.voice=chosen;utterance.lang=chosen.lang;}const current=utterance;
+   utterance=new window.SpeechSynthesisUtterance(chunks[index]);utterance.lang=speechLocale(L);utterance.volume=Number(volume.value);utterance.rate=hooks?.rate??Number(rate.value);utterance.pitch=speechPitch(chosen);if(chosen){utterance.voice=chosen;utterance.lang=chosen.lang;}const current=utterance;
    const valid=()=>id===session&&utterance===current;
    const fail=()=>{if(!valid())return;clearStartTimer();utterance=null;activeSpeechStatus=null;activeHooks=null;try{synth.cancel();}catch{}setStatus(t('Голос не начал воспроизведение. Проверьте язык и голос в настройках устройства; текст остаётся доступен.','Voice playback did not start. Check device language and voice settings; the text remains available.','Дауыс ойнатыла бастамады. Құрылғы тілі мен дауысты тексеріңіз; мәтін қолжетімді.'),local);hooks?.state?.('error');};
    // Start the portrait only after the synthesizer signals actual playback.

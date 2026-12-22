@@ -5,12 +5,12 @@ import {chooseSpeechVoice,matchingSpeechVoices,speechChunks} from './public/cour
 const languages=[2,3,1];
 for(let L=0;L<3;L++){
  const html=lecturerWelcome(L),n=languages[L];
- assert.match(html,new RegExp('data-author-intro-video controls playsinline preload="none"[^>]*src="/assets/lecturer/author-mobile-welcome-'+n+'-r714.mp4"'));
+ assert.match(html,new RegExp('data-author-intro-video controls playsinline preload="none"[^>]*src="/assets/lecturer/author-mobile-welcome-'+n+'-r716.mp4"'));
  assert.match(html,new RegExp('data-author-intro-audio controls preload="none" src="/assets/lecturer/author-audio-welcome-'+n+'-r714.mp3"'));
  assert.ok(html.includes('data-author-greeting-audio')&&html.includes('data-author-audio-link')&&html.includes('data-author-video-link'));
  assert.ok(!/autoplay|<video[^>]*\bmuted\b/.test(html));
  assert.ok(html.includes('kharissova-expressions-open-eyes-r714.webp')&&!html.includes('kharissova-expressions-r71.webp'), 'Gallery uses the open-eyed, neutral-background edited collage, not the original animation sprite');
- const media='public/assets/lecturer/author-mobile-welcome-'+n+'-r714.mp4';
+ const media='public/assets/lecturer/author-mobile-welcome-'+n+'-r716.mp4';
  const bytes=readFileSync(media);
  assert.ok(bytes.length<400000&&bytes.indexOf('moov')>0&&bytes.indexOf('moov')<bytes.indexOf('mdat'));
  assert.ok(statSync('public/assets/lecturer/author-audio-welcome-'+n+'-r714.mp3').size<100000);

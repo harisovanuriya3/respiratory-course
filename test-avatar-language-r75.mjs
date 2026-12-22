@@ -7,7 +7,7 @@ for(let L=0;L<3;L++){
  const code=['ru','en','kz'][L],lang=code.toUpperCase(),src='/assets/lecturer/sneeze-lipsync-'+code+'-r714.mp4';
  const home=lecturerWelcome(L),sample=lecturerLanguageSample(L);
  assert.ok(home.includes("data-author-intro-video"));
- assert.ok(home.includes("author-neutral-welcome-"+[2,3,1][L]+"-r712.mp4"));
+ assert.ok(home.includes("author-neutral-welcome-"+[2,3,1][L]+"-r716.mp4"));
  assert.ok(!home.includes("speechSynthesis"));
  assert.ok(!home.includes('data-lecturer-language-sample='));
  assert.ok(sample.includes('data-lecturer-language-sample="'+code+'"')&&sample.includes(src));

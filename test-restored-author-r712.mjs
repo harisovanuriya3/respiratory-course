@@ -6,11 +6,11 @@ for(let L=0;L<3;L++){
  const home=lecturerWelcome(L);
  assert.ok(home.includes('data-author-intro-video'));
  for(const n of [1,2,3]){
-  const path='public/assets/lecturer/author-neutral-welcome-'+n+'-r712.mp4';
+  const path='public/assets/lecturer/author-neutral-welcome-'+n+'-r716.mp4';
   assert.ok(statSync(path).size>300000);
  }
- assert.ok(home.includes('/assets/lecturer/author-neutral-welcome-'+order[L]+'-r712.mp4'));
- for(const n of order.filter(x=>x!==order[L]))assert.ok(!home.includes('src="/assets/lecturer/author-neutral-welcome-'+n+'-r712.mp4'));
+ assert.ok(home.includes('/assets/lecturer/author-neutral-welcome-'+order[L]+'-r716.mp4'));
+ for(const n of order.filter(x=>x!==order[L]))assert.ok(!home.includes('src="/assets/lecturer/author-neutral-welcome-'+n+'-r716.mp4'));
  assert.ok(home.includes('kharissova-full-photo-neutral-r712.webp'));
  assert.ok(home.includes('lecturer-photo-grid'));
  assert.ok(home.includes('data-author-greeting-lang'));
