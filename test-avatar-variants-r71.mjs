@@ -20,8 +20,8 @@ for(let L=0;L<3;L++){
   assert.ok(!html.includes('autoplay'));
  }
  const welcome=lecturerWelcome(L);
- assert.ok(welcome.includes('kharissova-full-photo-r71.webp'));
- assert.ok(welcome.includes('kharissova-expressions-r71.webp'));
+ assert.ok(welcome.includes('kharissova-full-photo-neutral-r712.webp'));
+ assert.ok(welcome.includes('kharissova-expressions-open-eyes-r714.webp')); assert.ok(!welcome.includes('kharissova-expressions-r71.webp'));
  for(const m of modules)for(const [section] of sections){
   const html=lecturerAvatarCard(m.id,L,lang,section);
   assert.ok(html.includes('data-lecturer-video-select'));

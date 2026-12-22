@@ -65,5 +65,5 @@ for(let L=0;L<3;L++){
  assert.ok(moduleTwentyFive('interactive',L).includes('data-scale-do'));
 }
 const app=readFileSync('public/app.js','utf8');
-for(const label of ['R7.10 · Открытая учебная версия','R7.10 · Public learning edition','R7.10 · 21.12.2026'])assert.ok(app.includes(label));
+for(const label of ['R7.13 · Восстановленная версия','R7.13 · Restored edition','R7.13 · 21.12.2026'])assert.ok(app.includes(label));
 console.log('R7: 10 source-linked tasks, 10 preserved; gas-equation limits, closed-gas conservation, FEV1 curve identity and graph domains verified.');

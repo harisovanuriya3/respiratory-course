@@ -3,12 +3,13 @@ import {lecturerVideo,lecturerWelcome,initLecturerVideos} from './public/lecture
 import {lecturerAvatarCard,recordedSneezePreview} from './public/lecturer-avatar-r67.js';
 import {modules,sections} from './public/content.js';
 for(let L=0;L<3;L++){
- for(const html of [lecturerWelcome(L),lectureVideo(L),recordedSneezePreview(L)]){
+ for(const html of [lectureVideo(L),recordedSneezePreview(L)]){
   assert.ok(html.includes('data-lecturer-sound-play'));
   assert.ok(html.includes('data-lecturer-media-direct'));
   assert.ok(!/<video[^>]*\bmuted\b/.test(html));
   assert.ok(!/<video[^>]*\bautoplay\b/.test(html));
  }
+ const welcome=lecturerWelcome(L);assert.ok(welcome.includes('author-neutral-welcome-'+[2,3,1][L]+'-r712.mp4'));assert.ok(welcome.includes('controls playsinline'));
  for(const m of modules)for(const [section] of sections){
   const html=lecturerAvatarCard(m.id,L,['RU','EN','KZ'][L],section);
   assert.ok(!/<video[^>]*\bmuted\b/.test(html));

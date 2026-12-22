@@ -1,4 +1,4 @@
-Respiratory physiology — R7.10, combined expert-audit release for public teaching access, 2026-12-21.
-Merges the two R7.9 lines (local archive and GitHub science review 9deef37d910ffbdabe2105a3207296a1c00e899d).
-25 modules x 17 sections, RU/EN/KZ; 500 tests, 500 cases, 144 supplemental items, 515 exam positions.
-See docs/release-r710/REPORT_RU.md and verification logs.
+Respiratory physiology — R7.14, responsive reading, localized original welcome and clearer audio; 22 December 2026.
+Base: R7.13 restored archive; no learning content or assessment items removed.
+25 modules x 17 sections in RU/EN/KZ; 500 tests, 500 cases, 144 supplemental items, 515 exam positions.
+See FINAL_AUDIT_R7.14_20261222.md.

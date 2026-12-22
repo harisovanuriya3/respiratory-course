@@ -368,6 +368,10 @@
     "passed": true
   },
   {
+    "file": "test-r714-responsive-audio.mjs",
+    "passed": true
+  },
+  {
     "file": "test-r79-corrections.mjs",
     "passed": true
   },
@@ -449,6 +453,10 @@
   },
   {
     "file": "test-responsive-reading.mjs",
+    "passed": true
+  },
+  {
+    "file": "test-restored-author-r712.mjs",
     "passed": true
   },
   {

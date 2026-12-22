@@ -20,7 +20,7 @@ assert.equal(chooseSpeechVoice(voices,0)?.voiceURI,'ru');
 assert.equal(chooseSpeechVoice(voices,1)?.voiceURI,'en');
 for(let L=0;L<3;L++){
  const code=['ru','en','kz'][L],lang=code.toUpperCase();
- const path='/assets/lecturer/sneeze-approved-'+code+'-r611.mp3';
+ const path='/assets/lecturer/sneeze-approved-'+code+'-r714.mp3';
  assert.ok(statSync('public'+path).size>100000);
  for(const section of ['theory','media']){
   const html=lecturerAvatarCard(18,L,lang,section);

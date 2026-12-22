@@ -83,3 +83,81 @@
  .hero::after{height:155px}
  #main .sectionnav a{flex-basis:122px}
 }
+
+/* R7.14: comfortable reading on desktop, tablets and narrow phones. */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;font-size:16px}
+body{font-size:17px;line-height:1.65}
+.top{max-width:1680px;gap:20px;padding:14px clamp(14px,2.5vw,40px)}
+.topnav{font-size:15px;gap:clamp(12px,1.3vw,23px)}
+.brand small{font-size:11px;letter-spacing:.5px}
+.languages a{font-size:15px;min-width:44px;min-height:44px;display:grid;place-items:center}
+.hero,.wrap,.layout,footer{max-width:1600px}
+.hero h1{font-size:clamp(36px,4.2vw,68px)}
+.hero-copy>p{font-size:18px;max-width:55ch}
+#main .author,#main .author small{font-size:15px}
+#main .button,.topnav a{min-height:44px}
+#main .button{font-size:16px}
+.layout{grid-template-columns:minmax(230px,290px) minmax(0,1fr);gap:clamp(20px,2.4vw,38px);padding-inline:clamp(16px,2vw,32px)}
+.sidenav a{font-size:15px;padding:10px 12px;line-height:1.45}
+#main .page-heading{max-width:none}
+#main .page-heading h1{font-size:clamp(30px,3vw,44px);line-height:1.2}
+#main .page-heading p,#main .lesson-card p,#main .lesson-card li,#main .learning-panel p,#main .learning-panel li{font-size:1rem;line-height:1.65}
+#main .lesson-card h2,#main .learning-panel h2{font-size:clamp(22px,2vw,29px);line-height:1.3}
+#main .lesson-card h3,#main .learning-panel h3{font-size:clamp(19px,1.6vw,23px);line-height:1.4}
+#main .lesson-card,#main .learning-panel{font-size:1rem}
+#main .lesson-card table,#main .learning-panel table{font-size:.95rem}
+#main .lesson-card :is(figcaption,summary,label),#main .learning-panel :is(figcaption,summary,label){font-size:.95rem}
+#main .sectionnav a{font-size:.9rem;min-height:48px}
+#main .section-card h2,#main .module-card h3{font-size:18px}
+#main .module-card .meta,#main .crumbs,#main .pill{font-size:13px}
+#main :is(button,select,input:not([type=checkbox]):not([type=radio]):not([type=range]),textarea){font-size:1rem}
+#main .course-speech .speech-help{font-size:.95rem}
+#main .lecturer-welcome-r714 .lecturer-welcome-body{grid-template-columns:minmax(210px,300px) minmax(0,1fr);gap:24px}
+#main .lecturer-welcome-r714 .lecturer-welcome-video{max-width:none;width:100%;margin:0}
+#main .lecturer-welcome-r714 .lecturer-welcome-video video{width:100%;max-width:300px;max-height:435px;aspect-ratio:9/16;margin:0 auto}
+#main .lecturer-welcome-r714 .author-greeting-languages button{flex:1 1 110px;min-height:46px;border:1px solid #166451;color:#166451;background:#fff;border-radius:8px;padding:8px}
+#main .lecturer-welcome-r714 .author-greeting-languages button[aria-pressed=true]{background:#166451;color:#fff}
+#main .author-welcome-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;font-size:1rem}
+#main .author-welcome-actions button{font-size:1rem;min-height:48px}
+#main .author-welcome-actions [data-author-greeting-stop]{grid-column:1/-1;background:#fff;color:#166451}
+#main .author-welcome-actions audio,#main .author-welcome-actions [role=status],#main .welcome-direct-links{grid-column:1/-1;width:100%;min-width:0}
+#main .author-welcome-actions audio{height:54px}
+#main .welcome-direct-links{display:flex;gap:12px 20px;flex-wrap:wrap;font-size:.95rem}
+#main .lecturer-welcome-r714 .lecturer-photo-grid img{object-fit:contain}
+@media(min-width:1051px){
+ html{font-size:18px}
+ body{font-size:18px}
+ #main .lesson-card,#main .learning-panel{padding:24px 28px}
+ #main .study-visual{--study-visual-width:820px;--study-visual-height:480px}
+}
+@media(max-width:1050px){
+ .top{flex-wrap:wrap;gap:10px}
+ .topnav{order:3;width:100%;justify-content:flex-start;overflow-x:auto;white-space:nowrap}
+}
+@media(max-width:760px){
+ html{font-size:16px}
+ body{font-size:16px}
+ .top{padding:10px 12px}
+ .layout{display:block;margin:16px auto;padding-inline:10px}
+ .hero h1{font-size:clamp(30px,7.5vw,42px)}
+ .hero-copy>p{font-size:16px;max-width:100%}
+ #main .page-heading h1{font-size:clamp(25px,6.2vw,32px)}
+ #main .section-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr))}
+ #main .lesson-card,#main .learning-panel{padding:14px}
+ #main .sectionnav a{min-height:48px;flex-basis:145px}
+ #main .lecturer-welcome-r714 .lecturer-welcome-body{grid-template-columns:minmax(0,1fr);gap:14px}
+ #main .lecturer-welcome-r714 .lecturer-welcome-video video{max-width:240px;max-height:350px}
+ #main .author-welcome-actions{grid-template-columns:minmax(0,1fr)}
+ #main .author-welcome-actions button,#main .course-speech button{min-height:48px}
+ #main .lecturer-welcome-r714 .author-greeting-languages button{flex:1 1 90px}
+ #main .lecturer-welcome-r714 .lecturer-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+/* Photos stay inside their frames, including the full-length portrait and expression collage. */
+#main .lecturer-welcome-r714 .lecturer-photo-grid{grid-template-columns:repeat(5,minmax(0,1fr));align-items:start}
+#main .lecturer-welcome-r714 .lecturer-photo-grid figure{min-width:0}
+#main .lecturer-welcome-r714 .lecturer-photo-grid figure>a{display:grid;place-items:center;width:100%;height:clamp(180px,18vw,290px);padding:8px;overflow:hidden;background:#ecebea}
+#main .lecturer-welcome-r714 .lecturer-photo-grid figure img{display:block;width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;object-position:center center;border-radius:4px}
+#main .lecturer-welcome-r714 .lecturer-photo-grid figcaption{font-size:.9rem;line-height:1.35;overflow-wrap:anywhere}
+#main .lecturer-avatar[data-avatar-portrait^=office-] .lecturer-portrait{background-size:contain;background-position:center center;background-repeat:no-repeat;background-color:#ecebea}
+@media(max-width:1050px){#main .lecturer-welcome-r714 .lecturer-photo-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:640px){#main .lecturer-welcome-r714 .lecturer-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#main .lecturer-welcome-r714 .lecturer-photo-grid figure>a{height:clamp(145px,52vw,220px);padding:5px}}

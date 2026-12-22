@@ -1,3 +1,5 @@
+import {chooseSpeechVoice} from './course-speech.js';
+import {stopLecturerVideos} from './lecturer-video-r69.js';
 import {encounterPatients} from './virtual-encounter-data.js';
 import {patientById,createEncounter,performEncounterAction,encounterFrame,encounterReview,finishEncounter,serializeEncounter,restoreEncounter,encounterAction} from './virtual-encounter-engine.js';
 const A=s=>s.split('|');
@@ -107,9 +109,9 @@ export function initVirtualEncounters(L,lang){
   if(button.hasAttribute('data-reset')){if(confirm(w('confirm',L))){state=createEncounter(p.id);save();render();}return;}
   if(button.hasAttribute('data-export')){save();const blob=new Blob([encounterLogText(state,L)],{type:'text/plain;charset=utf-8'}),link=document.createElement('a');link.href=URL.createObjectURL(blob);link.download='respiratory-patient-'+p.id+'-'+lang+'.txt';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1000);return;}
   if(button.hasAttribute('data-speak')){
-   const speech=window.speechSynthesis,code=['ru','en','kk'][L],voice=speech?.getVoices().find(v=>v.lang.toLowerCase().startsWith(code));
+   const speech=window.speechSynthesis,voice=chooseSpeechVoice(speech?.getVoices()||[],L,(()=>{try{return localStorage.getItem('respiratory-voice-preference:'+lang)||'';}catch{return '';}})());
    if(!speech||!voice){root.querySelector('[data-voice-notice]').textContent=w('noVoice',L);return;}
-   const f=encounterFrame(state),last=state.events.at(-1),a=last&&encounterAction(p.id,last.id),utterance=new SpeechSynthesisUtterance(a?.group==='history'&&last.ready?a.reply[L]:f.speech[L]);utterance.voice=voice;utterance.lang=voice.lang;speech.cancel();speech.speak(utterance);
+   const f=encounterFrame(state),last=state.events.at(-1),a=last&&encounterAction(p.id,last.id),utterance=new SpeechSynthesisUtterance(a?.group==='history'&&last.ready?a.reply[L]:f.speech[L]);utterance.voice=voice;utterance.lang=voice.lang;utterance.volume=1;utterance.pitch=1;utterance.rate=1.1;stopLecturerVideos(document);speech.cancel();speech.speak(utterance);
   }
  });
  window.addEventListener('pagehide',()=>{if(state){textState();save();}window.speechSynthesis?.cancel();});

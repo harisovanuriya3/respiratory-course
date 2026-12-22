@@ -16,7 +16,7 @@ async function fingerprintDir(dir){
  }
 }
 await fingerprintDir('public');
-const buildMeta={release:'R7.10',revision,shortRevision:revision?.slice(0,7)??null,contentSha256:fingerprint.digest('hex'),builtAt:new Date().toISOString(),source:'harisovanuriya3/respiratory-course'};
+const buildMeta={release:'R7.14',revision,shortRevision:revision?.slice(0,7)??null,contentSha256:fingerprint.digest('hex'),builtAt:new Date().toISOString(),source:'harisovanuriya3/respiratory-course'};
 await rm('dist',{recursive:true,force:true});await cp('public','dist',{recursive:true});
 const html=await readFile('public/index.html','utf8');
 const paths=['bibliography','media-library','contents','labs','patients','patients/advanced','patients/simulation','exam',...modules.flatMap(m=>['modules/'+m.id,...sections.map(s=>'modules/'+m.id+'/'+s[0])])];
